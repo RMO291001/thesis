@@ -1,6 +1,6 @@
 # Data for Paper 2
 
-Downloaded 2026-12-13 from the authors' page, www.ece.umn.edu/users/mihailo/software/lqrsp/wac.html.
+Downloaded 2026-12-13 with the researcher's approval ("Yes, download both") from the authors' page, www.ece.umn.edu/users/mihailo/software/lqrsp/wac.html.
 
 | File | Bytes | SHA-256 | Contents |
 |---|---|---|---|
