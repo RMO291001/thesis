@@ -1,0 +1,269 @@
+{
+ "rows": [
+  {
+   "check": "W5",
+   "case": "T09_Q_short26: start",
+   "value": "largest gap of 39 voltages 5.6e-06 p.u., of generator and plant power 8.2e-04 %",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "W5",
+   "case": "T09_Q_short26",
+   "value": "settled 60.0429/60.0425 Hz (-0.0004); lowest 60.0000/59.9994 (-0.0006); swing 0.627/0.626 Hz (-0.2 %); largest angle change 17.41/16.95 deg (-0.46, -2.6 %); trips of plants 6 and 16: Python - / -, Simulink - / -; highest average that the protection reads, plant 6 1.073/1.085, plant 16 1.107/1.121 p.u.",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg, no trip",
+   "passed": true,
+   "settled": [
+    60.042891092841415,
+    60.04253002176018
+   ],
+   "lowest": [
+    59.99999999383986,
+    59.999444276924905
+   ],
+   "swing": [
+    0.6267547607421731,
+    0.6256103515624856
+   ],
+   "angle_change": [
+    17.409252702398284,
+    16.947929596752342
+   ],
+   "trips": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "reading": [
+    [
+     1.0725010673634818,
+     1.107336524706517
+    ],
+    [
+     1.0846400922062824,
+     1.1211402788709952
+    ]
+   ],
+   "met": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "steps": 7941,
+   "seconds": 183.3013799
+  },
+  {
+   "check": "W5",
+   "case": "T09_V_short26: start",
+   "value": "largest gap of 39 voltages 6.5e-06 p.u., of generator and plant power 7.2e-04 %",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "W5",
+   "case": "T09_V_short26",
+   "value": "settled 60.0407/60.0404 Hz (-0.0003); lowest 60.0000/59.9994 (-0.0006); swing 0.627/0.626 Hz (-0.1 %); largest angle change 17.16/16.71 deg (-0.45, -2.6 %); trips of plants 6 and 16: Python - / -, Simulink - / -; highest average that the protection reads, plant 6 1.088/1.099, plant 16 1.106/1.120 p.u.",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg, no trip",
+   "passed": true,
+   "settled": [
+    60.04066598474459,
+    60.040359747904674
+   ],
+   "lowest": [
+    59.999999992982886,
+    59.99944904818368
+   ],
+   "swing": [
+    0.6271362304687356,
+    0.6263732910156106
+   ],
+   "angle_change": [
+    17.1620601240135,
+    16.712267495342545
+   ],
+   "trips": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "reading": [
+    [
+     1.0879599655581393,
+     1.1061685613900902
+    ],
+    [
+     1.0991283543355554,
+     1.120074336672904
+    ]
+   ],
+   "met": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "steps": 8034,
+   "seconds": 175.5644605
+  },
+  {
+   "check": "W5",
+   "case": "S09_Q_short26: start",
+   "value": "largest gap of 39 voltages 2.7e-06 p.u., of generator and plant power 4.1e-04 %",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "W5",
+   "case": "S09_Q_short26",
+   "value": "settled 60.0543/60.0537 Hz (-0.0006); lowest 60.0000/59.9995 (-0.0005); swing 0.676/0.675 Hz (-0.1 %); largest angle change 26.22/25.71 deg (-0.50, -1.9 %); trips of plants 6 and 16: Python - / -, Simulink - / -; highest average that the protection reads, plant 6 1.087/1.103, plant 16 1.125/1.143 p.u.",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg, no trip",
+   "passed": true,
+   "settled": [
+    60.05426227879645,
+    60.05370258615277
+   ],
+   "lowest": [
+    59.99999987700952,
+    59.99952257110781
+   ],
+   "swing": [
+    0.675582885742172,
+    0.6752014160156095
+   ],
+   "angle_change": [
+    26.215091210943267,
+    25.71233382794658
+   ],
+   "trips": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "reading": [
+    [
+     1.0872428558679532,
+     1.124868872959337
+    ],
+    [
+     1.1028479224957983,
+     1.1432245839048396
+    ]
+   ],
+   "met": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "steps": 7677,
+   "seconds": 119.5213595
+  },
+  {
+   "check": "W5",
+   "case": "S09_V_short26: start",
+   "value": "largest gap of 39 voltages 3.1e-06 p.u., of generator and plant power 3.5e-04 %",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "W5",
+   "case": "S09_V_short26",
+   "value": "settled 60.0431/60.0427 Hz (-0.0004); lowest 60.0000/59.9995 (-0.0005); swing 0.682/0.682 Hz (+0.0 %); largest angle change 25.95/25.47 deg (-0.48, -1.8 %); trips of plants 6 and 16: Python - / -, Simulink - / -; highest average that the protection reads, plant 6 1.108/1.122, plant 16 1.154/1.171 p.u.",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg, no trip",
+   "passed": true,
+   "settled": [
+    60.04306918266486,
+    60.0426910558963
+   ],
+   "lowest": [
+    59.99999986389213,
+    59.99952241972743
+   ],
+   "swing": [
+    0.6824493408202967,
+    0.6824493408202967
+   ],
+   "angle_change": [
+    25.953263813802263,
+    25.47378164685781
+   ],
+   "trips": [
+    [
+     null,
+     null
+    ],
+    [
+     null,
+     null
+    ]
+   ],
+   "reading": [
+    [
+     1.1079672278055124,
+     1.1539360184217835
+    ],
+    [
+     1.122232649978613,
+     1.1709811688135703
+    ]
+   ],
+   "met": [
+    true,
+    true,
+    true,
+    true,
+    true
+   ],
+   "steps": 7857,
+   "seconds": 109.8285269
+  },
+  {
+   "check": "W5",
+   "case": "Simulink runs from the model and data files as they are now",
+   "value": "model MD5 03b107b6; other files: none",
+   "mark": "none",
+   "passed": true
+  }
+ ],
+ "made": "2026-12-30 16:29:45",
+ "code": {
+  "grid_v1/andes_check.py": "44f9435137ba31511098784766ef6768f346f34ec8c4d335fef949848abdfc9c",
+  "grid_v1/andes_data.py": "cf455a5b15a2c373c92f7ec076d46555952d840d381ddb5320692191360de112",
+  "grid_v1/check_simulink.py": "ec869c60ef744a09d88f2b015ed59c0a6a524fc0269c233635abb2e931ea58e8",
+  "grid_v1/export_data.py": "34bef581fdb4b2faa0352998c14d959ac35849a6a0c00dea6efc43cdd740333b",
+  "grid_v1/gridv1.py": "24f383b909c367d622a2bb4b2a2fa6b0837d7ac5723f0c306a8f7027ba5488bc",
+  "grid_v1/paths.py": "8fa984b98797561221deb42a5636d394d73d716610fac722963cfda811844831",
+  "grid_v1/plots.py": "7a99448887b41b94c616724a70e251e120e0df463f745cda96f18dad9baa3775",
+  "grid_v1/report.py": "7fae99fc40965a874952effe1cb4da9f9424b2b06f1e043d4453f7736246ba28",
+  "grid_v1/run_checks.py": "ee006208835c8e08db2cc877da32ebc027e0e4671cf5b0ff585b5fdd2edba1c7",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "3b254e607d4498aa1fb8c9d11bfe89ae9eb7fcd74a1be182b64bfd0bfa8c80d0",
+  "model/wc_checks.m": "ed445f02cbd1d391df6d3f438d064490346c145a909cd2fbca64fc13288f3733",
+  "model/wc_run.m": "9bd689680fd9fbb447abd60c6e6c8f080929daf5f1594d003e9cfbd8bf929a76",
+  "model/wc_update.m": "8979e50db47ccc4d2ed0928eaa9aec25afb6969e88f8a53617c6470ba11238dd",
+  "model/wc_data.json": "88d6ea77b5572ad2f65bf6abb5b0a69cf20e958f73b516d89e8620f6fe431898",
+  "model/thesis_wc.slx": "2804f784a26e3426b42d8563658ff07abd314aa142649b0b8c398a54117330fc"
+ }
+}

@@ -1,0 +1,25 @@
+around K = 0: 0 % unstable
+around the gain from start K = 0: 36 % unstable
+around the gain from start clipped LQR: 28 % unstable
+around the gain from start random 1: 52 % unstable
+around the gain from start random 2: 50 % unstable
+around the gain from start random 3: 0 % unstable
+around the gain from start random 4: 53 % unstable
+around the gain from start random 5: 23 % unstable
+around the gain from start random 6: 1 % unstable
+around the gain from start random 7: 26 % unstable
+around the gain from start random 8: 40 % unstable
+around the gain from start random 9: 28 % unstable
+around the gain from start random 10: 44 % unstable
+around the gain from start random 11: 6 % unstable
+around the gain from start random 12: 41 % unstable
+around the gain from start random 13: 30 % unstable
+around the gain from start random 14: 42 % unstable
+around the gain from start random 15: 42 % unstable
+around the gain from start random 16: 20 % unstable
+around the gain from start random 17: 40 % unstable
+around the gain from start random 18: 0 % unstable
+around the gain from start random 19: 0 % unstable
+around the gain from start random 20: 22 % unstable
+around the gain from start best of 1000 random (no. 530): 0 % unstable
+summary over 23 gains: 0 to 53 % unstable, median 28 %; gains with more than 10 %: 17

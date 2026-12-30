@@ -1,0 +1,5 @@
+limits of the exciter output: 5.64 and -4.53 p.u.; divided by the gain 200, at the exciter input: 0.0282 and -0.0226 p.u.
+exciter output at rest, generators 1-9 (p.u.): [1.26 2.8  2.58 2.24 4.12 2.39 2.13 1.9  2.01]
+start x 1: largest change of the exciter output (p.u.) [74.81 75.57 76.78 64.66 79.58 81.24 75.37 66.54 84.96] | seconds outside the limits in 10 s [0.09 0.07 0.07 0.07 0.07 0.07 0.08 0.07 0.09]
+start x 0.1: largest change of the exciter output (p.u.) [7.48 7.56 7.68 6.47 7.96 8.12 7.54 6.65 8.5 ] | seconds outside the limits in 10 s [0.01 0.02 0.02 0.01 0.03 0.03 0.02 0.   0.03]
+start x 0.01: largest change of the exciter output (p.u.) [0.75 0.76 0.77 0.65 0.8  0.81 0.75 0.67 0.85] | seconds outside the limits in 10 s [0. 0. 0. 0. 0. 0. 0. 0. 0.]

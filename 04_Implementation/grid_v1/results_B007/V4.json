@@ -1,0 +1,5290 @@
+{
+ "rows": [
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 loss400",
+   "value": "lowest 59.64769 (-0.000000) Hz, largest angle change 9.485 deg (+0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 loss6",
+   "value": "lowest 59.08290 (-0.000000) Hz, largest angle change 26.862 deg (-0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 dip16",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 11.743 deg (+0.1388 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 short16",
+   "value": "lowest 59.01540 (+0.000000) Hz, largest angle change 44.628 deg (+0.0292 %); out of step None/None, trips [None, 1.116]/[None, 1.116]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 loss400",
+   "value": "lowest 59.60123 (-0.000000) Hz, largest angle change 9.150 deg (+0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 loss6",
+   "value": "lowest 58.96489 (-0.000000) Hz, largest angle change 25.627 deg (-0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 dip16",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 14.320 deg (+0.1163 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 short16",
+   "value": "lowest 58.94432 (-0.000004) Hz, largest angle change 72.838 deg (-0.0128 %); out of step None/None, trips [None, 1.116]/[None, 1.115]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.002
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 loss400",
+   "value": "lowest 59.64769 (-0.000000) Hz, largest angle change 9.485 deg (+0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 loss6",
+   "value": "lowest 59.08290 (-0.000000) Hz, largest angle change 26.862 deg (-0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 dip16",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 11.784 deg (+0.3498 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 short16",
+   "value": "lowest 59.01540 (-0.000001) Hz, largest angle change 44.660 deg (+0.0717 %); out of step None/None, trips [None, 1.12]/[None, 1.116]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 loss400",
+   "value": "lowest 59.60123 (-0.000000) Hz, largest angle change 9.150 deg (+0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 loss6",
+   "value": "lowest 58.96489 (-0.000000) Hz, largest angle change 25.627 deg (-0.0000 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 dip16",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 14.339 deg (+0.1319 %); out of step None/None, trips [None, None]/[None, None]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 short16",
+   "value": "lowest 58.94433 (+0.000008) Hz, largest angle change 72.864 deg (+0.0359 %); out of step None/None, trips [None, 1.115]/[None, 1.116]",
+   "mark": "0.005 Hz, 1 %",
+   "passed": true,
+   "step": 0.005
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 loss400, voltage control",
+   "value": "lowest 59.63014 (-0.000000) Hz, largest angle change 10.427 deg (+0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 6.876049951642926e-07
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 loss6, voltage control",
+   "value": "lowest 59.04242 (+0.000000) Hz, largest angle change 27.012 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": -7.07764957752488e-08
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 11.380 deg (+0.0931 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 0.09308598573609661
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T09 short16, voltage control",
+   "value": "lowest 58.96621 (-0.000000) Hz, largest angle change 42.917 deg (+0.0236 %); trips - / 1.1160 s against - / 1.1160 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 0.02363751151872595
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 loss400, voltage control",
+   "value": "lowest 59.57623 (-0.000000) Hz, largest angle change 9.975 deg (+0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 3.8518099820805674e-08
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 loss6, voltage control",
+   "value": "lowest 58.90119 (-0.000000) Hz, largest angle change 25.445 deg (+0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 3.1218043705649734e-07
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 dip16, voltage control",
+   "value": "lowest 58.88278 (+0.000013) Hz, largest angle change 46.258 deg (+0.1024 %); trips - / 1.1680 s against - / 1.1670 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 0.10237431545723208
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S09 short16, voltage control",
+   "value": "lowest 58.90381 (-0.000001) Hz, largest angle change 71.539 deg (-0.0045 %); trips - / 1.1140 s against - / 1.1140 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": -0.0044740611919946716
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, T12 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 20.096 deg (+0.1542 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": 0.1541781280353316
+  },
+  {
+   "check": "V4",
+   "case": "2 ms against 1 ms, S12 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 24.056 deg (-0.0910 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.002,
+   "gap": -0.09102704791855709
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, T09 loss400, voltage control",
+   "value": "lowest 59.63014 (-0.000000) Hz, largest angle change 10.427 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": -4.054356628202527e-07
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, T09 loss6, voltage control",
+   "value": "lowest 59.04242 (+0.000000) Hz, largest angle change 27.012 deg (+0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": 1.4996597297312064e-07
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, T09 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 11.363 deg (-0.0569 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": -0.05687532886843316
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, T09 short16, voltage control",
+   "value": "lowest 58.96621 (+0.000000) Hz, largest angle change 42.931 deg (+0.0565 %); trips - / 1.1175 s against - / 1.1160 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": 0.05650615227106304
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, S09 loss400, voltage control",
+   "value": "lowest 59.57623 (-0.000000) Hz, largest angle change 9.975 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": -1.6943513814204891e-06
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, S09 loss6, voltage control",
+   "value": "lowest 58.90119 (-0.000000) Hz, largest angle change 25.445 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": -1.5052397217552027e-06
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, S09 dip16, voltage control",
+   "value": "lowest 58.88277 (+0.000009) Hz, largest angle change 46.243 deg (+0.0682 %); trips - / 1.1675 s against - / 1.1670 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": 0.06820869559684972
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, S09 short16, voltage control",
+   "value": "lowest 58.90381 (-0.000000) Hz, largest angle change 71.538 deg (-0.0060 %); trips - / 1.1150 s against - / 1.1140 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": -0.005952840332312803
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, T12 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 20.101 deg (+0.1798 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": 0.17980345583876733
+  },
+  {
+   "check": "V4",
+   "case": "2.5 ms against 1 ms, S12 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 24.139 deg (+0.2548 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.0025,
+   "gap": 0.2548092921226708
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 loss400, voltage control",
+   "value": "lowest 59.63014 (+0.000000) Hz, largest angle change 10.427 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": -4.111233931070046e-06
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 loss6, voltage control",
+   "value": "lowest 59.04242 (+0.000000) Hz, largest angle change 27.012 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": -6.880574721090937e-06
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 11.440 deg (+0.5252 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": 0.5251743324450109
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T09 short16, voltage control",
+   "value": "lowest 58.96621 (-0.000000) Hz, largest angle change 42.957 deg (+0.0936 %); trips - / 1.1200 s against - / 1.1160 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": 0.09362674626016698
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 loss400, voltage control",
+   "value": "lowest 59.57623 (+0.000000) Hz, largest angle change 9.975 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": -3.1268588829291843e-06
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 loss6, voltage control",
+   "value": "lowest 58.90119 (+0.000000) Hz, largest angle change 25.445 deg (-0.0000 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": -8.95638747611116e-06
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 dip16, voltage control",
+   "value": "lowest 58.88277 (-0.000007) Hz, largest angle change 46.277 deg (+0.0403 %); trips - / 1.1700 s against - / 1.1680 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": 0.04031969249020939
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S09 short16, voltage control",
+   "value": "lowest 58.90381 (+0.000000) Hz, largest angle change 71.526 deg (-0.0190 %); trips - / 1.1150 s against - / 1.1140 s; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": -0.018989149786130533
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, T12 dip16, voltage control",
+   "value": "lowest 60.00000 (+0.000000) Hz, largest angle change 20.156 deg (+0.2973 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": 0.2972892834735008
+  },
+  {
+   "check": "V4",
+   "case": "5 ms against 2 ms, S12 dip16, voltage control",
+   "value": "lowest 60.00000 (-0.000000) Hz, largest angle change 24.292 deg (+0.9788 %); trips - / - against - / -; the limits of the check would be met",
+   "mark": "reported",
+   "passed": null,
+   "step": 0.005,
+   "gap": 0.978809094431421
+  }
+ ],
+ "made": "2026-12-30 08:46:33",
+ "code": {
+  "grid_v1/andes_check.py": "44f9435137ba31511098784766ef6768f346f34ec8c4d335fef949848abdfc9c",
+  "grid_v1/andes_data.py": "cf455a5b15a2c373c92f7ec076d46555952d840d381ddb5320692191360de112",
+  "grid_v1/check_simulink.py": "ec869c60ef744a09d88f2b015ed59c0a6a524fc0269c233635abb2e931ea58e8",
+  "grid_v1/export_data.py": "34bef581fdb4b2faa0352998c14d959ac35849a6a0c00dea6efc43cdd740333b",
+  "grid_v1/gridv1.py": "24f383b909c367d622a2bb4b2a2fa6b0837d7ac5723f0c306a8f7027ba5488bc",
+  "grid_v1/paths.py": "8fa984b98797561221deb42a5636d394d73d716610fac722963cfda811844831",
+  "grid_v1/plots.py": "7a99448887b41b94c616724a70e251e120e0df463f745cda96f18dad9baa3775",
+  "grid_v1/report.py": "7fae99fc40965a874952effe1cb4da9f9424b2b06f1e043d4453f7736246ba28",
+  "grid_v1/run_checks.py": "ee006208835c8e08db2cc877da32ebc027e0e4671cf5b0ff585b5fdd2edba1c7",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "3b254e607d4498aa1fb8c9d11bfe89ae9eb7fcd74a1be182b64bfd0bfa8c80d0",
+  "model/wc_checks.m": "ed445f02cbd1d391df6d3f438d064490346c145a909cd2fbca64fc13288f3733",
+  "model/wc_run.m": "9bd689680fd9fbb447abd60c6e6c8f080929daf5f1594d003e9cfbd8bf929a76",
+  "model/wc_update.m": "8979e50db47ccc4d2ed0928eaa9aec25afb6969e88f8a53617c6470ba11238dd",
+  "model/wc_data.json": "88d6ea77b5572ad2f65bf6abb5b0a69cf20e958f73b516d89e8620f6fe431898",
+  "model/thesis_wc.slx": "2804f784a26e3426b42d8563658ff07abd314aa142649b0b8c398a54117330fc"
+ },
+ "summaries": [
+  {
+   "run": "T09_Q_loss400",
+   "lowest": 59.647689849523,
+   "highest": 60.0,
+   "one_speed": 0.35378736909451614,
+   "angle": 55.24740272394837,
+   "angle_change": 9.485113738141969,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0186072440127498,
+     1.0527925534249203
+    ],
+    [
+     1.024462197749474,
+     1.0599566433729177
+    ]
+   ],
+   "reading_at": [
+    18.943,
+    18.907
+   ],
+   "settled": 59.71885204817872,
+   "still_moving": 0.03440411381912073,
+   "Pe_rise": 4.275143828972785,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6110775676711103,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     2.9063726036814943
+    ],
+    "pss": [
+     -0.0509069190253684,
+     0.003711970494332424
+    ],
+    "valve_above_limit": -0.22051901913048044,
+    "valve_low": 0.14249300801538592,
+    "current": 0.9614289741319972
+   },
+   "grid_voltage": [
+    [
+     1.018607026102719,
+     1.0527925551173563
+    ],
+    [
+     1.024461711514886,
+     1.0599566640283111
+    ]
+   ],
+   "converter_V_end": [
+    1.0683484769644296,
+    1.0777677310982055
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 55.57103878259659,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6324768066406105,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_dip16",
+   "lowest": 59.99999999383986,
+   "highest": 60.04788092259925,
+   "one_speed": 0.1996474928771048,
+   "angle": 62.182054906007,
+   "angle_change": 11.726621426905151,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7886911041081459,
+     1.1160188621303049
+    ],
+    [
+     0.4979320838895346,
+     1.1799053565576125
+    ]
+   ],
+   "reading_at": [
+    1.167,
+    1.167
+   ],
+   "settled": 60.01709154717891,
+   "still_moving": 0.000656211439292103,
+   "Pe_rise": -0.0046735486419771655,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5106627729934105,
+   "opening_low": 0.1408688737325905,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10908374595257903,
+     0.13724460721368542
+    ],
+    "valve_above_limit": -0.2774542077127363,
+    "valve_low": 0.1408688737325905,
+    "current": 1.0995751489891492
+   },
+   "grid_voltage": [
+    [
+     0.7872640338614996,
+     1.121957667891812
+    ],
+    [
+     0.49641179838864896,
+     1.19010467630947
+    ]
+   ],
+   "converter_V_end": [
+    1.0555241035234186,
+    1.0730158120129987
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.050000000000000044
+   ],
+   "second_way": 0,
+   "shunt": 70.37676004276729,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 55.57103878259659,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6244659423827982,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_loss400",
+   "lowest": 59.601229167663355,
+   "highest": 60.0,
+   "one_speed": 0.4001122286833345,
+   "angle": 53.45264975814505,
+   "angle_change": 9.149720615390923,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.011938039096285,
+     1.0491523005103405
+    ],
+    [
+     1.0056791430588894,
+     1.0442119883561274
+    ]
+   ],
+   "reading_at": [
+    20.0,
+    20.0
+   ],
+   "settled": 59.665848295054495,
+   "still_moving": 0.0378138313663276,
+   "Pe_rise": 4.313547591995505,
+   "droop": 1038.0,
+   "opening_of_limit": 0.7501687672206581,
+   "opening_low": 0.17718342516253707,
+   "over": {
+    "field": [
+     -4.53,
+     3.371853648746806
+    ],
+    "pss": [
+     -0.05615862441408834,
+     0.0038626397653373015
+    ],
+    "valve_above_limit": -0.14165430898588688,
+    "valve_low": 0.17718342516253707,
+    "current": 0.9791740466906306
+   },
+   "grid_voltage": [
+    [
+     1.0119377606147246,
+     1.0491527100341305
+    ],
+    [
+     1.005678821825739,
+     1.0442124516402562
+    ]
+   ],
+   "converter_V_end": [
+    1.0649524565817727,
+    1.0630864991189366
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 55.57103878259659,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6736755371093595,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_dip16",
+   "lowest": 59.99999987700952,
+   "highest": 60.05503644774672,
+   "one_speed": 0.2168117212188594,
+   "angle": 63.44371261187975,
+   "angle_change": 14.303542305726914,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7931742644371056,
+     1.1168829082231668
+    ],
+    [
+     0.49675494811948046,
+     1.1826419281813931
+    ]
+   ],
+   "reading_at": [
+    1.167,
+    1.167
+   ],
+   "settled": 60.01914402445909,
+   "still_moving": 0.0007237728069316961,
+   "Pe_rise": -0.005287247224652625,
+   "droop": 1038.0,
+   "opening_of_limit": 0.6349853967024253,
+   "opening_low": 0.17497995620154425,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.09842808351881499,
+     0.1456779675469609
+    ],
+    "valve_above_limit": -0.20696328006972492,
+    "valve_low": 0.17497995620154425,
+    "current": 1.0996232993708002
+   },
+   "grid_voltage": [
+    [
+     0.7916775339339849,
+     1.123159347776121
+    ],
+    [
+     0.4947904197689988,
+     1.195326349813424
+    ]
+   ],
+   "converter_V_end": [
+    1.0510030554890226,
+    1.0559906928224283
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 50.10322374117319,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 55.57103878259659,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6683349609374846,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_loss6",
+   "lowest": 59.08290414027742,
+   "highest": 60.0,
+   "one_speed": 0.9225213742094528,
+   "angle": 63.77091565022571,
+   "angle_change": 26.862264856368625,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9683590305015237,
+     1.0566202979127768
+    ],
+    [
+     0.963436916996908,
+     1.0608566538774205
+    ]
+   ],
+   "reading_at": [
+    18.385,
+    18.417
+   ],
+   "settled": 59.296285253340066,
+   "still_moving": 0.09562852098464436,
+   "Pe_rise": 11.759479130622196,
+   "droop": 1198.0,
+   "opening_of_limit": 0.7901365267747549,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     3.6719707204803087
+    ],
+    "pss": [
+     -0.14730399591721682,
+     0.010759727734330385
+    ],
+    "valve_above_limit": -0.11899258931871398,
+    "valve_low": 0.14249300801538592,
+    "current": 1.0232935511961623
+   },
+   "grid_voltage": [
+    [
+     0.9683580204213671,
+     1.0566203021431766
+    ],
+    [
+     0.9634353144166422,
+     1.060856671224611
+    ]
+   ],
+   "converter_V_end": [
+    1.0638084545007631,
+    1.078348247338642
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 57.921935856342316,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6237030029296732,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_short16",
+   "lowest": 59.01540078362317,
+   "highest": 60.04770218593689,
+   "one_speed": 0.9951656430020682,
+   "angle": 63.31112350351914,
+   "angle_change": 44.61458134285253,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.116
+   ],
+   "reading": [
+    [
+     0.5663310769417705,
+     1.1714612474640897
+    ],
+    [
+     0.00668251124936479,
+     1.3004629177081057
+    ]
+   ],
+   "reading_at": [
+    1.117,
+    1.117
+   ],
+   "settled": 59.24030801027551,
+   "still_moving": 0.105235131585391,
+   "Pe_rise": 12.676259147188848,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8126614277696098,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.2472336704800734,
+     0.24949043707532623
+    ],
+    "valve_above_limit": -0.10622097045463125,
+    "valve_low": 0.14249300801538592,
+    "current": 1.0967165268933656
+   },
+   "grid_voltage": [
+    [
+     0.5637926422343607,
+     1.186655401791001
+    ],
+    [
+     0.006628972942462928,
+     1.333085211160311
+    ]
+   ],
+   "converter_V_end": [
+    1.0672468133174442,
+    1.0709951498818486
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 57.921935856342316,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.5764007568359242,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_loss6",
+   "lowest": 58.96488687601881,
+   "highest": 60.0,
+   "one_speed": 1.039997452641342,
+   "angle": 59.91123411536501,
+   "angle_change": 25.627480437944563,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.958125300498776,
+     1.0529354947677745
+    ],
+    [
+     0.9424576467667729,
+     1.04519802984365
+    ]
+   ],
+   "reading_at": [
+    19.734,
+    19.824
+   ],
+   "settled": 59.1618209747185,
+   "still_moving": 0.10704593953294861,
+   "Pe_rise": 11.73369601486693,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9521985014707386,
+   "opening_low": 0.17718342516253707,
+   "over": {
+    "field": [
+     -4.53,
+     4.310053392001288
+    ],
+    "pss": [
+     -0.15940042681332806,
+     0.011171024961346782
+    ],
+    "valve_above_limit": -0.02710344966609124,
+    "valve_low": 0.17718342516253707,
+    "current": 1.0458826166398283
+   },
+   "grid_voltage": [
+    [
+     0.9581245179105784,
+     1.0529355383371097
+    ],
+    [
+     0.9424565612826913,
+     1.0451981375158788
+    ]
+   ],
+   "converter_V_end": [
+    1.0604935653248007,
+    1.064096437603224
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 57.921935856342316,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6595611572265473,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_short16",
+   "lowest": 58.94432209447567,
+   "highest": 60.05668684900195,
+   "one_speed": 1.0612872570745395,
+   "angle": 64.10834737621252,
+   "angle_change": 72.84700334190411,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.115
+   ],
+   "reading": [
+    [
+     0.5755583393772153,
+     1.180507270242249
+    ],
+    [
+     0.005029897591373915,
+     1.351999043419946
+    ]
+   ],
+   "reading_at": [
+    1.117,
+    1.117
+   ],
+   "settled": 59.13043127116421,
+   "still_moving": 0.1098231750743276,
+   "Pe_rise": 12.052645869307064,
+   "droop": 1038.0,
+   "opening_of_limit": 0.958648280667224,
+   "opening_low": 0.17712668332020046,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.2919827097720673,
+     0.25202446842994153
+    ],
+    "valve_above_limit": -0.023446424861684023,
+    "valve_low": 0.17712668332020046,
+    "current": 1.0966765901337143
+   },
+   "grid_voltage": [
+    [
+     0.5734259283267744,
+     1.2132296234414455
+    ],
+    [
+     0.004986256330388418,
+     1.4339328117792485
+    ]
+   ],
+   "converter_V_end": [
+    1.0508543714580008,
+    1.0141904671490432
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 57.921935856342316,
+   "batch": 4,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6282806396484231,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_loss400",
+   "lowest": 59.647689810385295,
+   "highest": 60.0,
+   "one_speed": 0.3537874128072073,
+   "angle": 55.247404893317345,
+   "angle_change": 9.485114479456291,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0186072490498923,
+     1.0527925527695727
+    ],
+    [
+     1.0244621934789329,
+     1.0599566402751401
+    ]
+   ],
+   "reading_at": [
+    18.942,
+    18.91
+   ],
+   "settled": 59.718852030688396,
+   "still_moving": 0.0344041198144745,
+   "Pe_rise": 4.275151970248568,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6110775813816512,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     2.9062570419845444
+    ],
+    "pss": [
+     -0.050904832192956384,
+     0.003711956341194915
+    ],
+    "valve_above_limit": -0.2205190113566038,
+    "valve_low": 0.14249300801538592,
+    "current": 0.9614289841136405
+   },
+   "grid_voltage": [
+    [
+     1.0186070221282026,
+     1.0527925545246608
+    ],
+    [
+     1.0244616949597036,
+     1.0599566677802306
+    ]
+   ],
+   "converter_V_end": [
+    1.0683484543664248,
+    1.0777676982055413
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 29.06579452753067,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6324768066406105,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_dip16",
+   "lowest": 59.99999999383986,
+   "highest": 60.04789435299572,
+   "one_speed": 0.19974723139980102,
+   "angle": 62.198330931324065,
+   "angle_change": 11.742897452222227,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7886798198143659,
+     1.115191379772291
+    ],
+    [
+     0.498055702866118,
+     1.1781144615908072
+    ]
+   ],
+   "reading_at": [
+    1.168,
+    1.168
+   ],
+   "settled": 60.01708967509992,
+   "still_moving": 0.0006570611736567943,
+   "Pe_rise": -0.004679448971058042,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5106627729934105,
+   "opening_low": 0.14086729615081753,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10904738370809136,
+     0.13705208683566578
+    ],
+    "valve_above_limit": -0.2774542077127363,
+    "valve_low": 0.14086729615081753,
+    "current": 1.0995751628503445
+   },
+   "grid_voltage": [
+    [
+     0.7872306503862807,
+     1.1216954532364176
+    ],
+    [
+     0.4963755273672144,
+     1.1898916841587006
+    ]
+   ],
+   "converter_V_end": [
+    1.0555239820914084,
+    1.0730156945769704
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.050000000000000044
+   ],
+   "second_way": 0,
+   "shunt": 70.37676004276729,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 29.06579452753067,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6244659423827982,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_loss400",
+   "lowest": 59.60122908971,
+   "highest": 60.0,
+   "one_speed": 0.4001122993625666,
+   "angle": 53.452638814531,
+   "angle_change": 9.14972170697561,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0119380495286234,
+     1.0491522852649302
+    ],
+    [
+     1.005679105492358,
+     1.0442119671092893
+    ]
+   ],
+   "reading_at": [
+    20.0,
+    20.0
+   ],
+   "settled": 59.66584824657302,
+   "still_moving": 0.037813846485310776,
+   "Pe_rise": 4.313563416295809,
+   "droop": 1038.0,
+   "opening_of_limit": 0.7501687915005452,
+   "opening_low": 0.17718342516253707,
+   "over": {
+    "field": [
+     -4.53,
+     3.3718533729637508
+    ],
+    "pss": [
+     -0.05615639524690623,
+     0.0038626141011616974
+    ],
+    "valve_above_limit": -0.14165429521919093,
+    "valve_low": 0.17718342516253707,
+    "current": 0.9791740941224094
+   },
+   "grid_voltage": [
+    [
+     1.011937771859541,
+     1.0491526308451462
+    ],
+    [
+     1.0056787409107601,
+     1.0442123403928043
+    ]
+   ],
+   "converter_V_end": [
+    1.0649523697540126,
+    1.0630863700413267
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 29.06579452753067,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6736755371093595,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_dip16",
+   "lowest": 59.99999987700952,
+   "highest": 60.055056060921885,
+   "one_speed": 0.2169177847620013,
+   "angle": 63.46035308897204,
+   "angle_change": 14.320182782819217,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7932030833446014,
+     1.1160927180368114
+    ],
+    [
+     0.49688520329250896,
+     1.18053499749331
+    ]
+   ],
+   "reading_at": [
+    1.168,
+    1.168
+   ],
+   "settled": 60.019142844476455,
+   "still_moving": 0.0007244874533519144,
+   "Pe_rise": -0.00529243247532063,
+   "droop": 1038.0,
+   "opening_of_limit": 0.6349853967024253,
+   "opening_low": 0.17497863028314492,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.09833187832861473,
+     0.14556623329435273
+    ],
+    "valve_above_limit": -0.20696328006972492,
+    "valve_low": 0.17497863028314492,
+    "current": 1.099623180715949
+   },
+   "grid_voltage": [
+    [
+     0.791708315483361,
+     1.1229895074124296
+    ],
+    [
+     0.49473293952053404,
+     1.1951767556344748
+    ]
+   ],
+   "converter_V_end": [
+    1.0510029488128783,
+    1.0559905894821469
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 50.10322374117319,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 29.06579452753067,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6683349609374846,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_loss6",
+   "lowest": 59.08290413380184,
+   "highest": 60.0,
+   "one_speed": 0.9225214084861189,
+   "angle": 63.7710164878978,
+   "angle_change": 26.862264619008258,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9683592427448565,
+     1.0566202985096296
+    ],
+    [
+     0.9634366885668282,
+     1.06085664641235
+    ]
+   ],
+   "reading_at": [
+    18.384,
+    18.418
+   ],
+   "settled": 59.29628531844914,
+   "still_moving": 0.09562846503593292,
+   "Pe_rise": 11.759481442929756,
+   "droop": 1198.0,
+   "opening_of_limit": 0.790136536602719,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     3.671799543263254
+    ],
+    "pss": [
+     -0.1473425817151465,
+     0.010759723175333719
+    ],
+    "valve_above_limit": -0.11899258374625837,
+    "valve_low": 0.14249300801538592,
+    "current": 1.023293830688538
+   },
+   "grid_voltage": [
+    [
+     0.9683582170381183,
+     1.0566203125696905
+    ],
+    [
+     0.9634350558060282,
+     1.060856653190939
+    ]
+   ],
+   "converter_V_end": [
+    1.0638084481901164,
+    1.0783482359017502
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 30.06986314058304,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6237030029296732,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_short16",
+   "lowest": 59.01540124736411,
+   "highest": 60.04770949291699,
+   "one_speed": 0.9951681468325017,
+   "angle": 63.3342057463023,
+   "angle_change": 44.627624370359584,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.116
+   ],
+   "reading": [
+    [
+     0.5664376503816748,
+     1.166093819422596
+    ],
+    [
+     0.006691355151004207,
+     1.2867502298220899
+    ]
+   ],
+   "reading_at": [
+    1.118,
+    1.118
+   ],
+   "settled": 59.24030529113277,
+   "still_moving": 0.1052364444884406,
+   "Pe_rise": 12.676264119962156,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8126617182558928,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.24597509436284204,
+     0.24949218054616232
+    ],
+    "valve_above_limit": -0.10622080574890874,
+    "valve_low": 0.14249300801538592,
+    "current": 1.0966927261279629
+   },
+   "grid_voltage": [
+    [
+     0.5636547172710284,
+     1.1860881273635866
+    ],
+    [
+     0.0066280715848806284,
+     1.33206588136626
+    ]
+   ],
+   "converter_V_end": [
+    1.0672468466140277,
+    1.0709951917429574
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 30.06986314058304,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.5764007568359242,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_loss6",
+   "lowest": 58.96488683013853,
+   "highest": 60.0,
+   "one_speed": 1.0399974776134677,
+   "angle": 59.911207842607,
+   "angle_change": 25.627480333297495,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9581253077560283,
+     1.0529354877537243
+    ],
+    [
+     0.9424577197160011,
+     1.0451980238721985
+    ]
+   ],
+   "reading_at": [
+    19.73,
+    19.826
+   ],
+   "settled": 59.16182099555207,
+   "still_moving": 0.10704590475018172,
+   "Pe_rise": 11.733702033907305,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9521985111000835,
+   "opening_low": 0.17718342516253707,
+   "over": {
+    "field": [
+     -4.53,
+     4.310122287067275
+    ],
+    "pss": [
+     -0.15937468935717614,
+     0.011171014431718557
+    ],
+    "valve_above_limit": -0.027103444206252658,
+    "valve_low": 0.17718342516253707,
+    "current": 1.045882613095566
+   },
+   "grid_voltage": [
+    [
+     0.95812452147234,
+     1.0529354964126867
+    ],
+    [
+     0.9424565724885566,
+     1.0451980425989587
+    ]
+   ],
+   "converter_V_end": [
+    1.060493541220037,
+    1.0640963902112555
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 30.06986314058304,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6595611572265473,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_short16",
+   "lowest": 58.94431832979435,
+   "highest": 60.05669312573418,
+   "one_speed": 1.061290122419282,
+   "angle": 64.04295325172981,
+   "angle_change": 72.83764494044132,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.116
+   ],
+   "reading": [
+    [
+     0.5755367426056623,
+     1.1799476220457503
+    ],
+    [
+     0.005036957291116292,
+     1.352300388486599
+    ]
+   ],
+   "reading_at": [
+    1.118,
+    1.118
+   ],
+   "settled": 59.13043925978504,
+   "still_moving": 0.10982298770413501,
+   "Pe_rise": 12.052671482392025,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9586495902166708,
+   "opening_low": 0.17712679159189837,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.29180886637580017,
+     0.2520069384254745
+    ],
+    "valve_above_limit": -0.02344568234714761,
+    "valve_low": 0.17712679159189837,
+    "current": 1.096658685338319
+   },
+   "grid_voltage": [
+    [
+     0.5733179539076441,
+     1.2127049607957465
+    ],
+    [
+     0.004985439579338059,
+     1.4339538242780934
+    ]
+   ],
+   "converter_V_end": [
+    1.0508545059963448,
+    1.0141905130350548
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 30.06986314058304,
+   "batch": 4,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6282806396484231,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_loss400",
+   "lowest": 59.64768975988941,
+   "highest": 60.0,
+   "one_speed": 0.35378748842748553,
+   "angle": 55.247427211221044,
+   "angle_change": 9.485115263640418,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0186072552599623,
+     1.0527925548033372
+    ],
+    [
+     1.0244622227810076,
+     1.0599566319075555
+    ]
+   ],
+   "reading_at": [
+    18.945,
+    18.91
+   ],
+   "settled": 59.71885202101572,
+   "still_moving": 0.03440410390145682,
+   "Pe_rise": 4.275157487642331,
+   "droop": 1198.0,
+   "opening_of_limit": 0.611077599351829,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     2.906493329313712
+    ],
+    "pss": [
+     -0.05001273647708925,
+     0.0037119624258475648
+    ],
+    "valve_above_limit": -0.22051900116751294,
+    "valve_low": 0.14249300801538592,
+    "current": 0.9614290315405832
+   },
+   "grid_voltage": [
+    [
+     1.0186069860709988,
+     1.0527925611073634
+    ],
+    [
+     1.0244616446970713,
+     1.059956633131926
+    ]
+   ],
+   "converter_V_end": [
+    1.0683484471441065,
+    1.0777676868353683
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 10.564266204833984,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6324768066406105,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_dip16",
+   "lowest": 59.99999999383986,
+   "highest": 60.04795435458339,
+   "one_speed": 0.19979880414062665,
+   "angle": 62.239409204963785,
+   "angle_change": 11.78397572586195,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7883816086218038,
+     1.1124505943454408
+    ],
+    [
+     0.49847531984248644,
+     1.1731813264036437
+    ]
+   ],
+   "reading_at": [
+    1.17,
+    1.17
+   ],
+   "settled": 60.017071778497844,
+   "still_moving": 0.0006630508534822797,
+   "Pe_rise": -0.004721789622822159,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5106627729934105,
+   "opening_low": 0.1408524939870744,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10617387635063352,
+     0.13568325970848397
+    ],
+    "valve_above_limit": -0.2774542077127363,
+    "valve_low": 0.1408524939870744,
+    "current": 1.099574721270511
+   },
+   "grid_voltage": [
+    [
+     0.7871016666495099,
+     1.121545382617593
+    ],
+    [
+     0.49640793379995574,
+     1.1896200883841619
+    ]
+   ],
+   "converter_V_end": [
+    1.0555231238259122,
+    1.0730148718395696
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.040000000000000036
+   ],
+   "second_way": 0,
+   "shunt": 70.37676004276729,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 10.564266204833984,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6244659423827982,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_loss400",
+   "lowest": 59.601228991178495,
+   "highest": 60.0,
+   "one_speed": 0.40011242028384647,
+   "angle": 53.452433513567726,
+   "angle_change": 9.149722934913576,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.011937922360149,
+     1.0491522440032819
+    ],
+    [
+     1.005679063413308,
+     1.044211905202319
+    ]
+   ],
+   "reading_at": [
+    20.0,
+    20.0
+   ],
+   "settled": 59.66584826493666,
+   "still_moving": 0.03781382810760686,
+   "Pe_rise": 4.313580122201872,
+   "droop": 1038.0,
+   "opening_of_limit": 0.7501688249130787,
+   "opening_low": 0.17718342516253707,
+   "over": {
+    "field": [
+     -4.53,
+     3.371853720518932
+    ],
+    "pss": [
+     -0.054998263304363054,
+     0.0038624763751894386
+    ],
+    "valve_above_limit": -0.1416542762742844,
+    "valve_low": 0.17718342516253707,
+    "current": 0.9791741900023326
+   },
+   "grid_voltage": [
+    [
+     1.011937617954294,
+     1.049152581083269
+    ],
+    [
+     1.005678723587196,
+     1.044212265812378
+    ]
+   ],
+   "converter_V_end": [
+    1.0649523093073725,
+    1.0630862700811452
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 10.564266204833984,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6736755371093595,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_dip16",
+   "lowest": 59.99999987700952,
+   "highest": 60.05528928209191,
+   "one_speed": 0.2171724042625628,
+   "angle": 63.47924230804536,
+   "angle_change": 14.339072001892529,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7929460364014986,
+     1.1131547093731684
+    ],
+    [
+     0.497481995753002,
+     1.1742924126487364
+    ]
+   ],
+   "reading_at": [
+    1.17,
+    1.17
+   ],
+   "settled": 60.019153192216415,
+   "still_moving": 0.0007319478854724629,
+   "Pe_rise": -0.005346592510700188,
+   "droop": 1038.0,
+   "opening_of_limit": 0.6349853967024253,
+   "opening_low": 0.17495701015654672,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.09653003157076556,
+     0.14387914935697468
+    ],
+    "valve_above_limit": -0.20696328006972492,
+    "valve_low": 0.17495701015654672,
+    "current": 1.0996235137341832
+   },
+   "grid_voltage": [
+    [
+     0.7915638684461601,
+     1.1226662319327065
+    ],
+    [
+     0.49487034976593963,
+     1.1946893533229408
+    ]
+   ],
+   "converter_V_end": [
+    1.0510018479927845,
+    1.055989518935009
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 50.10322374117319,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 10.564266204833984,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6683349609374846,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_loss6",
+   "lowest": 59.082904103388955,
+   "highest": 60.0,
+   "one_speed": 0.9225215914229724,
+   "angle": 63.771567482089004,
+   "angle_change": 26.86226349167719,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9683612021414296,
+     1.0566202973060816
+    ],
+    [
+     0.9634355875955417,
+     1.0608566480062709
+    ]
+   ],
+   "reading_at": [
+    18.385,
+    18.415
+   ],
+   "settled": 59.29628579173178,
+   "still_moving": 0.09562817593020745,
+   "Pe_rise": 11.759479411485332,
+   "droop": 1198.0,
+   "opening_of_limit": 0.7901365980287322,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     3.6656234592464605
+    ],
+    "pss": [
+     -0.14504144981578615,
+     0.010759707690163406
+    ],
+    "valve_above_limit": -0.11899254891770888,
+    "valve_low": 0.14249300801538592,
+    "current": 1.02329529779748
+   },
+   "grid_voltage": [
+    [
+     0.9683599625811024,
+     1.056620300387436
+    ],
+    [
+     0.9634338887879907,
+     1.0608566534165953
+    ]
+   ],
+   "converter_V_end": [
+    1.0638084341074734,
+    1.0783482234246649
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 10.577489912509918,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6237030029296732,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_Q_short16",
+   "lowest": 59.015400697363894,
+   "highest": 60.04776300819061,
+   "one_speed": 0.9951788923338055,
+   "angle": 63.44704277061758,
+   "angle_change": 44.65964419786161,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.12
+   ],
+   "reading": [
+    [
+     0.5671463213071902,
+     1.1710416273955002
+    ],
+    [
+     0.00671293430161915,
+     1.3086009392612006
+    ]
+   ],
+   "reading_at": [
+    1.12,
+    1.12
+   ],
+   "settled": 59.240296000823214,
+   "still_moving": 0.10524183110796126,
+   "Pe_rise": 12.676275281360283,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8126634135705926,
+   "opening_low": 0.14249300801538592,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.2428655061649706,
+     0.245606521084679
+    ],
+    "valve_above_limit": -0.106219844505474,
+    "valve_low": 0.14249300801538592,
+    "current": 1.0965813085233629
+   },
+   "grid_voltage": [
+    [
+     0.5639406180320838,
+     1.183051909155017
+    ],
+    [
+     0.00661675840926021,
+     1.3300274161908814
+    ]
+   ],
+   "converter_V_end": [
+    1.0672471414506495,
+    1.0709954779316544
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 10.577489912509918,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.5764007568359242,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_loss6",
+   "lowest": 58.96488682173489,
+   "highest": 60.0,
+   "one_speed": 1.0399976460079392,
+   "angle": 59.91200093183195,
+   "angle_change": 25.627478844546307,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9581244622489847,
+     1.0529354843758822
+    ],
+    [
+     0.942456482991915,
+     1.04519801927642
+    ]
+   ],
+   "reading_at": [
+    19.73,
+    19.830000000000002
+   ],
+   "settled": 59.16182167667589,
+   "still_moving": 0.10704571479618163,
+   "Pe_rise": 11.73369799851707,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9521984644677531,
+   "opening_low": 0.17718342516253707,
+   "over": {
+    "field": [
+     -4.53,
+     4.308942664550488
+    ],
+    "pss": [
+     -0.15684712999734624,
+     0.011170999876361734
+    ],
+    "valve_above_limit": -0.027103470646783978,
+    "valve_low": 0.17718342516253707,
+    "current": 1.0458843337284887
+   },
+   "grid_voltage": [
+    [
+     0.9581235894358537,
+     1.0529354938805737
+    ],
+    [
+     0.9424549870553222,
+     1.0451980396228147
+    ]
+   ],
+   "converter_V_end": [
+    1.0604935509708628,
+    1.064096417701617
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 10.577489912509918,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6595611572265473,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_Q_short16",
+   "lowest": 58.94432644440737,
+   "highest": 60.05674058999992,
+   "one_speed": 1.0612851106744094,
+   "angle": 64.17183835137558,
+   "angle_change": 72.8637912135437,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.115
+   ],
+   "reading": [
+    [
+     0.5754664763962525,
+     1.1499457779587514
+    ],
+    [
+     0.005054742653473655,
+     1.2723994518977104
+    ]
+   ],
+   "reading_at": [
+    1.12,
+    1.12
+   ],
+   "settled": 59.13041705352398,
+   "still_moving": 0.10982439082723905,
+   "Pe_rise": 12.052629956481884,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9586470603162759,
+   "opening_low": 0.17712820214234826,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.29069945322579793,
+     0.24826442039342939
+    ],
+    "valve_above_limit": -0.023447116800671575,
+    "valve_low": 0.17712820214234826,
+    "current": 1.0965392087788681
+   },
+   "grid_voltage": [
+    [
+     0.572998091959803,
+     1.2083304903434724
+    ],
+    [
+     0.004978396937389251,
+     1.4263836707807367
+    ]
+   ],
+   "converter_V_end": [
+    1.0508540627434344,
+    1.0141902008578814
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 10.577489912509918,
+   "batch": 4,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6282806396484231,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss400",
+   "lowest": 59.63013830476628,
+   "highest": 60.0,
+   "one_speed": 0.3734705026496567,
+   "angle": 55.28801531165226,
+   "angle_change": 10.426607660775101,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0237968947699685,
+     1.043912633178576
+    ],
+    [
+     1.0245233093936785,
+     1.0461313717720668
+    ]
+   ],
+   "reading_at": [
+    1.032,
+    17.208000000000002
+   ],
+   "settled": 59.73165591854649,
+   "still_moving": 0.03834412215328764,
+   "Pe_rise": 4.18684426418506,
+   "droop": 1198.0,
+   "opening_of_limit": 0.616692902551373,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     2.9531288715694637
+    ],
+    "pss": [
+     -0.05137582908330544,
+     0.004908893309256174
+    ],
+    "valve_above_limit": -0.21733512425337154,
+    "valve_low": 0.14250794790501695,
+    "current": 0.9622804396368743
+   },
+   "grid_voltage": [
+    [
+     1.023796796105748,
+     1.044194771404232
+    ],
+    [
+     1.0245231762729807,
+     1.0461313738493592
+    ]
+   ],
+   "converter_V_end": [
+    1.049375571034608,
+    1.0431735901922528
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 42.780124759674074,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_dip16",
+   "lowest": 59.999999992982886,
+   "highest": 60.046742793582965,
+   "one_speed": 0.1984910012651724,
+   "angle": 60.621488732270784,
+   "angle_change": 11.369681520937087,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7921544062594088,
+     1.1283550279306054
+    ],
+    [
+     0.4984165310311623,
+     1.1754825091886487
+    ]
+   ],
+   "reading_at": [
+    1.167,
+    1.167
+   ],
+   "settled": 60.017510534056676,
+   "still_moving": 0.0006975713429109055,
+   "Pe_rise": -0.003549903566861523,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5107163141851747,
+   "opening_low": 0.14102549899284006,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10759327325186446,
+     0.13556598730472513
+    ],
+    "valve_above_limit": -0.27742384985700597,
+    "valve_low": 0.14102549899284006,
+    "current": 1.0996018933326523
+   },
+   "grid_voltage": [
+    [
+     0.7907395320702615,
+     1.1319833720231902
+    ],
+    [
+     0.49663154511348834,
+     1.1844883638815251
+    ]
+   ],
+   "converter_V_end": [
+    1.0494179262338268,
+    1.043203633965211
+   ],
+   "long_high": [
+    0.050000000000000044,
+    0.050000000000000044
+   ],
+   "second_way": 0,
+   "shunt": 69.32541032702838,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 42.780124759674074,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6271362304687356,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss400",
+   "lowest": 59.5762343429014,
+   "highest": 60.0,
+   "one_speed": 0.42736303191081043,
+   "angle": 56.86897382887154,
+   "angle_change": 9.975346639645434,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0225047104108,
+     1.0442692317037512
+    ],
+    [
+     1.027100758698658,
+     1.046708325412695
+    ]
+   ],
+   "reading_at": [
+    17.772000000000002,
+    17.837
+   ],
+   "settled": 59.68731938222696,
+   "still_moving": 0.04742921406747763,
+   "Pe_rise": 4.190015691121312,
+   "droop": 1038.0,
+   "opening_of_limit": 0.7581728289188692,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.3740188461472282
+    ],
+    "pss": [
+     -0.056251322966453486,
+     0.005603878179459322
+    ],
+    "valve_above_limit": -0.13711600600300122,
+    "valve_low": 0.17717668464879813,
+    "current": 0.9570803215974814
+   },
+   "grid_voltage": [
+    [
+     1.0225045971335929,
+     1.0442692464823444
+    ],
+    [
+     1.0271006280670292,
+     1.046708337318949
+    ]
+   ],
+   "converter_V_end": [
+    1.0501726272223624,
+    1.0682325754780309
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 42.780124759674074,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6847381591796717,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_dip16",
+   "lowest": 58.88276564452467,
+   "highest": 60.05063892659816,
+   "one_speed": 1.1268391083783502,
+   "angle": 68.32018024585695,
+   "angle_change": 46.21118597432595,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.167
+   ],
+   "reading": [
+    [
+     0.7934498990328733,
+     1.144679199719437
+    ],
+    [
+     0.49851942958977313,
+     1.2132222406774287
+    ]
+   ],
+   "reading_at": [
+    1.167,
+    1.167
+   ],
+   "settled": 59.135745533031624,
+   "still_moving": 0.1278866234086956,
+   "Pe_rise": 12.239758532067064,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9784505188578344,
+   "opening_low": 0.17665331562569903,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.18672396157339935,
+     0.14682157156024203
+    ],
+    "valve_above_limit": -0.01221855580760789,
+    "valve_low": 0.17665331562569903,
+    "current": 1.099573530465001
+   },
+   "grid_voltage": [
+    [
+     0.7918598100489304,
+     1.148571374528004
+    ],
+    [
+     0.495716443553709,
+     1.2261882872083776
+    ]
+   ],
+   "converter_V_end": [
+    1.0501779899399413,
+    1.03996420403348
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 50.50625375427389,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 42.780124759674074,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6565093994140474,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T12_V_dip16",
+   "lowest": 59.99999998865589,
+   "highest": 60.07669178183583,
+   "one_speed": 0.2978860339419837,
+   "angle": 74.60888555893081,
+   "angle_change": 20.065259513389474,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7913158669790861,
+     1.1240950103197371
+    ],
+    [
+     0.5026006958082235,
+     1.1565410052748515
+    ]
+   ],
+   "reading_at": [
+    1.167,
+    1.167
+   ],
+   "settled": 60.01508758425712,
+   "still_moving": 0.002275830523286353,
+   "Pe_rise": -0.011524220114847994,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6677012470870877,
+   "opening_low": 0.18236260805649807,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10826807232438562,
+     0.17747178931274973
+    ],
+    "valve_above_limit": -0.1884133929016213,
+    "valve_low": 0.18236260805649807,
+    "current": 1.0787734126826645
+   },
+   "grid_voltage": [
+    [
+     0.7888103309342713,
+     1.129510013978618
+    ],
+    [
+     0.49910382884469107,
+     1.1639411136877882
+    ]
+   ],
+   "converter_V_end": [
+    1.034855643532077,
+    1.0321812490744184
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 66.90935095141349,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 42.780124759674074,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss6",
+   "lowest": 59.04242432831505,
+   "highest": 60.0,
+   "one_speed": 0.9649717807771576,
+   "angle": 65.8959377680052,
+   "angle_change": 27.011700463757954,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9697471455442022,
+     1.0549002825189353
+    ],
+    [
+     0.987151543880699,
+     1.0478592616823117
+    ]
+   ],
+   "reading_at": [
+    17.422,
+    17.417
+   ],
+   "settled": 59.30695977225218,
+   "still_moving": 0.1023720757341886,
+   "Pe_rise": 11.782578821384849,
+   "droop": 1198.0,
+   "opening_of_limit": 0.803731500046256,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     3.422716826347191
+    ],
+    "pss": [
+     -0.14888087777369405,
+     0.012691872061599344
+    ],
+    "valve_above_limit": -0.1112842394737728,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0020420227912195
+   },
+   "grid_voltage": [
+    [
+     0.9697467009278466,
+     1.0549003030793456
+    ],
+    [
+     0.9871507047453936,
+     1.0478592896675913
+    ]
+   ],
+   "converter_V_end": [
+    1.0613541395600221,
+    1.0431303916582397
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 43.21882619857788,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6275177001952981,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_short16",
+   "lowest": 58.96620913002991,
+   "highest": 60.04668060850987,
+   "one_speed": 1.0444568498293711,
+   "angle": 65.81077636716971,
+   "angle_change": 42.90704634340088,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.116
+   ],
+   "reading": [
+    [
+     0.57016308660695,
+     1.1794657862900388
+    ],
+    [
+     0.00664858996924883,
+     1.2991889255110158
+    ]
+   ],
+   "reading_at": [
+    1.117,
+    1.117
+   ],
+   "settled": 59.24016374207323,
+   "still_moving": 0.11454625945822883,
+   "Pe_rise": 12.874056800054579,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8279103449011534,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.2457500921088721,
+     0.24820346349136932
+    ],
+    "valve_above_limit": -0.09757483444104598,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0967070572561166
+   },
+   "grid_voltage": [
+    [
+     0.5670571075862668,
+     1.1944136101068785
+    ],
+    [
+     0.006592627445399648,
+     1.3313178345680583
+    ]
+   ],
+   "converter_V_end": [
+    1.0493532170790338,
+    1.070409568787306
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 43.21882619857788,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.5805969238281117,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss6",
+   "lowest": 58.90118834554097,
+   "highest": 60.0,
+   "one_speed": 1.1044495509704066,
+   "angle": 64.29269829012496,
+   "angle_change": 25.44511843783931,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9630977324770802,
+     1.0559540153887284
+    ],
+    [
+     0.992232893512262,
+     1.0489161496223656
+    ]
+   ],
+   "reading_at": [
+    18.133,
+    18.178
+   ],
+   "settled": 59.183737677771674,
+   "still_moving": 0.12488249164209919,
+   "Pe_rise": 11.740597822226857,
+   "droop": 1038.0,
+   "opening_of_limit": 0.972823131037362,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.9634155077566655
+    ],
+    "pss": [
+     -0.15986835676481387,
+     0.014284888562519027
+    ],
+    "valve_above_limit": -0.015409284701815795,
+    "valve_low": 0.17717668464879813,
+    "current": 1.0181111783968506
+   },
+   "grid_voltage": [
+    [
+     0.9630971351116213,
+     1.0559541066879783
+    ],
+    [
+     0.992232400181121,
+     1.0489162671217853
+    ]
+   ],
+   "converter_V_end": [
+    1.062907849976979,
+    1.0682052470059207
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 43.21882619857788,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6664276123046722,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_short16",
+   "lowest": 58.90381195248498,
+   "highest": 60.056730684724506,
+   "one_speed": 1.104231989425599,
+   "angle": 64.82585391045389,
+   "angle_change": 71.54237332415218,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.114
+   ],
+   "reading": [
+    [
+     0.5750195768172354,
+     1.1845006754894711
+    ],
+    [
+     0.00506363595903406,
+     1.3471560116453645
+    ]
+   ],
+   "reading_at": [
+    1.117,
+    1.117
+   ],
+   "settled": 59.14915197983934,
+   "still_moving": 0.1256820076146773,
+   "Pe_rise": 12.023749372847508,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9714984060710005,
+   "opening_low": 0.17712281213457137,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.30695711843853346,
+     0.2538236229224133
+    ],
+    "valve_above_limit": -0.016160403757742747,
+    "valve_low": 0.17712281213457137,
+    "current": 1.096589540596836
+   },
+   "grid_voltage": [
+    [
+     0.5724110011520316,
+     1.2268088102916077
+    ],
+    [
+     0.005006538956475979,
+     1.4581095998852003
+    ]
+   ],
+   "converter_V_end": [
+    1.0501778782668947,
+    1.0167775624108846
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 43.21882619857788,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6351470947265478,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S12_V_dip16",
+   "lowest": 59.99999965059011,
+   "highest": 60.08283990104443,
+   "one_speed": 0.3236489588815506,
+   "angle": 76.66770547669157,
+   "angle_change": 24.07803408874354,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7954604330782248,
+     1.1450788236601919
+    ],
+    [
+     0.5042936370429304,
+     1.1999425979934237
+    ]
+   ],
+   "reading_at": [
+    1.167,
+    1.167
+   ],
+   "settled": 60.018035084687526,
+   "still_moving": 0.002476346051694129,
+   "Pe_rise": -0.011149072938968219,
+   "droop": 1038.0,
+   "opening_of_limit": 0.8314342615090029,
+   "opening_low": 0.22740657821990581,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10471641994655023,
+     0.19749607176675532
+    ],
+    "valve_above_limit": -0.09557677372439538,
+    "valve_low": 0.22740657821990581,
+    "current": 1.0942438495733924
+   },
+   "grid_voltage": [
+    [
+     0.7923462045871812,
+     1.15418319070334
+    ],
+    [
+     0.49889214448520375,
+     1.2147520000926137
+    ]
+   ],
+   "converter_V_end": [
+    1.0377474438301888,
+    1.0629621910362277
+   ],
+   "long_high": [
+    0.030000000000000027,
+    0.040000000000000036
+   ],
+   "second_way": 0,
+   "shunt": 49.30421085074701,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 43.21882619857788,
+   "batch": 5,
+   "dt": 0.001,
+   "tend": 20,
+   "swing_hz": 0.6874084472656091,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss400",
+   "lowest": 59.630138300654565,
+   "highest": 60.0,
+   "one_speed": 0.37347050622088385,
+   "angle": 55.288011350696806,
+   "angle_change": 10.426607732468977,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.023796901284024,
+     1.0439061248102888
+    ],
+    [
+     1.0245233144573036,
+     1.0461313713144098
+    ]
+   ],
+   "reading_at": [
+    1.032,
+    17.208000000000002
+   ],
+   "settled": 59.73165591279514,
+   "still_moving": 0.03834412167438117,
+   "Pe_rise": 4.1868435628732605,
+   "droop": 1198.0,
+   "opening_of_limit": 0.616692903408497,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     2.9531288312819517
+    ],
+    "pss": [
+     -0.05137370987489594,
+     0.0049088914584109605
+    ],
+    "valve_above_limit": -0.21733512376738218,
+    "valve_low": 0.14250794790501695,
+    "current": 0.9622804045326302
+   },
+   "grid_voltage": [
+    [
+     1.0237967984494034,
+     1.04419148227439
+    ],
+    [
+     1.0245231812597835,
+     1.046131375309349
+    ]
+   ],
+   "converter_V_end": [
+    1.0493755734718024,
+    1.043173593763531
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 23.85371150970459,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_dip16",
+   "lowest": 59.999999992982886,
+   "highest": 60.046729790514796,
+   "one_speed": 0.19851309050351204,
+   "angle": 60.632072312389596,
+   "angle_change": 11.380265101055906,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7921553313103774,
+     1.1281349488658226
+    ],
+    [
+     0.498649052184435,
+     1.174167566323215
+    ]
+   ],
+   "reading_at": [
+    1.168,
+    1.168
+   ],
+   "settled": 60.01750634377221,
+   "still_moving": 0.0006975925389078944,
+   "Pe_rise": -0.0035499721989382116,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5107163141851747,
+   "opening_low": 0.14102571690542032,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10762691138176117,
+     0.13542954038986316
+    ],
+    "valve_above_limit": -0.27742384985700597,
+    "valve_low": 0.14102571690542032,
+    "current": 1.0996016295015165
+   },
+   "grid_voltage": [
+    [
+     0.7907062996092656,
+     1.132110739979637
+    ],
+    [
+     0.4966167176215379,
+     1.1843521883661143
+    ]
+   ],
+   "converter_V_end": [
+    1.0494179263370604,
+    1.0432036341058777
+   ],
+   "long_high": [
+    0.050000000000000044,
+    0.050000000000000044
+   ],
+   "second_way": 0,
+   "shunt": 69.32541032702838,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 23.85371150970459,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6271362304687356,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss400",
+   "lowest": 59.576234341517896,
+   "highest": 60.0,
+   "one_speed": 0.4273630368742691,
+   "angle": 56.868975653309285,
+   "angle_change": 9.975346643487747,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.022504709950093,
+     1.0442692313667385
+    ],
+    [
+     1.027100761056233,
+     1.0467083268653115
+    ]
+   ],
+   "reading_at": [
+    17.774,
+    17.834
+   ],
+   "settled": 59.687319372981996,
+   "still_moving": 0.04742920725980665,
+   "Pe_rise": 4.190014216343059,
+   "droop": 1038.0,
+   "opening_of_limit": 0.758172830266928,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.374018840327313
+    ],
+    "pss": [
+     -0.05624909104015326,
+     0.005603880593687625
+    ],
+    "valve_above_limit": -0.1371160052386518,
+    "valve_low": 0.17717668464879813,
+    "current": 0.9570803232089198
+   },
+   "grid_voltage": [
+    [
+     1.0225045944002653,
+     1.0442692328334944
+    ],
+    [
+     1.0271006242878564,
+     1.046708328361142
+    ]
+   ],
+   "converter_V_end": [
+    1.0501726371974878,
+    1.0682325909158934
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 23.85371150970459,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6847381591796717,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_dip16",
+   "lowest": 58.88277839003137,
+   "highest": 60.05070518306944,
+   "one_speed": 1.1268321385297004,
+   "angle": 68.32445740883655,
+   "angle_change": 46.25849435963183,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.168
+   ],
+   "reading": [
+    [
+     0.7934326948539064,
+     1.1409573863273477
+    ],
+    [
+     0.4989108574185265,
+     1.2091337707521845
+    ]
+   ],
+   "reading_at": [
+    1.168,
+    1.168
+   ],
+   "settled": 59.135699253961015,
+   "still_moving": 0.12790264527236084,
+   "Pe_rise": 12.239751039567555,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9784473444383909,
+   "opening_low": 0.17664460129126833,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.18477345227584965,
+     0.14679049947429498
+    ],
+    "valve_above_limit": -0.012220355703432384,
+    "valve_low": 0.17664460129126833,
+    "current": 1.0995737551733595
+   },
+   "grid_voltage": [
+    [
+     0.7918092538256082,
+     1.1458301860012712
+    ],
+    [
+     0.495656197397768,
+     1.2248426899943894
+    ]
+   ],
+   "converter_V_end": [
+    1.0501781651931252,
+    1.0399646284720714
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 50.50625375427389,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 23.85371150970459,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6565093994140474,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T12_V_dip16",
+   "lowest": 59.99999998865589,
+   "highest": 60.07676550612814,
+   "one_speed": 0.2980818152452598,
+   "angle": 74.63982180043396,
+   "angle_change": 20.096195754892648,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7919235151830144,
+     1.1224420687185694
+    ],
+    [
+     0.5033056360634836,
+     1.1550119202695481
+    ]
+   ],
+   "reading_at": [
+    1.168,
+    1.168
+   ],
+   "settled": 60.01507205281617,
+   "still_moving": 0.0022819525191323433,
+   "Pe_rise": -0.011556052672783146,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6677012470870877,
+   "opening_low": 0.18235425561337826,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10799061888411676,
+     0.17750936115198468
+    ],
+    "valve_above_limit": -0.1884133929016213,
+    "valve_low": 0.18235425561337826,
+    "current": 1.0789791635193768
+   },
+   "grid_voltage": [
+    [
+     0.7887988961697697,
+     1.128916504413245
+    ],
+    [
+     0.4990303761912349,
+     1.1634700525573483
+    ]
+   ],
+   "converter_V_end": [
+    1.03485565009342,
+    1.0321812556512246
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 66.90935095141349,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 23.85371150970459,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss6",
+   "lowest": 59.04242432850507,
+   "highest": 60.0,
+   "one_speed": 0.964971833760796,
+   "angle": 65.89598774824194,
+   "angle_change": 27.01170044464002,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9697471248485057,
+     1.054900281804532
+    ],
+    [
+     0.9871515014619778,
+     1.0478592573160546
+    ]
+   ],
+   "reading_at": [
+    17.424,
+    17.418
+   ],
+   "settled": 59.30695980752033,
+   "still_moving": 0.10237204040990144,
+   "Pe_rise": 11.782578662793416,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8037315016568545,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     3.422717408557061
+    ],
+    "pss": [
+     -0.14889827391790486,
+     0.012691859687306156
+    ],
+    "valve_above_limit": -0.11128423856056352,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0020421264742156
+   },
+   "grid_voltage": [
+    [
+     0.9697466755802545,
+     1.0549002900537503
+    ],
+    [
+     0.9871506429166278,
+     1.047859264494501
+    ]
+   ],
+   "converter_V_end": [
+    1.0613541378128304,
+    1.0431303921683523
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 20.1725715637207,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6275177001952981,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_short16",
+   "lowest": 58.966209042912745,
+   "highest": 60.04667325812656,
+   "one_speed": 1.0444566692629174,
+   "angle": 65.80756092545388,
+   "angle_change": 42.91718850142264,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.116
+   ],
+   "reading": [
+    [
+     0.5705133632464521,
+     1.1744709292555422
+    ],
+    [
+     0.006657546743285822,
+     1.2866436608085414
+    ]
+   ],
+   "reading_at": [
+    1.118,
+    1.118
+   ],
+   "settled": 59.240162209257,
+   "still_moving": 0.11454739852306628,
+   "Pe_rise": 12.874059306841568,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8279105742163578,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.2445753468800118,
+     0.2482055870782358
+    ],
+    "valve_above_limit": -0.09757470441932514,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0966522980500528
+   },
+   "grid_voltage": [
+    [
+     0.5670460568207522,
+     1.193942183856613
+    ],
+    [
+     0.006591961343003277,
+     1.330481967412573
+    ]
+   ],
+   "converter_V_end": [
+    1.0493532192611301,
+    1.0704096333398607
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 20.1725715637207,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.5805969238281117,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss6",
+   "lowest": 58.9011882797354,
+   "highest": 60.0,
+   "one_speed": 1.104449680836274,
+   "angle": 64.29285539119697,
+   "angle_change": 25.445118517273993,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9630976297196086,
+     1.055954018730365
+    ],
+    [
+     0.9922327404384095,
+     1.0489161375281346
+    ]
+   ],
+   "reading_at": [
+    18.13,
+    18.176000000000002
+   ],
+   "settled": 59.18373777433082,
+   "still_moving": 0.12488243634005658,
+   "Pe_rise": 11.740597624449583,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9728231634153507,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.9634158298956876
+    ],
+    "pss": [
+     -0.15990904997396602,
+     0.014284868818774443
+    ],
+    "valve_above_limit": -0.015409266343496153,
+    "valve_low": 0.17717668464879813,
+    "current": 1.0181114341364943
+   },
+   "grid_voltage": [
+    [
+     0.9630970216279314,
+     1.055954034795551
+    ],
+    [
+     0.992232227795567,
+     1.0489161475058844
+    ]
+   ],
+   "converter_V_end": [
+    1.0629078480879623,
+    1.0682052480002784
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 20.1725715637207,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6664276123046722,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_short16",
+   "lowest": 58.9038109265702,
+   "highest": 60.05673456884616,
+   "one_speed": 1.1042325041640437,
+   "angle": 64.82358971124332,
+   "angle_change": 71.53917247459145,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.114
+   ],
+   "reading": [
+    [
+     0.5749928960823851,
+     1.175098584090714
+    ],
+    [
+     0.005074449411667824,
+     1.3216970194291209
+    ]
+   ],
+   "reading_at": [
+    1.118,
+    1.118
+   ],
+   "settled": 59.14915338228584,
+   "still_moving": 0.12568171993003496,
+   "Pe_rise": 12.023749805993894,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9714986685642363,
+   "opening_low": 0.17712336310367008,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.30803498176628286,
+     0.2538029900180674
+    ],
+    "valve_above_limit": -0.01616025492407802,
+    "valve_low": 0.17712336310367008,
+    "current": 1.0965354626812507
+   },
+   "grid_voltage": [
+    [
+     0.572291563662064,
+     1.2263471305336298
+    ],
+    [
+     0.005007202443069424,
+     1.4589961140744219
+    ]
+   ],
+   "converter_V_end": [
+    1.0501778783877287,
+    1.0167775731878101
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 20.1725715637207,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6351470947265478,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S12_V_dip16",
+   "lowest": 59.99999965101443,
+   "highest": 60.08268800291046,
+   "one_speed": 0.32347916948972594,
+   "angle": 76.64578795306377,
+   "angle_change": 24.056116565115733,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7962385636091761,
+     1.1438329284775262
+    ],
+    [
+     0.5055112968403365,
+     1.198015908181371
+    ]
+   ],
+   "reading_at": [
+    1.168,
+    1.168
+   ],
+   "settled": 60.01804495825133,
+   "still_moving": 0.0024685829662017093,
+   "Pe_rise": -0.01111397580368545,
+   "droop": 1038.0,
+   "opening_of_limit": 0.8314342615090029,
+   "opening_low": 0.22741795969804862,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10472195875344403,
+     0.19751436700716518
+    ],
+    "valve_above_limit": -0.09557677372439538,
+    "valve_low": 0.22741795969804862,
+    "current": 1.0945326822653425
+   },
+   "grid_voltage": [
+    [
+     0.7924169199213297,
+     1.154429979710833
+    ],
+    [
+     0.498835433426534,
+     1.2153783180227875
+    ]
+   ],
+   "converter_V_end": [
+    1.037747436018508,
+    1.062962184282184
+   ],
+   "long_high": [
+    0.030000000000000027,
+    0.040000000000000036
+   ],
+   "second_way": 0,
+   "shunt": 49.30421085074701,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 20.1725715637207,
+   "batch": 5,
+   "dt": 0.002,
+   "tend": 20,
+   "swing_hz": 0.6874084472656091,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss400",
+   "lowest": 59.63013830252425,
+   "highest": 60.0,
+   "one_speed": 0.3734705041537929,
+   "angle": 55.28802326431574,
+   "angle_change": 10.426607618501915,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0237968955351078,
+     1.0438997936170262
+    ],
+    [
+     1.0245233063563914,
+     1.0461313705078772
+    ]
+   ],
+   "reading_at": [
+    1.0325,
+    17.2075
+   ],
+   "settled": 59.7316559226948,
+   "still_moving": 0.03834411261910747,
+   "Pe_rise": 4.1868435123807375,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6166929021588723,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     2.953128754537733
+    ],
+    "pss": [
+     -0.05132614115927471,
+     0.004908896542385667
+    ],
+    "valve_above_limit": -0.2173351244759194,
+    "valve_low": 0.14250794790501695,
+    "current": 0.962280770297461
+   },
+   "grid_voltage": [
+    [
+     1.023796796660754,
+     1.0442000187047182
+    ],
+    [
+     1.024523166837652,
+     1.046131373235532
+    ]
+   ],
+   "converter_V_end": [
+    1.049375573166179,
+    1.0431735933323683
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 15.52109637260437,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_dip16",
+   "lowest": 59.999999992982886,
+   "highest": 60.04664657713717,
+   "one_speed": 0.19826088806057304,
+   "angle": 60.61502218851446,
+   "angle_change": 11.36321497718076,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.792178057639572,
+     1.1285899115718858
+    ],
+    [
+     0.49854194844718275,
+     1.1754249508932393
+    ]
+   ],
+   "reading_at": [
+    1.1675,
+    1.1675
+   ],
+   "settled": 60.017485273655204,
+   "still_moving": 0.0006917097171910656,
+   "Pe_rise": -0.003521364174922381,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5107163141851747,
+   "opening_low": 0.14103873793246144,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10774299883959354,
+     0.1355909224442182
+    ],
+    "valve_above_limit": -0.27742384985700597,
+    "valve_low": 0.14103873793246144,
+    "current": 1.0996002038572938
+   },
+   "grid_voltage": [
+    [
+     0.7907171666715921,
+     1.1324189280322978
+    ],
+    [
+     0.49657554327520953,
+     1.1852621602458495
+    ]
+   ],
+   "converter_V_end": [
+    1.0494179204138898,
+    1.043203627903492
+   ],
+   "long_high": [
+    0.050000000000000044,
+    0.050000000000000044
+   ],
+   "second_way": 0,
+   "shunt": 69.32541032702838,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 15.52109637260437,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6271362304687356,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss400",
+   "lowest": 59.57623433780105,
+   "highest": 60.0,
+   "one_speed": 0.42736304310733636,
+   "angle": 56.86898124940888,
+   "angle_change": 9.97534647062801,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0225046990669304,
+     1.0442692293037115
+    ],
+    [
+     1.027100746025158,
+     1.0467083218554811
+    ]
+   ],
+   "reading_at": [
+    17.77,
+    17.8275
+   ],
+   "settled": 59.6873193966517,
+   "still_moving": 0.047429191405278404,
+   "Pe_rise": 4.190014099083277,
+   "droop": 1038.0,
+   "opening_of_limit": 0.7581728321804656,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.3740187112425017
+    ],
+    "pss": [
+     -0.0562476226994911,
+     0.005603880890897299
+    ],
+    "valve_above_limit": -0.13711600415367603,
+    "valve_low": 0.17717668464879813,
+    "current": 0.9570803462990893
+   },
+   "grid_voltage": [
+    [
+     1.0225045826700918,
+     1.0442692321681035
+    ],
+    [
+     1.0271006094124815,
+     1.0467083259949417
+    ]
+   ],
+   "converter_V_end": [
+    1.0501726362844936,
+    1.068232589545183
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 15.52109637260437,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6847381591796717,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_dip16",
+   "lowest": 58.88277434434046,
+   "highest": 60.05065203012222,
+   "one_speed": 1.1268336137946109,
+   "angle": 68.32075181897218,
+   "angle_change": 46.24270602149887,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.1675
+   ],
+   "reading": [
+    [
+     0.7934742998230806,
+     1.1418245993992477
+    ],
+    [
+     0.4987175904639011,
+     1.210834989328149
+    ]
+   ],
+   "reading_at": [
+    1.1675,
+    1.1675
+   ],
+   "settled": 59.13571649003372,
+   "still_moving": 0.1278964113932195,
+   "Pe_rise": 12.239745764788633,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9784482599888114,
+   "opening_low": 0.17664961074810245,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.184724318666609,
+     0.1469708223204168
+    ],
+    "valve_above_limit": -0.012219836586343957,
+    "valve_low": 0.17664961074810245,
+    "current": 1.0995731234643398
+   },
+   "grid_voltage": [
+    [
+     0.7918310351872265,
+     1.1463500012024208
+    ],
+    [
+     0.4958403392068662,
+     1.2248542374360996
+    ]
+   ],
+   "converter_V_end": [
+    1.0501781378217003,
+    1.0399644736935882
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 50.50625375427389,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 15.52109637260437,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6565093994140474,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T12_V_dip16",
+   "lowest": 59.99999998865589,
+   "highest": 60.07673547062456,
+   "one_speed": 0.2980785025193499,
+   "angle": 74.64496358895889,
+   "angle_change": 20.101337543417564,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7916109738368239,
+     1.1235876726172358
+    ],
+    [
+     0.5028708430322429,
+     1.155483706984361
+    ]
+   ],
+   "reading_at": [
+    1.1675,
+    1.1675
+   ],
+   "settled": 60.01507091186318,
+   "still_moving": 0.002280378496174431,
+   "Pe_rise": -0.011547170964993636,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6677012470870877,
+   "opening_low": 0.18235639846423587,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.1080688273408209,
+     0.177638345419656
+    ],
+    "valve_above_limit": -0.1884133929016213,
+    "valve_low": 0.18235639846423587,
+    "current": 1.0787918427081584
+   },
+   "grid_voltage": [
+    [
+     0.7887530531827391,
+     1.1293494574634695
+    ],
+    [
+     0.49899469912193106,
+     1.163231277640155
+    ]
+   ],
+   "converter_V_end": [
+    1.034855648363588,
+    1.0321812540163615
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 66.90935095141349,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 15.52109637260437,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss6",
+   "lowest": 59.042424328633004,
+   "highest": 60.0,
+   "one_speed": 0.9649717494132746,
+   "angle": 65.89587351619518,
+   "angle_change": 27.01170050426631,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9697471892198427,
+     1.0549002849473104
+    ],
+    [
+     0.9871516664415139,
+     1.0478592638951414
+    ]
+   ],
+   "reading_at": [
+    17.4225,
+    17.4175
+   ],
+   "settled": 59.306959794590156,
+   "still_moving": 0.10237206999649107,
+   "Pe_rise": 11.782578647369679,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8037314949712159,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     3.422717046751611
+    ],
+    "pss": [
+     -0.14873600531940315,
+     0.01269186385751285
+    ],
+    "valve_above_limit": -0.11128424235132062,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0020418949026544
+   },
+   "grid_voltage": [
+    [
+     0.9697467515057566,
+     1.0549003098487
+    ],
+    [
+     0.987150788099887,
+     1.0478593017120608
+    ]
+   ],
+   "converter_V_end": [
+    1.061354139643974,
+    1.0431303909282414
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 15.710771369934083,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6275177001952981,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_short16",
+   "lowest": 58.96620938205885,
+   "highest": 60.04670283425561,
+   "one_speed": 1.044458060711065,
+   "angle": 65.81372035477912,
+   "angle_change": 42.93129146434269,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.1175
+   ],
+   "reading": [
+    [
+     0.5702206668198827,
+     1.1827400521553304
+    ],
+    [
+     0.006649806329452882,
+     1.3113472664762669
+    ]
+   ],
+   "reading_at": [
+    1.1175,
+    1.1175
+   ],
+   "settled": 59.24015646927894,
+   "still_moving": 0.11455168639293645,
+   "Pe_rise": 12.874069050181333,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8279110465424324,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.24647258441277542,
+     0.24834935119654275
+    ],
+    "valve_above_limit": -0.09757443661044085,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0965856348808256
+   },
+   "grid_voltage": [
+    [
+     0.5669476428462142,
+     1.1937772176703187
+    ],
+    [
+     0.0065889844043813175,
+     1.3302343311137257
+    ]
+   ],
+   "converter_V_end": [
+    1.049353224522018,
+    1.0704098796639083
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 15.710771369934083,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.5805969238281117,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss6",
+   "lowest": 58.90118829321409,
+   "highest": 60.0,
+   "one_speed": 1.104449681275357,
+   "angle": 64.29279953147112,
+   "angle_change": 25.44511805482928,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9630976520439423,
+     1.0559540136430057
+    ],
+    [
+     0.9922327688642525,
+     1.0489161257957647
+    ]
+   ],
+   "reading_at": [
+    18.1325,
+    18.1675
+   ],
+   "settled": 59.18373784538319,
+   "still_moving": 0.12488242727254284,
+   "Pe_rise": 11.740597038582013,
+   "droop": 1038.0,
+   "opening_of_limit": 0.97282315686452,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.9634162366431793
+    ],
+    "pss": [
+     -0.159781669977475,
+     0.01428487883518223
+    ],
+    "valve_above_limit": -0.015409270057817115,
+    "valve_low": 0.17717668464879813,
+    "current": 1.0181114207522723
+   },
+   "grid_voltage": [
+    [
+     0.9630970530064008,
+     1.0559540241776144
+    ],
+    [
+     0.9922322679177065,
+     1.0489161464456813
+    ]
+   ],
+   "converter_V_end": [
+    1.0629078485813275,
+    1.0682052460683151
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 15.710771369934083,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6664276123046722,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_short16",
+   "lowest": 58.9038116195363,
+   "highest": 60.056757166739146,
+   "one_speed": 1.1042321714623506,
+   "angle": 64.77829752104545,
+   "angle_change": 71.53811452089825,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.115
+   ],
+   "reading": [
+    [
+     0.5749009754484358,
+     1.1882769022098518
+    ],
+    [
+     0.005068816337639469,
+     1.3601458096331278
+    ]
+   ],
+   "reading_at": [
+    1.1175,
+    1.1175
+   ],
+   "settled": 59.14915373944192,
+   "still_moving": 0.12568148603448603,
+   "Pe_rise": 12.023747980712463,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9714984045082382,
+   "opening_low": 0.1771237686702785,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.3069577172306569,
+     0.25397855820216075
+    ],
+    "valve_above_limit": -0.01616040464382895,
+    "valve_low": 0.1771237686702785,
+    "current": 1.0964630773725716
+   },
+   "grid_voltage": [
+    [
+     0.5723208097189122,
+     1.2262282086485226
+    ],
+    [
+     0.005004958197681308,
+     1.4579014298340565
+    ]
+   ],
+   "converter_V_end": [
+    1.0501778846420475,
+    1.016777568117976
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 15.710771369934083,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6351470947265478,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S12_V_dip16",
+   "lowest": 59.99999965135954,
+   "highest": 60.08307147138624,
+   "one_speed": 0.32382425650320523,
+   "angle": 76.72905854491015,
+   "angle_change": 24.139387156962123,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7958658662702073,
+     1.1438814348737134
+    ],
+    [
+     0.5048579883401432,
+     1.198320802010678
+    ]
+   ],
+   "reading_at": [
+    1.1675,
+    1.1675
+   ],
+   "settled": 60.0180223642039,
+   "still_moving": 0.0024882173805636197,
+   "Pe_rise": -0.011203905908071798,
+   "droop": 1038.0,
+   "opening_of_limit": 0.8314342615090029,
+   "opening_low": 0.22738772384438863,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10459017021317973,
+     0.19761880427664108
+    ],
+    "valve_above_limit": -0.09557677372439538,
+    "valve_low": 0.22738772384438863,
+    "current": 1.0943204442666543
+   },
+   "grid_voltage": [
+    [
+     0.7923358755751723,
+     1.1536364338035834
+    ],
+    [
+     0.49888701034559807,
+     1.2139437325840599
+    ]
+   ],
+   "converter_V_end": [
+    1.037747455799919,
+    1.0629622011621012
+   ],
+   "long_high": [
+    0.030000000000000027,
+    0.040000000000000036
+   ],
+   "second_way": 0,
+   "shunt": 49.30421085074701,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 15.710771369934083,
+   "batch": 5,
+   "dt": 0.0025,
+   "tend": 20,
+   "swing_hz": 0.6874084472656091,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss400",
+   "lowest": 59.63013833761724,
+   "highest": 60.0,
+   "one_speed": 0.37347049162451595,
+   "angle": 55.28800754523562,
+   "angle_change": 10.426607303806742,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.0237968977648582,
+     1.0438248204392995
+    ],
+    [
+     1.0245233020799076,
+     1.046131370229653
+    ]
+   ],
+   "reading_at": [
+    1.03,
+    17.21
+   ],
+   "settled": 59.73165593131166,
+   "still_moving": 0.038344097208563965,
+   "Pe_rise": 4.1868434706552575,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6166928947624589,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     2.9531288436993393
+    ],
+    "pss": [
+     -0.05049440400319505,
+     0.004908892301441502
+    ],
+    "valve_above_limit": -0.2173351286696858,
+    "valve_low": 0.14250794790501695,
+    "current": 0.962281767468448
+   },
+   "grid_voltage": [
+    [
+     1.0237967917935518,
+     1.0441467714028991
+    ],
+    [
+     1.0245231740686247,
+     1.046131373779752
+    ]
+   ],
+   "converter_V_end": [
+    1.0493755734076484,
+    1.0431735937497875
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 8.16767692565918,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_dip16",
+   "lowest": 59.999999992982886,
+   "highest": 60.04684080937611,
+   "one_speed": 0.19876146821218582,
+   "angle": 60.691838543664545,
+   "angle_change": 11.44003133233085,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7922892604359735,
+     1.126403876868221
+    ],
+    [
+     0.49922785354646027,
+     1.1693208423347579
+    ]
+   ],
+   "reading_at": [
+    1.17,
+    1.17
+   ],
+   "settled": 60.01750840876426,
+   "still_moving": 0.0007114766543933997,
+   "Pe_rise": -0.003618033728037262,
+   "droop": 1198.0,
+   "opening_of_limit": 0.5107163141851747,
+   "opening_low": 0.1409946614189349,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10427690017645808,
+     0.13387940408754567
+    ],
+    "valve_above_limit": -0.27742384985700597,
+    "valve_low": 0.1409946614189349,
+    "current": 1.0996024529049335
+   },
+   "grid_voltage": [
+    [
+     0.7901693410652579,
+     1.1317952975000003
+    ],
+    [
+     0.49646928623731307,
+     1.1836819469824984
+    ]
+   ],
+   "converter_V_end": [
+    1.0494179407601931,
+    1.0432036493505468
+   ],
+   "long_high": [
+    0.050000000000000044,
+    0.050000000000000044
+   ],
+   "second_way": 0,
+   "shunt": 69.32541032702838,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 8.16767692565918,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6271362304687356,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss400",
+   "lowest": 59.576234366564684,
+   "highest": 60.0,
+   "one_speed": 0.4273630306518283,
+   "angle": 56.86898680438165,
+   "angle_change": 9.975346331572734,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     1.02250470766809,
+     1.04426922775425
+    ],
+    [
+     1.0271007495395061,
+     1.0467083243335593
+    ]
+   ],
+   "reading_at": [
+    17.77,
+    17.84
+   ],
+   "settled": 59.687319411689415,
+   "still_moving": 0.04742917541342806,
+   "Pe_rise": 4.190014107854656,
+   "droop": 1038.0,
+   "opening_of_limit": 0.7581728284482373,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.3740188009801577
+    ],
+    "pss": [
+     -0.05509113784156253,
+     0.00560387606410459
+    ],
+    "valve_above_limit": -0.1371160062698495,
+    "valve_low": 0.17717668464879813,
+    "current": 0.9570803813050488
+   },
+   "grid_voltage": [
+    [
+     1.0225045622325417,
+     1.0442692313849125
+    ],
+    [
+     1.0271005837943545,
+     1.04670832837049
+    ]
+   ],
+   "converter_V_end": [
+    1.050172636900311,
+    1.0682325906399748
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.6463454722490354,
+    1.0
+   ],
+   "seconds": 8.16767692565918,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6847381591796717,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_dip16",
+   "lowest": 58.88277101571808,
+   "highest": 60.05042550246544,
+   "one_speed": 1.1268396068690623,
+   "angle": 68.32930340299502,
+   "angle_change": 46.277145642308234,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.17
+   ],
+   "reading": [
+    [
+     0.793724322375248,
+     1.1441708806039275
+    ],
+    [
+     0.5004279103833811,
+     1.2077845663506457
+    ]
+   ],
+   "reading_at": [
+    1.17,
+    1.17
+   ],
+   "settled": 59.13569002357821,
+   "still_moving": 0.12790926188950547,
+   "Pe_rise": 12.239779193723756,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9784496704408462,
+   "opening_low": 0.17664394285139573,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.18133425407448972,
+     0.14475323787276287
+    ],
+    "valve_above_limit": -0.012219036860040222,
+    "valve_low": 0.17664394285139573,
+    "current": 1.0995692105514436
+   },
+   "grid_voltage": [
+    [
+     0.7913809453779679,
+     1.1490475844481782
+    ],
+    [
+     0.49557556401534225,
+     1.2274560535693566
+    ]
+   ],
+   "converter_V_end": [
+    1.0501781656831715,
+    1.0399650669313212
+   ],
+   "long_high": [
+    0.0,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 50.50625375427389,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 8.16767692565918,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6565093994140474,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T12_V_dip16",
+   "lowest": 59.99999998865589,
+   "highest": 60.07691980809416,
+   "one_speed": 0.29832170371556027,
+   "angle": 74.69956563679912,
+   "angle_change": 20.1559395912578,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7933314740819,
+     1.1196782243235184
+    ],
+    [
+     0.5050153299281348,
+     1.1513994060280845
+    ]
+   ],
+   "reading_at": [
+    1.17,
+    1.17
+   ],
+   "settled": 60.015025936779274,
+   "still_moving": 0.0022922612961957054,
+   "Pe_rise": -0.011609005889613166,
+   "droop": 1198.0,
+   "opening_of_limit": 0.6677012470870877,
+   "opening_low": 0.1823345248719317,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.10711479780899835,
+     0.1748951069452723
+    ],
+    "valve_above_limit": -0.1884133929016213,
+    "valve_low": 0.1823345248719317,
+    "current": 1.0796717889719591
+   },
+   "grid_voltage": [
+    [
+     0.7882829249690552,
+     1.1282080526116751
+    ],
+    [
+     0.4987113685606502,
+     1.162714490687204
+    ]
+   ],
+   "converter_V_end": [
+    1.034855660428965,
+    1.0321812660690663
+   ],
+   "long_high": [
+    0.020000000000000018,
+    0.030000000000000027
+   ],
+   "second_way": 0,
+   "shunt": 66.90935095141349,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 8.16767692565918,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6370544433593603,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_loss6",
+   "lowest": 59.04242433575466,
+   "highest": 60.0,
+   "one_speed": 0.9649722430113874,
+   "angle": 65.89660524416,
+   "angle_change": 27.01169858607979,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.969746752784965,
+     1.0549002849868219
+    ],
+    [
+     0.9871510056085976,
+     1.047859260664812
+    ]
+   ],
+   "reading_at": [
+    17.425,
+    17.42
+   ],
+   "settled": 59.30696022260724,
+   "still_moving": 0.10237164690515932,
+   "Pe_rise": 11.782577546771263,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8037315225407191,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     3.4227176220135354
+    ],
+    "pss": [
+     -0.14659523108647468,
+     0.01269186330364673
+    ],
+    "valve_above_limit": -0.1112842267194123,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0020433961509025
+   },
+   "grid_voltage": [
+    [
+     0.9697461737374861,
+     1.0549002931201863
+    ],
+    [
+     0.9871498498606442,
+     1.0478592677197311
+    ]
+   ],
+   "converter_V_end": [
+    1.0613541158395117,
+    1.0431303926875903
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 8.14129319190979,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6275177001952981,
+   "swing_at_edge": false
+  },
+  {
+   "run": "T09_V_short16",
+   "lowest": 58.96620877460531,
+   "highest": 60.046698116489544,
+   "one_speed": 1.0444598746753166,
+   "angle": 65.82002412718552,
+   "angle_change": 42.95737046860287,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.12
+   ],
+   "reading": [
+    [
+     0.5718851398052969,
+     1.1798214265985767
+    ],
+    [
+     0.006681572745156145,
+     1.307453324004093
+    ]
+   ],
+   "reading_at": [
+    1.12,
+    1.12
+   ],
+   "settled": 59.24015114675385,
+   "still_moving": 0.11455582954149035,
+   "Pe_rise": 12.874080486096148,
+   "droop": 1198.0,
+   "opening_of_limit": 0.8279119632563291,
+   "opening_low": 0.14250794790501695,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.2417882012433048,
+     0.24434415613570198
+    ],
+    "valve_above_limit": -0.0975739168336614,
+    "valve_low": 0.14250794790501695,
+    "current": 1.0965700085354557
+   },
+   "grid_voltage": [
+    [
+     0.5671885180723317,
+     1.1929048604280583
+    ],
+    [
+     0.006580993021566573,
+     1.3296807028897484
+    ]
+   ],
+   "converter_V_end": [
+    1.0493532335582478,
+    1.0704101282041483
+   ],
+   "long_high": [
+    0.010000000000000009,
+    0.010000000000000009
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 8.14129319190979,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.5805969238281117,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_loss6",
+   "lowest": 58.90118828576338,
+   "highest": 60.0,
+   "one_speed": 1.1044500062861005,
+   "angle": 64.29361016070574,
+   "angle_change": 25.445116238310586,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.9630970860765804,
+     1.0559540081172032
+    ],
+    [
+     0.9922322745390372,
+     1.0489161279371815
+    ]
+   ],
+   "reading_at": [
+    18.135,
+    18.18
+   ],
+   "settled": 59.18373820180844,
+   "still_moving": 0.12488211244981728,
+   "Pe_rise": 11.740596517056272,
+   "droop": 1038.0,
+   "opening_of_limit": 0.9728232149342392,
+   "opening_low": 0.17717668464879813,
+   "over": {
+    "field": [
+     -4.53,
+     3.9634155001427063
+    ],
+    "pss": [
+     -0.15727501772218064,
+     0.014284853074751636
+    ],
+    "valve_above_limit": -0.015409237132286369,
+    "valve_low": 0.17717668464879813,
+    "current": 1.018112777320917
+   },
+   "grid_voltage": [
+    [
+     0.9630964095121364,
+     1.055954026462593
+    ],
+    [
+     0.9922315905447575,
+     1.0489161541544214
+    ]
+   ],
+   "converter_V_end": [
+    1.0629078340144527,
+    1.0682052519422907
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 0.0,
+   "share_left": [
+    0.0,
+    1.0
+   ],
+   "seconds": 8.14129319190979,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6664276123046722,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S09_V_short16",
+   "lowest": 58.90381101332833,
+   "highest": 60.0567455606964,
+   "one_speed": 1.1042326654204955,
+   "angle": 64.8148942701396,
+   "angle_change": 71.5255877939745,
+   "out_of_step": null,
+   "trip": [
+    null,
+    1.115
+   ],
+   "reading": [
+    [
+     0.5756140864684144,
+     1.1631004112130228
+    ],
+    [
+     0.005100342636049639,
+     1.2908086013447884
+    ]
+   ],
+   "reading_at": [
+    1.12,
+    1.12
+   ],
+   "settled": 59.14915296846775,
+   "still_moving": 0.12568203503224662,
+   "Pe_rise": 12.023750541173909,
+   "droop": 1038.0,
+   "opening_of_limit": 0.971498565568336,
+   "opening_low": 0.17712486378415918,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.30719375002344596,
+     0.25003939597027186
+    ],
+    "valve_above_limit": -0.016160313322753472,
+    "valve_low": 0.17712486378415918,
+    "current": 1.0964503882201782
+   },
+   "grid_voltage": [
+    [
+     0.572486006843705,
+     1.223909055333535
+    ],
+    [
+     0.004997563350123951,
+     1.4517402974849583
+    ]
+   ],
+   "converter_V_end": [
+    1.0501778825193668,
+    1.016777612987595
+   ],
+   "long_high": [
+    0.0,
+    0.0
+   ],
+   "second_way": 0,
+   "shunt": 10000.0,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 8.14129319190979,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6351470947265478,
+   "swing_at_edge": false
+  },
+  {
+   "run": "S12_V_dip16",
+   "lowest": 59.999999650325364,
+   "highest": 60.083683152920784,
+   "one_speed": 0.324343259456128,
+   "angle": 76.88125140977013,
+   "angle_change": 24.29158002182211,
+   "out_of_step": null,
+   "trip": [
+    null,
+    null
+   ],
+   "reading": [
+    [
+     0.7979681082246668,
+     1.1392929688126967
+    ],
+    [
+     0.5080458284188479,
+     1.1891846702635396
+    ]
+   ],
+   "reading_at": [
+    1.17,
+    1.17
+   ],
+   "settled": 60.01795501942617,
+   "still_moving": 0.0025214153956190644,
+   "Pe_rise": -0.011352095678492102,
+   "droop": 1038.0,
+   "opening_of_limit": 0.8314342615090029,
+   "opening_low": 0.22733630139288316,
+   "over": {
+    "field": [
+     -4.53,
+     5.64
+    ],
+    "pss": [
+     -0.1004989419268929,
+     0.19423509665020722
+    ],
+    "valve_above_limit": -0.09557677372439538,
+    "valve_low": 0.22733630139288316,
+    "current": 1.0936173940652343
+   },
+   "grid_voltage": [
+    [
+     0.7918948500782764,
+     1.1531437940345044
+    ],
+    [
+     0.49865774579427496,
+     1.2124822182909782
+    ]
+   ],
+   "converter_V_end": [
+    1.0377474890639813,
+    1.0629622301550992
+   ],
+   "long_high": [
+    0.030000000000000027,
+    0.040000000000000036
+   ],
+   "second_way": 0,
+   "shunt": 49.30421085074701,
+   "share_left": [
+    1.0,
+    1.0
+   ],
+   "seconds": 8.14129319190979,
+   "batch": 5,
+   "dt": 0.005,
+   "tend": 20,
+   "swing_hz": 0.6874084472656091,
+   "swing_at_edge": false
+  }
+ ]
+}

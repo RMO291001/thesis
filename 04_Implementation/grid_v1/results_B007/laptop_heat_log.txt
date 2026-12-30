@@ -1,0 +1,844 @@
+12-30 16:16:18 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 115 % | free RAM 9.1 GB commit 11.1 GB
+12-30 16:16:29 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 115 % | free RAM 8.7 GB commit 10.8 GB
+12-30 16:16:40 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 115 % | free RAM 8.2 GB commit 10.1 GB
+12-30 16:16:52 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 8.0 GB commit 9.8 GB
+12-30 16:17:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 8.0 GB commit 9.8 GB
+12-30 16:17:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 8.0 GB commit 9.8 GB
+12-30 16:17:27 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 8.0 GB commit 9.8 GB
+12-30 16:17:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 7.7 GB commit 9.6 GB
+12-30 16:17:50 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 7.4 GB commit 9.3 GB
+12-30 16:18:02 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 7.3 GB commit 9.2 GB
+12-30 16:18:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 7.2 GB commit 9.1 GB
+12-30 16:18:27 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 7.0 GB commit 9.0 GB
+12-30 16:18:40 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.8 GB commit 8.8 GB
+12-30 16:18:52 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 6.7 GB commit 8.7 GB
+12-30 16:19:06 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 6.5 GB commit 8.6 GB
+12-30 16:19:18 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.4 GB commit 8.6 GB
+12-30 16:19:29 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.4 GB commit 8.5 GB
+12-30 16:19:40 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.6 GB commit 8.4 GB
+12-30 16:19:50 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.4 GB commit 8.0 GB
+12-30 16:20:01 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 112 % | free RAM 6.1 GB commit 7.8 GB
+12-30 16:20:11 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 112 % | free RAM 5.9 GB commit 7.7 GB
+12-30 16:20:22 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 5.7 GB commit 7.7 GB
+12-30 16:20:32 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 77 % speed 113 % | free RAM 6.2 GB commit 8.2 GB
+12-30 16:20:42 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 60 % speed 115 % | free RAM 6.4 GB commit 8.5 GB
+12-30 16:20:53 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 97 % speed 114 % | free RAM 6.4 GB commit 8.5 GB
+12-30 16:21:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.3 GB commit 8.5 GB
+12-30 16:21:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.3 GB commit 8.5 GB
+12-30 16:21:26 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 95 % speed 111 % | free RAM 6.3 GB commit 8.5 GB
+12-30 16:21:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.3 GB commit 8.4 GB
+12-30 16:21:49 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.3 GB commit 8.4 GB
+12-30 16:22:00 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.2 GB commit 8.4 GB
+12-30 16:22:11 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 6.2 GB commit 8.3 GB
+12-30 16:22:23 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 6.2 GB commit 8.4 GB
+12-30 16:22:34 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.2 GB commit 8.4 GB
+12-30 16:22:45 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 6.2 GB commit 8.4 GB
+12-30 16:22:56 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.2 GB commit 8.4 GB
+12-30 16:23:07 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.2 GB commit 8.4 GB
+12-30 16:23:18 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.2 GB commit 8.3 GB
+12-30 16:23:28 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 79 % speed 111 % | free RAM 6.2 GB commit 8.3 GB
+12-30 16:23:39 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 82 % speed 112 % | free RAM 6.1 GB commit 8.3 GB
+12-30 16:23:49 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 6.1 GB commit 8.2 GB
+12-30 16:23:59 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 79 % speed 111 % | free RAM 6.0 GB commit 8.2 GB
+12-30 16:24:10 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 81 % speed 111 % | free RAM 6.0 GB commit 8.2 GB
+12-30 16:24:20 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 79 % speed 111 % | free RAM 6.0 GB commit 8.2 GB
+12-30 16:24:31 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 77 % speed 111 % | free RAM 6.0 GB commit 8.2 GB
+12-30 16:24:41 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 113 % | free RAM 6.3 GB commit 8.3 GB
+12-30 16:24:51 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 76 % speed 111 % | free RAM 6.5 GB commit 8.5 GB
+12-30 16:25:02 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 38 % speed 111 % | free RAM 6.7 GB commit 8.9 GB
+12-30 16:25:12 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 32 % speed 111 % | free RAM 6.8 GB commit 8.9 GB
+12-30 16:25:23 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 35 % speed 117 % | free RAM 6.9 GB commit 9.0 GB
+12-30 16:25:33 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 65 % speed 116 % | free RAM 7.1 GB commit 9.3 GB
+12-30 16:25:44 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:25:54 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 54 % speed 115 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:26:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 79 % speed 115 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:26:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 80 % speed 115 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:26:25 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 80 % speed 111 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:26:36 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 79 % speed 111 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:26:46 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 79 % speed 115 % | free RAM 9.5 GB commit 11.3 GB
+12-30 16:26:56 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 34 % speed 117 % | free RAM 9.4 GB commit 11.3 GB
+12-30 16:27:07 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 37 % speed 117 % | free RAM 9.4 GB commit 11.2 GB
+12-30 16:27:17 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 24 % speed 118 % | free RAM 9.3 GB commit 11.2 GB
+12-30 16:27:27 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:27:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:27:48 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 52 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:27:59 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 51 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:28:09 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 54 % speed 116 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:28:19 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 51 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:28:30 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 55 % speed 116 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:28:40 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 57 % speed 116 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:28:50 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 57 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:29:01 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 54 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:29:11 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 54 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:29:21 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 57 % speed 115 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:29:32 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 80 % speed 111 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:29:42 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 50 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:29:53 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 54 % speed 112 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:30:03 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 55 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:30:13 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 51 % speed 114 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:30:24 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 66 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:30:34 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 61 % speed 116 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:30:44 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:30:55 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 57 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:31:05 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 52 % speed 117 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:31:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 56 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:31:26 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 115 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:31:36 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 60 % speed 114 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:31:47 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 61 % speed 115 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:31:57 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 58 % speed 114 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:32:07 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 113 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:32:34 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:32:45 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:32:56 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:33:07 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.2 GB commit 10.9 GB
+12-30 16:33:19 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:33:30 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:33:42 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:33:53 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:34:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:34:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:34:27 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.1 GB commit 10.7 GB
+12-30 16:34:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:34:50 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.2 GB commit 10.8 GB
+12-30 16:35:01 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:35:12 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:35:23 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:35:35 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:35:46 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:35:57 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.1 GB commit 10.7 GB
+12-30 16:36:08 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.1 GB commit 10.7 GB
+12-30 16:36:20 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 111 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:36:31 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 110 % | free RAM 9.1 GB commit 10.8 GB
+12-30 16:36:41 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 51 % speed 114 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:36:52 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 54 % speed 114 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:37:02 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 57 % speed 114 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:37:12 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 53 % speed 114 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:37:23 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 28 % speed 118 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:37:33 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 32 % speed 118 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:37:43 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 23 % speed 118 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:37:54 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 39 % speed 117 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:38:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 34 % speed 117 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:38:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 32 % speed 117 % | free RAM 9.7 GB commit 11.3 GB
+12-30 16:38:25 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 33 % speed 118 % | free RAM 9.7 GB commit 11.4 GB
+12-30 16:38:35 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 30 % speed 118 % | free RAM 9.7 GB commit 11.4 GB
+12-30 16:38:46 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 83 % speed 115 % | free RAM 9.6 GB commit 11.3 GB
+12-30 16:38:56 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 58 % speed 115 % | free RAM 9.7 GB commit 11.3 GB
+12-30 16:39:07 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 115 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:39:19 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 114 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:39:30 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:39:41 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:39:52 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:40:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:40:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:40:26 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:40:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:40:49 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:41:00 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:41:11 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:41:22 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:41:34 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:41:45 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:41:57 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:42:08 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:42:19 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:42:30 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:42:42 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:42:53 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:43:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:43:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:43:26 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:43:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:43:49 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:44:00 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:44:12 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:44:23 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:44:34 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:44:46 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:44:57 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:45:08 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:45:20 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:45:31 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:45:42 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:45:53 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:46:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.9 GB
+12-30 16:46:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:46:26 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:46:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:46:49 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:47:00 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:47:12 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:47:24 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:47:35 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:47:47 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:47:58 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:48:10 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:48:21 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 109 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:48:33 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:49:04 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:49:15 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:49:27 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.8 GB
+12-30 16:49:38 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.8 GB
+12-30 16:49:50 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:50:01 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.8 GB
+12-30 16:50:13 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:50:24 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:50:36 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:50:48 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 108 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:50:59 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:51:09 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 42 % speed 114 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:51:21 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 106 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:51:33 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:51:44 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 106 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:51:56 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:52:08 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:52:19 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:52:31 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:52:42 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.4 GB commit 10.9 GB
+12-30 16:52:54 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.4 GB commit 10.8 GB
+12-30 16:53:05 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.4 GB commit 10.8 GB
+12-30 16:53:17 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:53:28 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.2 GB commit 10.6 GB
+12-30 16:53:40 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.0 GB commit 10.4 GB
+12-30 16:53:51 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.2 GB commit 10.6 GB
+12-30 16:54:02 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.2 GB commit 10.6 GB
+12-30 16:54:13 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:54:24 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 106 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:54:36 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:54:47 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:54:59 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.3 GB commit 10.8 GB
+12-30 16:55:10 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 107 % | free RAM 9.2 GB commit 10.7 GB
+12-30 16:55:22 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.0 GB commit 10.6 GB
+12-30 16:55:33 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 103 % | free RAM 9.1 GB commit 10.6 GB
+12-30 16:55:44 C: CPUZ_0=0 GFXZ_0=0 EXTZ_0=0 LOCZ_0=35 BATZ_0=28 PCHZ_0=0 | load 100 % speed 105 % | free RAM 9.1 GB commit 10.6 GB
+12-30 17:24:24 C: EXTZ=38 CPUZ=52 | load 95 % speed 115 % | free RAM 10.6 GB commit 12.7 GB
+12-30 17:24:35 C: EXTZ=38 CPUZ=56 | load 100 % speed 111 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:24:47 C: EXTZ=38 CPUZ=62 | load 100 % speed 111 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:24:58 C: EXTZ=39 CPUZ=63 | load 100 % speed 111 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:25:09 C: EXTZ=39 CPUZ=65 | load 100 % speed 111 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:25:21 C: EXTZ=40 CPUZ=67 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:25:32 C: EXTZ=40 CPUZ=68 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:25:43 C: EXTZ=41 CPUZ=69 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:25:54 C: EXTZ=41 CPUZ=70 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:26:05 C: EXTZ=42 CPUZ=70 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:26:16 C: EXTZ=42 CPUZ=71 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:26:28 C: EXTZ=42 CPUZ=72 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:26:39 C: EXTZ=43 CPUZ=73 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:26:51 C: EXTZ=43 CPUZ=73 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:27:02 C: EXTZ=43 CPUZ=73 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:27:14 C: EXTZ=43 CPUZ=73 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:27:25 C: EXTZ=44 CPUZ=74 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:27:37 C: EXTZ=44 CPUZ=74 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:27:48 C: EXTZ=44 CPUZ=74 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:27:59 C: EXTZ=44 CPUZ=74 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:28:11 C: EXTZ=45 CPUZ=74 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:28:22 C: EXTZ=45 CPUZ=75 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:28:34 C: EXTZ=45 CPUZ=74 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:28:46 C: EXTZ=45 CPUZ=75 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:28:58 C: EXTZ=46 CPUZ=75 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:29:09 C: EXTZ=46 CPUZ=76 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:29:21 C: EXTZ=46 CPUZ=76 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:29:33 C: EXTZ=46 CPUZ=76 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:29:45 C: EXTZ=46 CPUZ=76 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:29:56 C: EXTZ=46 CPUZ=76 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:30:08 C: EXTZ=46 CPUZ=77 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:30:20 C: EXTZ=47 CPUZ=77 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:30:32 C: EXTZ=47 CPUZ=77 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:30:44 C: EXTZ=47 CPUZ=77 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:30:56 C: EXTZ=47 CPUZ=78 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:31:07 C: EXTZ=47 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:31:20 C: EXTZ=47 CPUZ=78 | load 100 % speed 110 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:31:32 C: EXTZ=47 CPUZ=77 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:31:43 C: EXTZ=47 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:31:55 C: EXTZ=48 CPUZ=78 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:32:07 C: EXTZ=48 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:32:20 C: EXTZ=48 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:32:32 C: EXTZ=48 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:32:44 C: EXTZ=48 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:32:56 C: EXTZ=48 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:33:07 C: EXTZ=48 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:33:19 C: EXTZ=48 CPUZ=78 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:33:32 C: EXTZ=48 CPUZ=79 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:33:44 C: EXTZ=49 CPUZ=79 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:33:56 C: EXTZ=49 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:34:08 C: EXTZ=49 CPUZ=79 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:34:19 C: EXTZ=49 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:34:31 C: EXTZ=49 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:34:42 C: EXTZ=49 CPUZ=79 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:34:54 C: EXTZ=49 CPUZ=79 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:35:06 C: EXTZ=49 CPUZ=79 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:35:18 C: EXTZ=49 CPUZ=79 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:35:29 C: EXTZ=49 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:35:41 C: EXTZ=49 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:35:53 C: EXTZ=49 CPUZ=80 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:36:04 C: EXTZ=49 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:36:16 C: EXTZ=49 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:36:28 C: EXTZ=49 CPUZ=80 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:36:38 C: EXTZ=49 CPUZ=80 | load 95 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:36:50 C: EXTZ=49 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:37:02 C: EXTZ=49 CPUZ=79 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:37:14 C: EXTZ=49 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:37:26 C: EXTZ=50 CPUZ=79 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:37:38 C: EXTZ=50 CPUZ=80 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:37:49 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:38:01 C: EXTZ=50 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:38:12 C: EXTZ=50 CPUZ=80 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:38:24 C: EXTZ=50 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:38:36 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:38:47 C: EXTZ=50 CPUZ=80 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:38:59 C: EXTZ=50 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:39:10 C: EXTZ=50 CPUZ=80 | load 100 % speed 108 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:39:22 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.2 GB
+12-30 17:39:34 C: EXTZ=50 CPUZ=80 | load 100 % speed 111 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:39:57 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:40:09 C: EXTZ=50 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:40:21 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:40:32 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:40:44 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:40:55 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:41:07 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:41:18 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:41:29 C: EXTZ=51 CPUZ=81 | load 74 % speed 109 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:41:39 C: EXTZ=51 CPUZ=80 | load 51 % speed 110 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:41:50 C: EXTZ=51 CPUZ=79 | load 51 % speed 108 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:42:00 C: EXTZ=51 CPUZ=78 | load 51 % speed 109 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:42:11 C: EXTZ=51 CPUZ=78 | load 52 % speed 107 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:42:21 C: EXTZ=51 CPUZ=78 | load 27 % speed 118 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:42:31 C: EXTZ=50 CPUZ=77 | load 27 % speed 118 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:42:42 C: EXTZ=50 CPUZ=76 | load 27 % speed 118 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:42:52 C: EXTZ=50 CPUZ=75 | load 69 % speed 115 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:43:02 C: EXTZ=50 CPUZ=75 | load 27 % speed 117 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:43:13 C: EXTZ=49 CPUZ=74 | load 28 % speed 117 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:43:24 C: EXTZ=49 CPUZ=73 | load 100 % speed 115 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:43:35 C: EXTZ=49 CPUZ=75 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:43:47 C: EXTZ=49 CPUZ=76 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:43:59 C: EXTZ=49 CPUZ=77 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:44:10 C: EXTZ=50 CPUZ=78 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:44:22 C: EXTZ=50 CPUZ=78 | load 100 % speed 109 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:44:33 C: EXTZ=50 CPUZ=78 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:44:44 C: EXTZ=50 CPUZ=78 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:44:56 C: EXTZ=50 CPUZ=79 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:45:07 C: EXTZ=50 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:45:19 C: EXTZ=50 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:45:30 C: EXTZ=50 CPUZ=79 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:45:42 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:45:53 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:46:05 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:46:16 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:46:28 C: EXTZ=50 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:46:39 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:46:51 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:47:02 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:47:14 C: EXTZ=51 CPUZ=80 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:47:25 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:47:36 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:47:48 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:47:59 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:48:11 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:48:23 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:48:34 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:48:46 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:48:57 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:49:09 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:49:20 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:49:32 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:49:43 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:49:54 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.0 GB
+12-30 17:50:06 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:50:17 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:50:28 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:50:39 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:50:51 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:51:02 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:51:13 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:51:25 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:51:36 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:51:48 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:51:59 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:52:11 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:52:22 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 11.9 GB
+12-30 17:52:34 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:52:46 C: EXTZ=52 CPUZ=81 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:52:57 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:53:09 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:53:20 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:53:32 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:53:43 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:53:55 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:54:06 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:54:18 C: EXTZ=52 CPUZ=81 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:54:29 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:54:41 C: EXTZ=52 CPUZ=82 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:54:53 C: EXTZ=52 CPUZ=82 | load 100 % speed 111 % | free RAM 10.0 GB commit 12.0 GB
+12-30 17:55:05 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:55:18 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:55:30 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:55:41 C: EXTZ=52 CPUZ=82 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:55:54 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:56:25 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:56:37 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:56:49 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:57:01 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:57:13 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:57:25 C: EXTZ=52 CPUZ=82 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:57:36 C: EXTZ=52 CPUZ=82 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:57:48 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:58:00 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:58:12 C: EXTZ=52 CPUZ=82 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:58:23 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:58:34 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:58:44 C: EXTZ=52 CPUZ=81 | load 25 % speed 118 % | free RAM 10.1 GB commit 12.1 GB
+12-30 17:58:55 C: EXTZ=52 CPUZ=79 | load 25 % speed 118 % | free RAM 10.2 GB commit 12.2 GB
+12-30 17:59:05 C: EXTZ=51 CPUZ=77 | load 27 % speed 118 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:59:15 C: EXTZ=51 CPUZ=76 | load 28 % speed 118 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:59:26 C: EXTZ=51 CPUZ=75 | load 24 % speed 118 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:59:36 C: EXTZ=51 CPUZ=75 | load 26 % speed 118 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:59:47 C: EXTZ=50 CPUZ=75 | load 26 % speed 118 % | free RAM 10.2 GB commit 12.1 GB
+12-30 17:59:57 C: EXTZ=50 CPUZ=73 | load 100 % speed 115 % | free RAM 10.4 GB commit 12.5 GB
+12-30 18:00:09 C: EXTZ=50 CPUZ=75 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:00:20 C: EXTZ=50 CPUZ=77 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:00:32 C: EXTZ=50 CPUZ=80 | load 100 % speed 112 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:00:44 C: EXTZ=50 CPUZ=80 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:00:56 C: EXTZ=50 CPUZ=79 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:01:07 C: EXTZ=51 CPUZ=79 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:01:19 C: EXTZ=51 CPUZ=79 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:01:30 C: EXTZ=51 CPUZ=79 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:01:42 C: EXTZ=51 CPUZ=79 | load 100 % speed 107 % | free RAM 10.1 GB commit 12.0 GB
+12-30 18:01:54 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 12.0 GB
+12-30 18:02:05 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 12.0 GB
+12-30 18:02:17 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 12.0 GB
+12-30 18:02:29 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:02:40 C: EXTZ=52 CPUZ=80 | load 100 % speed 108 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:02:52 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:03:04 C: EXTZ=52 CPUZ=80 | load 100 % speed 106 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:03:16 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:03:27 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:03:39 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:03:51 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:04:02 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:04:14 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:04:26 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:04:38 C: EXTZ=52 CPUZ=81 | load 100 % speed 106 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:04:51 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:05:03 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:05:14 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:05:27 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:05:39 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:05:51 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:06:03 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:06:15 C: EXTZ=53 CPUZ=81 | load 100 % speed 104 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:06:27 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:06:39 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:06:51 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:07:03 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:07:14 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:07:26 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:07:38 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:07:49 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:08:02 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:08:13 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:08:26 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:08:37 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:08:49 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:09:01 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:09:13 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:09:25 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:09:36 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:09:48 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:09:59 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:10:11 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:10:23 C: EXTZ=53 CPUZ=81 | load 100 % speed 106 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:10:35 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:10:46 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:10:58 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:11:10 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:11:22 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:11:34 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:11:46 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:11:58 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:12:10 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:12:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:12:52 C: EXTZ=53 CPUZ=83 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:13:04 C: EXTZ=53 CPUZ=83 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:13:16 C: EXTZ=53 CPUZ=84 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:13:28 C: EXTZ=53 CPUZ=83 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:13:40 C: EXTZ=53 CPUZ=83 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 18:13:57 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:14:09 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:14:21 C: EXTZ=53 CPUZ=81 | load 100 % speed 106 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:14:33 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:14:45 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:14:57 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:15:09 C: EXTZ=53 CPUZ=82 | load 100 % speed 106 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:15:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:15:33 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:15:45 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:15:57 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:16:09 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:16:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:16:33 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:16:45 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:16:57 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:17:09 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:17:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:17:35 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:17:47 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:17:59 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:18:11 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:18:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:18:35 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:18:47 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:18:59 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:19:11 C: EXTZ=53 CPUZ=82 | load 100 % speed 104 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:19:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:19:35 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:19:47 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:19:59 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:20:11 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.6 GB
+12-30 18:20:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:20:36 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:20:48 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:21:00 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:21:12 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:21:24 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:21:35 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:21:47 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:21:59 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:22:10 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:22:22 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:22:35 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:22:46 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.5 GB
+12-30 18:22:58 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:23:10 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:23:22 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:23:33 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:23:46 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.6 GB commit 11.4 GB
+12-30 18:23:58 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.4 GB
+12-30 18:24:10 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.4 GB
+12-30 18:24:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.4 GB
+12-30 18:24:34 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:24:46 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:24:58 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:25:10 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:25:22 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.3 GB
+12-30 18:25:34 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.3 GB
+12-30 18:25:46 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.3 GB
+12-30 18:25:59 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.4 GB
+12-30 18:26:10 C: EXTZ=54 CPUZ=83 | load 100 % speed 108 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:26:22 C: EXTZ=54 CPUZ=84 | load 100 % speed 110 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:26:34 C: EXTZ=53 CPUZ=84 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:26:46 C: EXTZ=53 CPUZ=83 | load 100 % speed 108 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:26:58 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:27:09 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:27:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 10.0 GB commit 11.9 GB
+12-30 18:27:34 C: EXTZ=53 CPUZ=81 | load 100 % speed 105 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:27:45 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:27:57 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:28:09 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:28:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:28:33 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 9.9 GB commit 11.9 GB
+12-30 18:28:45 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:29:16 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:29:27 C: EXTZ=54 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:29:39 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:29:51 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:30:03 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:30:15 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:30:27 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:30:39 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:30:50 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:31:02 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:31:14 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:31:26 C: EXTZ=54 CPUZ=81 | load 100 % speed 106 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:31:37 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.7 GB
+12-30 18:31:49 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.7 GB
+12-30 18:32:00 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.7 GB
+12-30 18:32:12 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:32:25 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:32:36 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:32:48 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:33:01 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:33:13 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.6 GB
+12-30 18:33:25 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.6 GB
+12-30 18:33:37 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.6 GB
+12-30 18:33:48 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:34:01 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:34:13 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:34:25 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:34:37 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:34:49 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:35:01 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:35:13 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:35:25 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:35:37 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:35:49 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:36:01 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:36:13 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:36:25 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:36:36 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:36:48 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:37:01 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:37:12 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:37:24 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:37:36 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:37:48 C: EXTZ=54 CPUZ=82 | load 100 % speed 108 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:38:00 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:38:12 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:38:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:38:35 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:38:47 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:38:59 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:39:10 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:39:22 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:39:35 C: EXTZ=54 CPUZ=83 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:39:47 C: EXTZ=53 CPUZ=84 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:39:59 C: EXTZ=53 CPUZ=83 | load 100 % speed 109 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:40:11 C: EXTZ=53 CPUZ=83 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:40:23 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:40:34 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:40:46 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:40:58 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:41:09 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:41:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:41:34 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:41:45 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:41:58 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:42:10 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:42:21 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 18:42:34 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:42:45 C: EXTZ=53 CPUZ=82 | load 100 % speed 106 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:42:57 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:43:09 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:43:21 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:43:33 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:43:45 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:43:57 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:44:09 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.7 GB
+12-30 18:44:21 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:44:33 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:44:44 C: EXTZ=54 CPUZ=82 | load 100 % speed 106 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:44:57 C: EXTZ=54 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 18:45:08 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:45:39 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:45:51 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:46:04 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:46:16 C: EXTZ=53 CPUZ=82 | load 100 % speed 106 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:46:28 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:46:40 C: EXTZ=53 CPUZ=82 | load 100 % speed 105 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:46:52 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:47:04 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:47:16 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.6 GB commit 11.6 GB
+12-30 18:47:28 C: EXTZ=54 CPUZ=82 | load 100 % speed 104 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:47:40 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:47:52 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:48:03 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:48:15 C: EXTZ=53 CPUZ=81 | load 100 % speed 106 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:48:27 C: EXTZ=54 CPUZ=81 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:48:38 C: EXTZ=54 CPUZ=81 | load 100 % speed 106 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:48:50 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:49:02 C: EXTZ=54 CPUZ=81 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:49:14 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:49:26 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:49:38 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:49:50 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 18:50:02 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:50:13 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.4 GB
+12-30 18:50:25 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 18:50:36 C: EXTZ=54 CPUZ=81 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 18:50:48 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 18:51:00 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 18:51:12 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 18:51:24 C: EXTZ=54 CPUZ=82 | load 100 % speed 105 % | free RAM 9.4 GB commit 11.3 GB
+12-30 18:51:36 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.3 GB
+12-30 18:51:48 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.3 GB
+12-30 18:51:59 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.3 GB
+12-30 18:52:11 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.3 GB
+12-30 18:52:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:52:35 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:52:47 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:52:59 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:53:11 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:53:23 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:53:35 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.3 GB commit 11.3 GB
+12-30 18:53:47 C: EXTZ=54 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.3 GB
+12-30 18:53:59 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 18:54:10 C: EXTZ=54 CPUZ=83 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:54:20 C: EXTZ=53 CPUZ=82 | load 75 % speed 109 % | free RAM 9.6 GB commit 11.5 GB
+12-30 18:54:31 C: EXTZ=53 CPUZ=82 | load 51 % speed 112 % | free RAM 9.7 GB commit 11.6 GB
+12-30 18:54:41 C: EXTZ=53 CPUZ=82 | load 50 % speed 115 % | free RAM 9.8 GB commit 11.6 GB
+12-30 18:54:52 C: EXTZ=53 CPUZ=83 | load 50 % speed 115 % | free RAM 9.8 GB commit 11.6 GB
+12-30 18:55:02 C: EXTZ=53 CPUZ=83 | load 51 % speed 116 % | free RAM 9.9 GB commit 11.7 GB
+12-30 18:55:12 C: EXTZ=53 CPUZ=80 | load 30 % speed 117 % | free RAM 9.9 GB commit 11.8 GB
+12-30 18:55:24 C: EXTZ=53 CPUZ=80 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:55:36 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:55:48 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:56:00 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:56:12 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:56:24 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:56:36 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:56:48 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:57:00 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:57:12 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 18:57:25 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:57:36 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:57:48 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:58:00 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:58:11 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:58:23 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:58:35 C: EXTZ=52 CPUZ=82 | load 100 % speed 110 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:58:47 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:58:59 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.1 GB
+12-30 18:59:12 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:59:24 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:59:36 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 18:59:48 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 19:00:00 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.1 GB commit 12.1 GB
+12-30 19:00:12 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:00:24 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:00:37 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:00:49 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:01:00 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 19:01:12 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 19:01:24 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 19:01:36 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.1 GB commit 12.1 GB
+12-30 19:02:08 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:02:20 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:02:32 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:02:43 C: EXTZ=52 CPUZ=82 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:02:56 C: EXTZ=52 CPUZ=82 | load 100 % speed 111 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:03:07 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:03:20 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:03:31 C: EXTZ=52 CPUZ=82 | load 100 % speed 110 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:03:44 C: EXTZ=52 CPUZ=82 | load 100 % speed 110 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:03:56 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 11.9 GB
+12-30 19:04:08 C: EXTZ=52 CPUZ=82 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:04:19 C: EXTZ=52 CPUZ=82 | load 100 % speed 110 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:04:30 C: EXTZ=52 CPUZ=82 | load 3 % speed 49 % | free RAM 10.5 GB commit 12.7 GB
+12-30 19:04:40 C: EXTZ=52 CPUZ=79 | load 30 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:04:50 C: EXTZ=51 CPUZ=78 | load 28 % speed 119 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:05:01 C: EXTZ=51 CPUZ=77 | load 25 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:05:11 C: EXTZ=51 CPUZ=75 | load 27 % speed 119 % | free RAM 10.4 GB commit 12.5 GB
+12-30 19:05:22 C: EXTZ=50 CPUZ=74 | load 26 % speed 118 % | free RAM 10.4 GB commit 12.5 GB
+12-30 19:05:32 C: EXTZ=50 CPUZ=74 | load 25 % speed 118 % | free RAM 10.4 GB commit 12.5 GB
+12-30 19:05:43 C: EXTZ=50 CPUZ=72 | load 100 % speed 115 % | free RAM 10.3 GB commit 12.5 GB
+12-30 19:05:55 C: EXTZ=49 CPUZ=74 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:06:07 C: EXTZ=49 CPUZ=75 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:06:19 C: EXTZ=50 CPUZ=77 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:06:31 C: EXTZ=50 CPUZ=78 | load 100 % speed 109 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:06:43 C: EXTZ=50 CPUZ=79 | load 100 % speed 108 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:06:55 C: EXTZ=50 CPUZ=79 | load 100 % speed 108 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:07:06 C: EXTZ=51 CPUZ=79 | load 100 % speed 109 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:07:18 C: EXTZ=51 CPUZ=80 | load 100 % speed 111 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:07:30 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:07:42 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:07:55 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.7 GB commit 11.8 GB
+12-30 19:08:07 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:08:18 C: EXTZ=51 CPUZ=80 | load 100 % speed 108 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:08:31 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:08:42 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:08:54 C: EXTZ=51 CPUZ=81 | load 100 % speed 109 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:09:06 C: EXTZ=51 CPUZ=81 | load 100 % speed 108 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:09:17 C: EXTZ=51 CPUZ=80 | load 100 % speed 110 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:09:29 C: EXTZ=51 CPUZ=81 | load 100 % speed 111 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:09:41 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:09:54 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 9.4 GB commit 11.4 GB
+12-30 19:10:06 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 19:10:18 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 9.4 GB commit 11.4 GB
+12-30 19:10:28 C: EXTZ=52 CPUZ=80 | load 27 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:10:38 C: EXTZ=52 CPUZ=77 | load 25 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:10:49 C: EXTZ=51 CPUZ=76 | load 33 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:10:59 C: EXTZ=51 CPUZ=76 | load 25 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:11:09 C: EXTZ=51 CPUZ=75 | load 24 % speed 119 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:11:20 C: EXTZ=50 CPUZ=74 | load 27 % speed 118 % | free RAM 10.4 GB commit 12.6 GB
+12-30 19:11:32 C: EXTZ=50 CPUZ=74 | load 100 % speed 108 % | free RAM 10.0 GB commit 12.1 GB
+12-30 19:11:44 C: EXTZ=50 CPUZ=76 | load 100 % speed 110 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:11:55 C: EXTZ=50 CPUZ=77 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:12:08 C: EXTZ=50 CPUZ=78 | load 100 % speed 109 % | free RAM 10.0 GB commit 12.0 GB
+12-30 19:12:19 C: EXTZ=50 CPUZ=79 | load 100 % speed 109 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:12:31 C: EXTZ=50 CPUZ=79 | load 100 % speed 108 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:12:44 C: EXTZ=51 CPUZ=79 | load 100 % speed 109 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:12:56 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:13:08 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:13:20 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:13:32 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:13:44 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:13:56 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.7 GB
+12-30 19:14:08 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:14:20 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:14:33 C: EXTZ=51 CPUZ=81 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:14:45 C: EXTZ=51 CPUZ=80 | load 100 % speed 110 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:14:57 C: EXTZ=51 CPUZ=80 | load 100 % speed 109 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:15:08 C: EXTZ=51 CPUZ=81 | load 91 % speed 111 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:15:19 C: EXTZ=51 CPUZ=80 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:15:31 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.9 GB commit 11.9 GB
+12-30 19:15:43 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:15:56 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:16:07 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.8 GB commit 11.8 GB
+12-30 19:16:19 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:16:30 C: EXTZ=52 CPUZ=80 | load 100 % speed 107 % | free RAM 9.7 GB commit 11.7 GB
+12-30 19:16:42 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:16:54 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.6 GB commit 11.6 GB
+12-30 19:17:06 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:17:18 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.5 GB commit 11.5 GB
+12-30 19:17:30 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.5 GB
+12-30 19:17:42 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 19:17:54 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.4 GB commit 11.4 GB
+12-30 19:18:06 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 9.3 GB commit 11.3 GB
+12-30 19:18:39 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.2 GB commit 11.2 GB
+12-30 19:18:51 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 9.1 GB commit 11.1 GB
+12-30 19:19:03 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 9.0 GB commit 11.1 GB
+12-30 19:19:15 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 9.0 GB commit 11.0 GB
+12-30 19:19:28 C: EXTZ=53 CPUZ=81 | load 100 % speed 109 % | free RAM 9.0 GB commit 11.0 GB
+12-30 19:19:40 C: EXTZ=52 CPUZ=81 | load 100 % speed 107 % | free RAM 8.9 GB commit 10.9 GB
+12-30 19:19:52 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.9 GB commit 10.9 GB
+12-30 19:20:03 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.9 GB commit 10.9 GB
+12-30 19:20:16 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.8 GB commit 10.8 GB
+12-30 19:20:27 C: EXTZ=53 CPUZ=81 | load 100 % speed 110 % | free RAM 8.8 GB commit 10.8 GB
+12-30 19:20:39 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.7 GB commit 10.7 GB
+12-30 19:20:51 C: EXTZ=53 CPUZ=81 | load 100 % speed 109 % | free RAM 8.7 GB commit 10.7 GB
+12-30 19:21:03 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.6 GB commit 10.7 GB
+12-30 19:21:15 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 8.6 GB commit 10.6 GB
+12-30 19:21:26 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.6 GB commit 10.6 GB
+12-30 19:21:37 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.5 GB commit 10.5 GB
+12-30 19:21:49 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 8.5 GB commit 10.5 GB
+12-30 19:22:01 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.4 GB commit 10.5 GB
+12-30 19:22:13 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 8.4 GB commit 10.4 GB
+12-30 19:22:25 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.4 GB commit 10.4 GB
+12-30 19:22:37 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 8.3 GB commit 10.3 GB
+12-30 19:22:49 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 8.3 GB commit 10.3 GB
+12-30 19:23:01 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 8.2 GB commit 10.2 GB
+12-30 19:23:13 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.2 GB commit 10.2 GB
+12-30 19:23:24 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.1 GB commit 10.1 GB
+12-30 19:23:36 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 8.1 GB commit 10.1 GB
+12-30 19:23:47 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 8.0 GB commit 10.0 GB
+12-30 19:23:59 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 8.0 GB commit 10.0 GB
+12-30 19:24:11 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 7.9 GB commit 10.0 GB
+12-30 19:24:22 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 7.9 GB commit 9.9 GB
+12-30 19:24:35 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 7.9 GB commit 9.9 GB
+12-30 19:24:47 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 7.8 GB commit 9.9 GB
+12-30 19:24:58 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 7.8 GB commit 9.8 GB
+12-30 19:25:10 C: EXTZ=53 CPUZ=81 | load 100 % speed 109 % | free RAM 7.7 GB commit 9.7 GB
+12-30 19:25:23 C: EXTZ=53 CPUZ=82 | load 100 % speed 107 % | free RAM 7.7 GB commit 9.7 GB
+12-30 19:25:35 C: EXTZ=53 CPUZ=82 | load 100 % speed 109 % | free RAM 7.6 GB commit 9.6 GB
+12-30 19:25:46 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 7.5 GB commit 9.6 GB
+12-30 19:25:58 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 7.5 GB commit 9.5 GB
+12-30 19:26:10 C: EXTZ=53 CPUZ=81 | load 100 % speed 108 % | free RAM 7.5 GB commit 9.5 GB
+12-30 19:26:22 C: EXTZ=53 CPUZ=82 | load 100 % speed 108 % | free RAM 7.4 GB commit 9.5 GB
+12-30 19:26:33 C: EXTZ=53 CPUZ=82 | load 100 % speed 109 % | free RAM 7.4 GB commit 9.4 GB
+12-30 19:26:45 C: EXTZ=53 CPUZ=82 | load 100 % speed 109 % | free RAM 7.4 GB commit 9.4 GB
+12-30 19:26:57 C: EXTZ=53 CPUZ=81 | load 100 % speed 107 % | free RAM 7.3 GB commit 9.3 GB
+12-30 19:27:07 C: EXTZ=53 CPUZ=81 | load 51 % speed 115 % | free RAM 10.5 GB commit 12.5 GB
+12-30 19:27:17 C: EXTZ=53 CPUZ=80 | load 26 % speed 118 % | free RAM 10.5 GB commit 12.5 GB
+12-30 19:27:28 C: EXTZ=53 CPUZ=79 | load 26 % speed 118 % | free RAM 10.5 GB commit 12.5 GB
+12-30 19:27:38 C: EXTZ=52 CPUZ=77 | load 100 % speed 115 % | free RAM 10.3 GB commit 12.4 GB
+12-30 19:27:50 C: EXTZ=52 CPUZ=78 | load 100 % speed 111 % | free RAM 10.0 GB commit 11.9 GB
+12-30 19:28:03 C: EXTZ=52 CPUZ=79 | load 100 % speed 109 % | free RAM 10.0 GB commit 11.9 GB
+12-30 19:28:14 C: EXTZ=52 CPUZ=80 | load 100 % speed 110 % | free RAM 9.9 GB commit 11.8 GB
+12-30 19:28:27 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 9.8 GB commit 11.7 GB
+12-30 19:28:39 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 9.8 GB commit 11.7 GB
+12-30 19:28:51 C: EXTZ=52 CPUZ=81 | load 100 % speed 110 % | free RAM 9.7 GB commit 11.6 GB
+12-30 19:29:03 C: EXTZ=52 CPUZ=81 | load 100 % speed 108 % | free RAM 9.7 GB commit 11.6 GB
+12-30 19:29:15 C: EXTZ=52 CPUZ=81 | load 100 % speed 109 % | free RAM 9.6 GB commit 11.5 GB
+12-30 19:29:28 C: EXTZ=52 CPUZ=81 | load 100 % speed 105 % | free RAM 9.5 GB commit 11.4 GB
+12-30 19:29:40 C: EXTZ=52 CPUZ=80 | load 100 % speed 110 % | free RAM 9.4 GB commit 11.3 GB
+12-30 21:29:06 C: EXTZ=0 CPUZ=0 | load 100 % speed 115 % | free RAM 10.1 GB commit 12.2 GB
+12-30 21:29:17 C: EXTZ=24 CPUZ=42 | load 100 % speed 115 % | free RAM 10.1 GB commit 12.1 GB

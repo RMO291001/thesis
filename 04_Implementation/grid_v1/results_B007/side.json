@@ -1,0 +1,432 @@
+{
+ "rows": [
+  {
+   "check": "side",
+   "case": "standard: T09_Q_dip16",
+   "value": "largest angle change 11.74 deg, lowest 60.000, highest 60.048 Hz, out of step None, trips - / -, highest average 1.115 / 1.178 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "standard: T09_Q_short26",
+   "value": "largest angle change 17.41 deg, lowest 60.000, highest 60.051 Hz, out of step None, trips - / -, highest average 1.073 / 1.107 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "standard: S09_Q_dip16",
+   "value": "largest angle change 14.32 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.116 / 1.181 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "standard: S09_Q_short26",
+   "value": "largest angle change 26.22 deg, lowest 60.000, highest 60.066 Hz, out of step None, trips - / -, highest average 1.087 / 1.125 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "return 1 p.u. per second: T09_Q_dip16",
+   "value": "largest angle change 11.29 deg, lowest 60.000, highest 60.042 Hz, out of step None, trips - / -, highest average 1.117 / 1.180 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "return 1 p.u. per second: T09_Q_short26",
+   "value": "largest angle change 17.38 deg, lowest 60.000, highest 60.045 Hz, out of step None, trips - / -, highest average 1.082 / 1.111 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "return 1 p.u. per second: S09_Q_dip16",
+   "value": "largest angle change 13.80 deg, lowest 60.000, highest 60.048 Hz, out of step None, trips - / -, highest average 1.117 / 1.180 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "return 1 p.u. per second: S09_Q_short26",
+   "value": "largest angle change 26.14 deg, lowest 60.000, highest 60.060 Hz, out of step None, trips - / -, highest average 1.095 / 1.129 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.5 p.u.: T09_Q_dip16",
+   "value": "largest angle change 11.74 deg, lowest 60.000, highest 60.048 Hz, out of step None, trips - / -, highest average 1.115 / 1.178 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.5 p.u.: T09_Q_short26",
+   "value": "largest angle change 19.52 deg, lowest 60.000, highest 60.053 Hz, out of step None, trips - / -, highest average 1.072 / 1.106 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.5 p.u.: S09_Q_dip16",
+   "value": "largest angle change 14.35 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.116 / 1.181 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.5 p.u.: S09_Q_short26",
+   "value": "largest angle change 28.34 deg, lowest 60.000, highest 60.069 Hz, out of step None, trips - / -, highest average 1.086 / 1.123 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.7 p.u.: T09_Q_dip16",
+   "value": "largest angle change 13.53 deg, lowest 60.000, highest 60.056 Hz, out of step None, trips - / -, highest average 1.114 / 1.177 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.7 p.u.: T09_Q_short26",
+   "value": "largest angle change 20.60 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.071 / 1.105 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.7 p.u.: S09_Q_dip16",
+   "value": "largest angle change 17.11 deg, lowest 60.000, highest 60.068 Hz, out of step None, trips - / -, highest average 1.114 / 1.179 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "loads are impedances below 0.7 p.u.: S09_Q_short26",
+   "value": "largest angle change 29.51 deg, lowest 60.000, highest 60.076 Hz, out of step None, trips - / -, highest average 1.081 / 1.115 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "collector value of the source taken on 100 MVA instead of the plant rating: T09_Q_dip16",
+   "value": "largest angle change 11.83 deg, lowest 59.933, highest 60.047 Hz, out of step None, trips - / -, highest average 1.097 / 1.153 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "collector value of the source taken on 100 MVA instead of the plant rating: T09_Q_short26",
+   "value": "largest angle change 17.37 deg, lowest 59.946, highest 60.045 Hz, out of step None, trips - / -, highest average 1.074 / 1.095 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "collector value of the source taken on 100 MVA instead of the plant rating: S09_Q_dip16",
+   "value": "largest angle change 14.40 deg, lowest 59.910, highest 60.053 Hz, out of step None, trips - / -, highest average 1.097 / 1.151 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "collector value of the source taken on 100 MVA instead of the plant rating: S09_Q_short26",
+   "value": "largest angle change 26.00 deg, lowest 59.930, highest 60.053 Hz, out of step None, trips - / -, highest average 1.072 / 1.104 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "standard: T09_Q_loss400",
+   "value": "lowest 59.6477 Hz, largest angle change 9.49 deg",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "standard: S09_Q_loss400",
+   "value": "lowest 59.6012 Hz, largest angle change 9.15 deg",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "temporary droop 0.42 (rule on the 1,200 MVA of the plant): T09_Q_loss400",
+   "value": "lowest 59.6454 Hz, largest angle change 9.57 deg",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "temporary droop 0.42 (rule on the 1,200 MVA of the plant): S09_Q_loss400",
+   "value": "lowest 59.5979 Hz, largest angle change 9.24 deg",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "temporary droop 0.46 (average of the source): T09_Q_loss400",
+   "value": "lowest 59.6443 Hz, largest angle change 9.61 deg",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "temporary droop 0.46 (average of the source): S09_Q_loss400",
+   "value": "lowest 59.5964 Hz, largest angle change 9.28 deg",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): T09_Q_short26",
+   "value": "largest angle change 17.41 deg, lowest 60.000, highest 60.051 Hz, out of step None, trips - / -, highest average 1.073 / 1.107 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): T09_V_short26",
+   "value": "largest angle change 17.17 deg, lowest 60.000, highest 60.047 Hz, out of step None, trips - / -, highest average 1.088 / 1.106 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): S09_Q_short26",
+   "value": "largest angle change 26.22 deg, lowest 60.000, highest 60.066 Hz, out of step None, trips - / -, highest average 1.087 / 1.125 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): S09_V_short26",
+   "value": "largest angle change 25.96 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.108 / 1.154 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): T09_Q_dip16",
+   "value": "largest angle change 11.74 deg, lowest 60.000, highest 60.048 Hz, out of step None, trips - / -, highest average 1.115 / 1.178 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): T09_V_dip16",
+   "value": "largest angle change 11.38 deg, lowest 60.000, highest 60.047 Hz, out of step None, trips - / -, highest average 1.128 / 1.174 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): S09_Q_dip16",
+   "value": "largest angle change 14.32 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.116 / 1.181 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): S09_V_dip16",
+   "value": "largest angle change 46.26 deg, lowest 58.883, highest 60.051 Hz, out of step None, trips - / 1.1680 s, highest average 1.141 / 1.209 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): T09_Q_short16",
+   "value": "largest angle change 44.63 deg, lowest 59.015, highest 60.048 Hz, out of step None, trips - / 1.1160 s, highest average 1.166 / 1.287 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): T09_V_short16",
+   "value": "largest angle change 42.92 deg, lowest 58.966, highest 60.047 Hz, out of step None, trips - / 1.1160 s, highest average 1.174 / 1.287 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): S09_Q_short16",
+   "value": "largest angle change 72.84 deg, lowest 58.944, highest 60.057 Hz, out of step None, trips - / 1.1160 s, highest average 1.180 / 1.352 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "true average (the model): S09_V_short16",
+   "value": "largest angle change 71.54 deg, lowest 58.904, highest 60.057 Hz, out of step None, trips - / 1.1140 s, highest average 1.175 / 1.322 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): T09_Q_short26",
+   "value": "largest angle change 17.41 deg, lowest 60.000, highest 60.051 Hz, out of step None, trips - / -, highest average 1.054 / 1.066 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): T09_V_short26",
+   "value": "largest angle change 17.17 deg, lowest 60.000, highest 60.047 Hz, out of step None, trips - / -, highest average 1.073 / 1.072 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): S09_Q_short26",
+   "value": "largest angle change 26.22 deg, lowest 60.000, highest 60.066 Hz, out of step None, trips - / -, highest average 1.051 / 1.046 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): S09_V_short26",
+   "value": "largest angle change 25.96 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.073 / 1.083 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): T09_Q_dip16",
+   "value": "largest angle change 11.74 deg, lowest 60.000, highest 60.048 Hz, out of step None, trips - / -, highest average 1.073 / 1.095 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): T09_V_dip16",
+   "value": "largest angle change 11.38 deg, lowest 60.000, highest 60.047 Hz, out of step None, trips - / -, highest average 1.094 / 1.098 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): S09_Q_dip16",
+   "value": "largest angle change 14.32 deg, lowest 60.000, highest 60.055 Hz, out of step None, trips - / -, highest average 1.071 / 1.087 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): S09_V_dip16",
+   "value": "largest angle change 13.47 deg, lowest 60.000, highest 60.051 Hz, out of step None, trips - / -, highest average 1.101 / 1.117 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): T09_Q_short16",
+   "value": "largest angle change 41.16 deg, lowest 60.000, highest 60.060 Hz, out of step None, trips - / -, highest average 1.084 / 1.129 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): T09_V_short16",
+   "value": "largest angle change 41.10 deg, lowest 60.000, highest 60.047 Hz, out of step None, trips - / -, highest average 1.093 / 1.124 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): S09_Q_short16",
+   "value": "largest angle change 22.18 deg, lowest 60.000, highest 60.057 Hz, out of step None, trips - / -, highest average 1.087 / 1.142 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "old lag (comparison): S09_V_short16",
+   "value": "largest angle change 20.38 deg, lowest 60.000, highest 60.057 Hz, out of step None, trips - / -, highest average 1.101 / 1.161 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: T09 short26, plant 6",
+   "value": "converters: peak 1.10 p.u., 0 ms above 1.2, 0 ms above 1.3; 345 kV bus: peak 1.08, 0 ms above 1.2; the protection reads: average 1.073, 0 ms above 1.2; old lag 1.047",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: T09 short26, plant 16",
+   "value": "converters: peak 1.17 p.u., 0 ms above 1.2, 0 ms above 1.3; 345 kV bus: peak 1.11, 0 ms above 1.2; the protection reads: average 1.108, 0 ms above 1.2; old lag 1.063",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: S09 short26, plant 6",
+   "value": "converters: peak 1.12 p.u., 0 ms above 1.2, 0 ms above 1.3; 345 kV bus: peak 1.09, 0 ms above 1.2; the protection reads: average 1.088, 0 ms above 1.2; old lag 1.039",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: S09 short26, plant 16",
+   "value": "converters: peak 1.21 p.u., 9 ms above 1.2, 0 ms above 1.3; 345 kV bus: peak 1.14, 0 ms above 1.2; the protection reads: average 1.126, 0 ms above 1.2; old lag 1.041",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: T09 short16, plant 6",
+   "value": "converters: peak 1.25 p.u., 19 ms above 1.2, 0 ms above 1.3; 345 kV bus: peak 1.19, 0 ms above 1.2; the protection reads: average 1.176, 0 ms above 1.2; old lag 1.079",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: T09 short16, plant 16",
+   "value": "converters: peak 1.51 p.u., 45 ms above 1.2, 28 ms above 1.3; 345 kV bus: peak 1.33, 29 ms above 1.2; the protection reads: average 1.315, 22 ms above 1.2; old lag 1.118",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: S09 short16, plant 6",
+   "value": "converters: peak 1.27 p.u., 20 ms above 1.2, 0 ms above 1.3; 345 kV bus: peak 1.21, 8 ms above 1.2; the protection reads: average 1.197, 0 ms above 1.2; old lag 1.081",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "side",
+   "case": "voltage after the event: S09 short16, plant 16",
+   "value": "converters: peak 1.60 p.u., 42 ms above 1.2, 29 ms above 1.3; 345 kV bus: peak 1.43, 30 ms above 1.2; the protection reads: average 1.400, 24 ms above 1.2; old lag 1.126",
+   "mark": "reported",
+   "passed": null
+  }
+ ],
+ "made": "2026-12-30 16:25:00",
+ "code": {
+  "grid_v1/andes_check.py": "44f9435137ba31511098784766ef6768f346f34ec8c4d335fef949848abdfc9c",
+  "grid_v1/andes_data.py": "cf455a5b15a2c373c92f7ec076d46555952d840d381ddb5320692191360de112",
+  "grid_v1/check_simulink.py": "ec869c60ef744a09d88f2b015ed59c0a6a524fc0269c233635abb2e931ea58e8",
+  "grid_v1/export_data.py": "34bef581fdb4b2faa0352998c14d959ac35849a6a0c00dea6efc43cdd740333b",
+  "grid_v1/gridv1.py": "24f383b909c367d622a2bb4b2a2fa6b0837d7ac5723f0c306a8f7027ba5488bc",
+  "grid_v1/paths.py": "8fa984b98797561221deb42a5636d394d73d716610fac722963cfda811844831",
+  "grid_v1/plots.py": "7a99448887b41b94c616724a70e251e120e0df463f745cda96f18dad9baa3775",
+  "grid_v1/report.py": "7fae99fc40965a874952effe1cb4da9f9424b2b06f1e043d4453f7736246ba28",
+  "grid_v1/run_checks.py": "ee006208835c8e08db2cc877da32ebc027e0e4671cf5b0ff585b5fdd2edba1c7",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "3b254e607d4498aa1fb8c9d11bfe89ae9eb7fcd74a1be182b64bfd0bfa8c80d0",
+  "model/wc_checks.m": "ed445f02cbd1d391df6d3f438d064490346c145a909cd2fbca64fc13288f3733",
+  "model/wc_run.m": "9bd689680fd9fbb447abd60c6e6c8f080929daf5f1594d003e9cfbd8bf929a76",
+  "model/wc_update.m": "8979e50db47ccc4d2ed0928eaa9aec25afb6969e88f8a53617c6470ba11238dd",
+  "model/wc_data.json": "88d6ea77b5572ad2f65bf6abb5b0a69cf20e958f73b516d89e8620f6fe431898",
+  "model/thesis_wc.slx": "2804f784a26e3426b42d8563658ff07abd314aa142649b0b8c398a54117330fc"
+ }
+}

@@ -1,0 +1,322 @@
+{
+ "check": {
+  "free 0.05": {
+   "cost": {
+    "PSS alone": 1.0,
+    "nominal gain": 0.6347944161042993,
+    "one gain": 0.6334321302007206,
+    "scheduled gain": 0.6331914420380943,
+    "best gain per point": 0.6328194750052099
+   },
+   "room_avg": 0.0009678035247776329,
+   "room_max": 0.0022436562827800044,
+   "room_min": -2.27936375245541e-05,
+   "left_avg": 0.0005331632184815065,
+   "reversed": [
+    "PSS alone / nominal gain"
+   ],
+   "ties": [
+    "nominal gain / one gain",
+    "nominal gain / scheduled gain",
+    "nominal gain / best gain per point"
+   ],
+   "crosses": false,
+   "reversed_if_averaged_over_stable_points": [],
+   "ties_if_averaged_over_stable_points": [],
+   "by_start": {
+    "nominal gain": [
+     0.6175181691968732,
+     0.6595169397046087,
+     0.6594273190209473,
+     0.7834769479526236,
+     0.5975767406836641,
+     0.5394728336917144,
+     0.7130740714361137,
+     0.5300388970397447,
+     0.6305879012544603,
+     0.6260528870215055
+    ],
+    "one gain": [
+     0.6167978248563426,
+     0.6569618423930892,
+     0.6567444619938808,
+     0.7824908319257093,
+     0.5969289247752525,
+     0.5364952916865688,
+     0.7107762848672057,
+     0.5294654767397405,
+     0.6294458629744788,
+     0.625278160984416
+    ],
+    "scheduled gain": [
+     0.6163620301344794,
+     0.655168413002258,
+     0.6576836549325504,
+     0.7825988443617704,
+     0.5963477144070104,
+     0.5360423146521006,
+     0.7105770626315888,
+     0.5283226142995691,
+     0.6331123907945522,
+     0.6245474666383212
+    ],
+    "best gain per point": [
+     0.6159502176002832,
+     0.6558859970647484,
+     0.6563206242033838,
+     0.7823307086275331,
+     0.5960727667652519,
+     0.5357012115832821,
+     0.710641183655881,
+     0.5280186629665421,
+     0.6309265297716347,
+     0.6243044861066274
+    ]
+   }
+  },
+  "free 0.2": {
+   "cost": {
+    "PSS alone": 1.0,
+    "nominal gain": 0.6347944161042993,
+    "one gain": 0.6334321302007206,
+    "scheduled gain": 0.6331914420380943,
+    "best gain per point": 0.6328194750052099
+   },
+   "room_avg": 0.0009678035247776329,
+   "room_max": 0.0022436562827800044,
+   "room_min": -2.27936375245541e-05,
+   "left_avg": 0.0005331632184815065,
+   "reversed": [
+    "PSS alone / nominal gain"
+   ],
+   "ties": [
+    "nominal gain / one gain",
+    "nominal gain / scheduled gain",
+    "nominal gain / best gain per point"
+   ],
+   "crosses": false,
+   "reversed_if_averaged_over_stable_points": [],
+   "ties_if_averaged_over_stable_points": [],
+   "by_start": {
+    "nominal gain": [
+     0.6175181691968732,
+     0.6595169397046087,
+     0.6594273190209473,
+     0.7834769479526236,
+     0.5975767406836641,
+     0.5394728336917144,
+     0.7130740714361137,
+     0.5300388970397447,
+     0.6305879012544603,
+     0.6260528870215055
+    ],
+    "one gain": [
+     0.6167978248563426,
+     0.6569618423930892,
+     0.6567444619938808,
+     0.7824908319257093,
+     0.5969289247752525,
+     0.5364952916865688,
+     0.7107762848672057,
+     0.5294654767397405,
+     0.6294458629744788,
+     0.625278160984416
+    ],
+    "scheduled gain": [
+     0.6163620301344794,
+     0.655168413002258,
+     0.6576836549325504,
+     0.7825988443617704,
+     0.5963477144070104,
+     0.5360423146521006,
+     0.7105770626315888,
+     0.5283226142995691,
+     0.6331123907945522,
+     0.6245474666383212
+    ],
+    "best gain per point": [
+     0.6159502176002832,
+     0.6558859970647484,
+     0.6563206242033838,
+     0.7823307086275331,
+     0.5960727667652519,
+     0.5357012115832821,
+     0.710641183655881,
+     0.5280186629665421,
+     0.6309265297716347,
+     0.6243044861066274
+    ]
+   }
+  },
+  "limits acting 0.05": {
+   "cost": {
+    "PSS alone": 1.0,
+    "nominal gain": 0.6249493953318244,
+    "one gain": 0.6230822622758808,
+    "scheduled gain": 0.6246989583447398,
+    "best gain per point": 0.6232840533743704
+   },
+   "room_avg": -0.0003412676370356804,
+   "room_max": 0.007221120736007336,
+   "room_min": -0.007261811804718743,
+   "left_avg": 0.002144037307343238,
+   "reversed": [
+    "PSS alone / nominal gain"
+   ],
+   "ties": [
+    "nominal gain / one gain",
+    "nominal gain / scheduled gain",
+    "nominal gain / best gain per point"
+   ],
+   "crosses": false,
+   "reversed_if_averaged_over_stable_points": [],
+   "ties_if_averaged_over_stable_points": [],
+   "by_start": {
+    "nominal gain": [
+     0.5991148643025156,
+     0.6274484849003654,
+     0.5565900718831879,
+     0.7227681023733802,
+     0.5897141349327363,
+     0.6545578840793695,
+     0.6211743985871289,
+     0.6731516739263864,
+     0.4729882674351988,
+     0.67300529295509
+    ],
+    "one gain": [
+     0.5953200693733574,
+     0.612807096127528,
+     0.5384852296001231,
+     0.7181401491074734,
+     0.5880542216832992,
+     0.6695737935829639,
+     0.6171489959508152,
+     0.6831576857894884,
+     0.46386634391623355,
+     0.6750422581988366
+    ],
+    "scheduled gain": [
+     0.5959805509694603,
+     0.6115245462350584,
+     0.5399080583392563,
+     0.7192450497519142,
+     0.5885920889136308,
+     0.6713674706928138,
+     0.6194881031998304,
+     0.6865800811040648,
+     0.46897835443438807,
+     0.6758959191366338
+    ],
+    "best gain per point": [
+     0.5956398819301674,
+     0.6124506707231961,
+     0.5393632040434665,
+     0.7187809331065868,
+     0.588070752462441,
+     0.667080284703549,
+     0.6185131000139142,
+     0.6841531571194939,
+     0.4646579325575857,
+     0.674999811422538
+    ]
+   }
+  },
+  "limits acting 0.2": {
+   "cost": {
+    "PSS alone": 1.0,
+    "nominal gain": 0.9633698450010182,
+    "one gain": 0.993936730821739,
+    "scheduled gain": 1.0004712521632964,
+    "best gain per point": 0.9960059906305957
+   },
+   "room_avg": -0.0021707232260978963,
+   "room_max": 0.03956582121176122,
+   "room_min": -0.06264007219520673,
+   "left_avg": 0.00420220552624202,
+   "reversed": [
+    "PSS alone / nominal gain",
+    "nominal gain / one gain",
+    "nominal gain / scheduled gain",
+    "nominal gain / best gain per point"
+   ],
+   "ties": [
+    "PSS alone / one gain",
+    "PSS alone / scheduled gain",
+    "PSS alone / best gain per point"
+   ],
+   "crosses": false,
+   "reversed_if_averaged_over_stable_points": [],
+   "ties_if_averaged_over_stable_points": [
+    "PSS alone / one gain",
+    "PSS alone / scheduled gain",
+    "PSS alone / best gain per point",
+    "nominal gain / one gain",
+    "nominal gain / scheduled gain",
+    "nominal gain / best gain per point"
+   ],
+   "by_start": {
+    "nominal gain": [
+     0.8158020517796766,
+     0.8530950530771245,
+     0.6809041287150452,
+     0.8286357259513704,
+     0.8960170684383916,
+     1.323540979577827,
+     0.9061434318656088,
+     1.5225755106538845,
+     0.7091398994758672,
+     0.9301584316134701
+    ],
+    "one gain": [
+     0.8258389126451358,
+     0.9363315559943801,
+     0.7046190777152324,
+     0.8543033002558583,
+     0.9249520816748208,
+     1.3587125761366625,
+     0.9610281623835503,
+     1.523945975701678,
+     0.7619148878326162,
+     0.93552648501022
+    ],
+    "scheduled gain": [
+     0.826688245250438,
+     0.9288574925687334,
+     0.7015561962608181,
+     0.8539844637005511,
+     0.92341209370803,
+     1.37706640298857,
+     0.9804859297814003,
+     1.5370985490619602,
+     0.7773712205583844,
+     0.9372892788559981
+    ],
+    "best gain per point": [
+     0.824925421787268,
+     0.9305138463154875,
+     0.6987929107333261,
+     0.8507914329860884,
+     0.9244340057273895,
+     1.3565161028448298,
+     0.9787458740229655,
+     1.5257315308930937,
+     0.7756134626112826,
+     0.9357381941867067
+    ]
+   }
+  }
+ },
+ "row": "Stop and ask (first row): with exciter limits at 0.05 Hz the order of controllers changes: ['PSS alone / nominal gain']; with exciter limits at 0.2 Hz the order of controllers changes: ['PSS alone / nominal gain', 'nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point']",
+ "row_if_unstable_averaged_over_stable_points": "No-go",
+ "row_if_equal_ordered_pairs_count": "Stop and ask (first row): with exciter limits at 0.2 Hz: reversed none, equal in one and ordered in the other ['PSS alone / one gain', 'PSS alone / scheduled gain', 'PSS alone / best gain per point', 'nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point']",
+ "main": {
+  "room_avg": 0.0006145028581618102,
+  "room_max": 0.0017158482086094828,
+  "left_avg": 0.000696960760060598,
+  "left_max": 0.020604802705344594,
+  "kept": 30,
+  "order": "PSS alone < nominal gain; PSS alone > one gain; PSS alone > scheduled gain; PSS alone > best gain per point; nominal gain > one gain; nominal gain > scheduled gain; nominal gain > best gain per point; one gain = scheduled gain; one gain = best gain per point; scheduled gain = best gain per point"
+ },
+ "side_room_avg": 0.0007390282211828317
+}

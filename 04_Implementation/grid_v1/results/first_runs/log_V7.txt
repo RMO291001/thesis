@@ -1,0 +1,17 @@
+ANDES 2.0.0 model code ready
+wc_data.json: 54733 characters, 10 points
+andes_input.json written
+ANDES exit codes [0, 0, 0, 0]
+V7   reported T09: ANDES before the event                  voltage gap 2.4e-07 p.u., largest movement in 5 s 0.0e+00 Hz; run finished True, 60 s  [reported]
+V7   pass     T09: our phase-locked loop on                settled 59.3963/59.3963 Hz (-0.0000); lowest 59.1759/59.1757 (+0.0002); swing 0.6256/0.6252 Hz (+0.06 %); largest gap of any speed 0.0012 Hz  [0.02 Hz, 0.05 Hz, 5 %]
+V7   reported T09: our phase-locked loop off (like for like) settled 59.3963/59.3963 Hz (-0.0000); lowest 59.1759/59.1757 (+0.0002); swing 0.6256/0.6252 Hz (+0.06 %); largest gap of any speed 0.0008 Hz  [0.02 Hz, 0.05 Hz, 5 % (reported)]
+V7   reported T09: ANDES 10 ms against 5 ms, 12 s          average frequency differs by at most 6.7e-05 Hz  [reported]
+V7   reported S09: ANDES before the event                  voltage gap 3.4e-07 p.u., largest movement in 5 s 0.0e+00 Hz; run finished True, 60 s  [reported]
+V7   pass     S09: our phase-locked loop on                settled 59.3113/59.3113 Hz (-0.0000); lowest 59.0867/59.0864 (+0.0003); swing 0.6626/0.6618 Hz (+0.12 %); largest gap of any speed 0.0018 Hz  [0.02 Hz, 0.05 Hz, 5 %]
+V7   reported S09: our phase-locked loop off (like for like) settled 59.3113/59.3113 Hz (+0.0000); lowest 59.0866/59.0864 (+0.0002); swing 0.6626/0.6618 Hz (+0.12 %); largest gap of any speed 0.0010 Hz  [0.02 Hz, 0.05 Hz, 5 % (reported)]
+V7   reported S09: ANDES 10 ms against 5 ms, 12 s          average frequency differs by at most 6.4e-05 Hz  [reported]
+--- V7: 724 s
+
+real	12m7.093s
+user	0m0.000s
+sys	0m0.015s

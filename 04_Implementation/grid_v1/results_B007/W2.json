@@ -1,0 +1,293 @@
+{
+ "rows": [
+  {
+   "check": "W2",
+   "case": "(a) voltage step 1.0 to 0.5 p.u., step 1 ms",
+   "value": "largest gap to the calculation by hand 1.1e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0150",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 1.1102230246251565e-16,
+   "old_gap": 0.015000000000000013
+  },
+  {
+   "check": "W2",
+   "case": "(a) pulse of 10 ms, 1.0 to 1.5 p.u., step 1 ms",
+   "value": "largest gap to the calculation by hand 2.2e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0150",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 2.220446049250313e-16,
+   "old_gap": 0.015000000000000124
+  },
+  {
+   "check": "W2",
+   "case": "(a) voltage step 1.0 to 0.5 p.u., step 2 ms",
+   "value": "largest gap to the calculation by hand 2.2e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0300",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 2.220446049250313e-16,
+   "old_gap": 0.030000000000000027
+  },
+  {
+   "check": "W2",
+   "case": "(a) pulse of 10 ms, 1.0 to 1.5 p.u., step 2 ms",
+   "value": "largest gap to the calculation by hand 2.2e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0300",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 2.220446049250313e-16,
+   "old_gap": 0.03000000000000047
+  },
+  {
+   "check": "W2",
+   "case": "(a) voltage step 1.0 to 0.5 p.u., step 2.5 ms",
+   "value": "largest gap to the calculation by hand 1.1e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0375",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 1.1102230246251565e-16,
+   "old_gap": 0.03749999999999998
+  },
+  {
+   "check": "W2",
+   "case": "(a) pulse of 10 ms, 1.0 to 1.5 p.u., step 2.5 ms",
+   "value": "largest gap to the calculation by hand 4.4e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0375",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 4.440892098500626e-16,
+   "old_gap": 0.03750000000000031
+  },
+  {
+   "check": "W2",
+   "case": "(a) voltage step 1.0 to 0.5 p.u., step 5 ms",
+   "value": "largest gap to the calculation by hand 1.1e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0750",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 1.1102230246251565e-16,
+   "old_gap": 0.07499999999999996
+  },
+  {
+   "check": "W2",
+   "case": "(a) pulse of 10 ms, 1.0 to 1.5 p.u., step 5 ms",
+   "value": "largest gap to the calculation by hand 2.2e-16 p.u.; with the average of 29 December (straight lines through the jump) 0.0750",
+   "mark": "0.001 p.u.",
+   "passed": true,
+   "gap": 2.220446049250313e-16,
+   "old_gap": 0.07500000000000018
+  },
+  {
+   "check": "W2",
+   "case": "(a) in the model, T09, short circuit at bus 26, protection off",
+   "value": "highest average at steps of 0.5, 1, 2, 2.5 and 5 ms: plant 6 1.073, 1.073, 1.073, 1.072, 1.071; plant 16 1.108, 1.108, 1.107, 1.107, 1.105 p.u.",
+   "mark": "reported",
+   "passed": null,
+   "highest": [
+    [
+     1.0726427249491794,
+     1.0726228652751746,
+     1.0725010774844277,
+     1.0724852860805376,
+     1.0712151661053868
+    ],
+    [
+     1.1077587910764046,
+     1.1077564760376704,
+     1.1073365364554733,
+     1.1074036093895385,
+     1.1050993112187086
+    ]
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(a) in the model, S09, short circuit at bus 26, protection off",
+   "value": "highest average at steps of 0.5, 1, 2, 2.5 and 5 ms: plant 6 1.088, 1.088, 1.087, 1.087, 1.085; plant 16 1.126, 1.126, 1.125, 1.125, 1.120 p.u.",
+   "mark": "reported",
+   "passed": null,
+   "highest": [
+    [
+     1.087917573181739,
+     1.0878871216466188,
+     1.0872428844216748,
+     1.0874544236569272,
+     1.0845117181096038
+    ],
+    [
+     1.1264943583841012,
+     1.1264348255506902,
+     1.1248689123069173,
+     1.1254096661295547,
+     1.1198156372387134
+    ]
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(a) in the model, T09, short circuit at bus 16, protection off",
+   "value": "highest average at steps of 0.5, 1, 2, 2.5 and 5 ms: plant 6 1.176, 1.176, 1.175, 1.175, 1.171; plant 16 1.315, 1.315, 1.314, 1.314, 1.309 p.u.",
+   "mark": "reported",
+   "passed": null,
+   "highest": [
+    [
+     1.1761595037655768,
+     1.1761342670686878,
+     1.175288852044769,
+     1.1752960343752568,
+     1.1710416251915392
+    ],
+    [
+     1.3149106300001825,
+     1.314970912400053,
+     1.3140878449100688,
+     1.313511585534671,
+     1.3086009364961135
+    ]
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(a) in the model, S09, short circuit at bus 16, protection off",
+   "value": "highest average at steps of 0.5, 1, 2, 2.5 and 5 ms: plant 6 1.197, 1.197, 1.196, 1.196, 1.190; plant 16 1.400, 1.400, 1.399, 1.399, 1.387 p.u.",
+   "mark": "reported",
+   "passed": null,
+   "highest": [
+    [
+     1.1973964956774446,
+     1.1973267401312293,
+     1.19611488665402,
+     1.1964676485694348,
+     1.1900903421698927
+    ],
+    [
+     1.4003557702849823,
+     1.4001468181499561,
+     1.398739400333632,
+     1.3994381253541437,
+     1.3869326329619125
+    ]
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) T09_Q_short circuit at bus 26, plant 6",
+   "value": "protection reads at most 1.0846, average from the bus voltage 1.0846 p.u. (+0.0000) at 1.1201 s; largest gap at any time 0.0000; bus voltage at most 1.128; 2168 solver steps. Python reads at most 1.0726; trips - / -, Simulink - / -",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 3.199776665852028e-08,
+   "highest": [
+    1.0726427232373834,
+    1.0846401450762833
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) T09_Q_short circuit at bus 26, plant 16",
+   "value": "protection reads at most 1.1211, average from the bus voltage 1.1211 p.u. (+0.0000) at 1.1198 s; largest gap at any time 0.0000; bus voltage at most 1.186; 2168 solver steps. Python reads at most 1.1078; trips - / -, Simulink - / -",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 1.0091161610770172e-06,
+   "highest": [
+    1.1077587894289862,
+    1.1211402887758364
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) S09_Q_short circuit at bus 26, plant 6",
+   "value": "protection reads at most 1.1028, average from the bus voltage 1.1028 p.u. (+0.0000) at 1.1207 s; largest gap at any time 0.0000; bus voltage at most 1.132; 2101 solver steps. Python reads at most 1.0879; trips - / -, Simulink - / -",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 8.379122087287527e-07,
+   "highest": [
+    1.0879175672332253,
+    1.1028480736780446
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) S09_Q_short circuit at bus 26, plant 16",
+   "value": "protection reads at most 1.1432, average from the bus voltage 1.1432 p.u. (+0.0000) at 1.1207 s; largest gap at any time 0.0000; bus voltage at most 1.180; 2101 solver steps. Python reads at most 1.1265; trips - / -, Simulink - / -",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 2.589513690587353e-06,
+   "highest": [
+    1.1264943498772357,
+    1.1432248452738474
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) T09_Q_short circuit at bus 16, plant 6",
+   "value": "protection reads at most 1.1761, average from the bus voltage 1.1761 p.u. (+0.0000) at 1.1201 s; largest gap at any time 0.0000; bus voltage at most 1.543; 2608 solver steps. Python reads at most 1.1691; trips - / 1.1155 s, Simulink - / 1.1157 s",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 3.00500664174308e-06,
+   "highest": [
+    1.16909117789161,
+    1.1761077209355868
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) T09_Q_short circuit at bus 16, plant 16",
+   "value": "protection reads at most 1.2768, average from the bus voltage 1.2768 p.u. (+0.0000) at 1.1199 s; largest gap at any time 0.0000; bus voltage at most 1.874; 2608 solver steps. Python reads at most 1.2933; trips - / 1.1155 s, Simulink - / 1.1157 s",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 1.1423678559330241e-05,
+   "highest": [
+    1.2932985966538566,
+    1.276794722710109
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) S09_Q_short circuit at bus 16, plant 6",
+   "value": "protection reads at most 1.1812, average from the bus voltage 1.1812 p.u. (+0.0000) at 1.1205 s; largest gap at any time 0.0000; bus voltage at most 1.274; 2339 solver steps. Python reads at most 1.1761; trips - / 1.1145 s, Simulink - / 1.1152 s",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 2.096423694419869e-06,
+   "highest": [
+    1.1761419387589656,
+    1.1812279465749917
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "(b) S09_Q_short circuit at bus 16, plant 16",
+   "value": "protection reads at most 1.3058, average from the bus voltage 1.3058 p.u. (+0.0000) at 1.1201 s; largest gap at any time 0.0000; bus voltage at most 1.524; 2339 solver steps. Python reads at most 1.3396; trips - / 1.1145 s, Simulink - / 1.1152 s",
+   "mark": "0.01 p.u.",
+   "passed": true,
+   "gap": 8.509998586703205e-06,
+   "highest": [
+    1.3396173661188668,
+    1.305843312271918
+   ]
+  },
+  {
+   "check": "W2",
+   "case": "Simulink runs from the model and data files as they are now",
+   "value": "model MD5 03b107b6; other files: none",
+   "mark": "none",
+   "passed": true
+  }
+ ],
+ "made": "2026-12-30 16:25:58",
+ "code": {
+  "grid_v1/andes_check.py": "44f9435137ba31511098784766ef6768f346f34ec8c4d335fef949848abdfc9c",
+  "grid_v1/andes_data.py": "cf455a5b15a2c373c92f7ec076d46555952d840d381ddb5320692191360de112",
+  "grid_v1/check_simulink.py": "ec869c60ef744a09d88f2b015ed59c0a6a524fc0269c233635abb2e931ea58e8",
+  "grid_v1/export_data.py": "34bef581fdb4b2faa0352998c14d959ac35849a6a0c00dea6efc43cdd740333b",
+  "grid_v1/gridv1.py": "24f383b909c367d622a2bb4b2a2fa6b0837d7ac5723f0c306a8f7027ba5488bc",
+  "grid_v1/paths.py": "8fa984b98797561221deb42a5636d394d73d716610fac722963cfda811844831",
+  "grid_v1/plots.py": "7a99448887b41b94c616724a70e251e120e0df463f745cda96f18dad9baa3775",
+  "grid_v1/report.py": "7fae99fc40965a874952effe1cb4da9f9424b2b06f1e043d4453f7736246ba28",
+  "grid_v1/run_checks.py": "ee006208835c8e08db2cc877da32ebc027e0e4671cf5b0ff585b5fdd2edba1c7",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "3b254e607d4498aa1fb8c9d11bfe89ae9eb7fcd74a1be182b64bfd0bfa8c80d0",
+  "model/wc_checks.m": "ed445f02cbd1d391df6d3f438d064490346c145a909cd2fbca64fc13288f3733",
+  "model/wc_run.m": "9bd689680fd9fbb447abd60c6e6c8f080929daf5f1594d003e9cfbd8bf929a76",
+  "model/wc_update.m": "8979e50db47ccc4d2ed0928eaa9aec25afb6969e88f8a53617c6470ba11238dd",
+  "model/wc_data.json": "88d6ea77b5572ad2f65bf6abb5b0a69cf20e958f73b516d89e8620f6fe431898",
+  "model/thesis_wc.slx": "2804f784a26e3426b42d8563658ff07abd314aa142649b0b8c398a54117330fc"
+ }
+}

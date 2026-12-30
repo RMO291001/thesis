@@ -1,0 +1,18 @@
+VOLTAGE CONTROL AT THE PLANTS, 30 test points, found gains unchanged
+  PSS alone: largest real part -0.146 to -0.128 per second | unstable eigenvalues per point [0] | imaginary part of the worst, largest 0.000
+  nominal gain: largest real part +0.212 to +0.296 per second | unstable eigenvalues per point [1, 2] | imaginary part of the worst, largest 0.000
+  one gain: largest real part +0.143 to +0.217 per second | unstable eigenvalues per point [1] | imaginary part of the worst, largest 0.000
+  scheduled gain: largest real part +0.038 to +0.232 per second | unstable eigenvalues per point [1] | imaginary part of the worst, largest 0.000
+  best gain per point: largest real part +0.153 to +0.232 per second | unstable eigenvalues per point [1] | imaginary part of the worst, largest 0.000
+  T30, one gain, states taking part in the unstable eigenvalue: [['angle bus 31', 0.362], ['angle bus 32', 0.153], ['Eqp bus 31', 0.054]]
+  T12, one gain, states taking part in the unstable eigenvalue: [['angle bus 31', 0.38], ['angle bus 32', 0.144], ['Eqp bus 31', 0.058]]
+  T09, one gain, states taking part in the unstable eigenvalue: [['angle bus 31', 0.382], ['angle bus 32', 0.132], ['Edp bus 31', 0.072]]
+  integral gain 4 (step 2: 40): largest real part, PSS alone -0.187 to -0.176, one gain +0.102 to +0.160
+  integral gain 400 (step 2: 40): largest real part, PSS alone -0.143 to -0.126, one gain +0.150 to +0.227
+ONE GAIN WITH THE ANGLE PART SET TO ZERO (speed feedback only)
+  speed only, voltage control: largest real part -0.231 to -0.217 | lowest damping ratio 20.4 % | cost, PSS alone = 1: average 0.6817
+  speed only, main case: largest real part -0.222 to -0.217 | lowest damping ratio 21.7 % | cost, PSS alone = 1: average 0.6795
+  for comparison, the full one gain in the main case: 0.6506
+RUNS WITH LIMITS AT HALF THE STEP (0.0005 s against 0.001 s), T30, T12, T09, 10 starts
+  0.05 Hz: cost of a run changes by -0.065 to +0.534 % | average cost against the PSS alone changes by nominal gain +0.0002, one gain +0.0002, scheduled gain +0.0002, best gain per point +0.0002
+  0.2 Hz: cost of a run changes by +0.147 to +1.098 % | average cost against the PSS alone changes by nominal gain -0.0015, one gain -0.0016, scheduled gain -0.0018, best gain per point -0.0017

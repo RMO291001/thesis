@@ -1,0 +1,461 @@
+{
+ "rows": [
+  {
+   "check": "V5",
+   "case": "T09_Q_loss400: start",
+   "value": "largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_loss400",
+   "value": "settled 59.7498/59.7519 Hz (+0.0021); lowest 59.6477/59.6523 (+0.0046); swing 0.632/0.633 Hz (+0.1 %); largest angle change 9.49/9.43 deg (-0.06, -0.6 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    59.749824742928375,
+    59.751896812968035
+   ],
+   "lowest": [
+    59.64768981630397,
+    59.65232281479439
+   ],
+   "swing": [
+    0.6324768066406105,
+    0.6332397460937355
+   ],
+   "angle_change": [
+    9.485114194342259,
+    9.427678862989069
+   ],
+   "plant_V_max": [
+    1.077843456606574,
+    1.0775517533920609
+   ],
+   "steps": 9797,
+   "seconds": 905.5088658
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_loss6: start",
+   "value": "largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_loss6",
+   "value": "settled 59.3755/59.3806 Hz (+0.0052); lowest 59.0829/59.0941 (+0.0112); swing 0.624/0.625 Hz (+0.2 %); largest angle change 26.86/26.99 deg (+0.12, +0.5 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    59.375469764835756,
+    59.38063509305385
+   ],
+   "lowest": [
+    59.082904074802784,
+    59.0941322218253
+   ],
+   "swing": [
+    0.6237030029296732,
+    0.6252288818359231
+   ],
+   "angle_change": [
+    26.862263993630222,
+    26.98640055551914
+   ],
+   "plant_V_max": [
+    1.078771009428166,
+    1.083272025250049
+   ],
+   "steps": 9037,
+   "seconds": 313.4015723
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_dip16: start",
+   "value": "largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_dip16",
+   "value": "settled 60.0157/60.0128 Hz (-0.0028); lowest 60.0000/59.9998 (-0.0002); swing 0.624/0.624 Hz (+0.0 %); largest angle change 11.74/11.42 deg (-0.32, -2.7 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    60.015662144107765,
+    60.012829614140394
+   ],
+   "lowest": [
+    60.0,
+    59.999777136540295
+   ],
+   "swing": [
+    0.6244659423827982,
+    0.6244659423827982
+   ],
+   "angle_change": [
+    11.741994787970674,
+    11.424880288078752
+   ],
+   "plant_V_max": [
+    1.2749478177673141,
+    1.362770937995114
+   ],
+   "steps": 7857,
+   "seconds": 109.6915917
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_short16: start",
+   "value": "largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_short16",
+   "value": "settled 60.0546/60.0542 Hz (-0.0005); lowest 60.0000/59.9972 (-0.0028); swing 0.585/0.584 Hz (-0.1 %); largest angle change 41.16/40.61 deg (-0.55, -1.3 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    60.05462595956928,
+    60.05416946299161
+   ],
+   "lowest": [
+    60.0,
+    59.99715322326746
+   ],
+   "swing": [
+    0.5847930908202991,
+    0.5840301513671741
+   ],
+   "angle_change": [
+    41.16146894034331,
+    40.61238123156465
+   ],
+   "plant_V_max": [
+    1.5032308278562059,
+    1.8645639129943707
+   ],
+   "steps": 9381,
+   "seconds": 131.5738828
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_loss400: start",
+   "value": "largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_loss400",
+   "value": "settled 59.7136/59.7165 Hz (+0.0029); lowest 59.6012/59.6074 (+0.0062); swing 0.674/0.674 Hz (+0.1 %); largest angle change 9.15/9.09 deg (-0.06, -0.7 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    59.71358360447232,
+    59.716499313349736
+   ],
+   "lowest": [
+    59.60122907336608,
+    59.607439795881554
+   ],
+   "swing": [
+    0.6736755371093595,
+    0.674057006835922
+   ],
+   "angle_change": [
+    9.149722131136514,
+    9.085431961306767
+   ],
+   "plant_V_max": [
+    1.064959589837857,
+    1.064195640450831
+   ],
+   "steps": 10475,
+   "seconds": 546.6586133
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_loss6: start",
+   "value": "largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_loss6",
+   "value": "settled 59.2839/59.2912 Hz (+0.0073); lowest 58.9649/58.9799 (+0.0150); swing 0.660/0.661 Hz (+0.2 %); largest angle change 25.63/25.79 deg (+0.16, +0.6 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    59.28391854149953,
+    59.29118190090977
+   ],
+   "lowest": [
+    58.96488678906057,
+    58.979860843545936
+   ],
+   "swing": [
+    0.6595611572265473,
+    0.6610870361327973
+   ],
+   "angle_change": [
+    25.62748122787889,
+    25.790664811621355
+   ],
+   "plant_V_max": [
+    1.064102099602976,
+    1.0708872183129308
+   ],
+   "steps": 8685,
+   "seconds": 264.2564164
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_dip16: start",
+   "value": "largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_dip16",
+   "value": "settled 60.0174/60.0139 Hz (-0.0035); lowest 60.0000/60.0000 (-0.0000); swing 0.668/0.668 Hz (+0.0 %); largest angle change 14.32/13.97 deg (-0.35, -2.4 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    60.017382594189954,
+    60.013929552149385
+   ],
+   "lowest": [
+    59.99999987700952,
+    59.99998419057248
+   ],
+   "swing": [
+    0.6683349609374846,
+    0.6683349609374846
+   ],
+   "angle_change": [
+    14.320182216966819,
+    13.973393495089095
+   ],
+   "plant_V_max": [
+    1.2728611876616884,
+    1.3419328895572293
+   ],
+   "steps": 7877,
+   "seconds": 110.0895899
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_short16: start",
+   "value": "largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_short16",
+   "value": "settled 60.0480/60.0475 Hz (-0.0005); lowest 60.0000/59.9990 (-0.0010); swing 0.652/0.651 Hz (-0.2 %); largest angle change 22.18/21.33 deg (-0.85, -3.8 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    60.047996499018375,
+    60.047513496520395
+   ],
+   "lowest": [
+    59.99999987700952,
+    59.99901952862474
+   ],
+   "swing": [
+    0.65231323242186,
+    0.65078735351561
+   ],
+   "angle_change": [
+    22.179267275696752,
+    21.330676722436067
+   ],
+   "plant_V_max": [
+    1.593794986336178,
+    1.690010813465629
+   ],
+   "steps": 8563,
+   "seconds": 126.9615266
+  },
+  {
+   "check": "V5",
+   "case": "S09_V_loss400: start",
+   "value": "largest gap of 39 voltages 2.8e-06 p.u., of generator and plant power 3.4e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "S09_V_loss400",
+   "value": "settled 59.7204/59.7228 Hz (+0.0024); lowest 59.5762/59.5825 (+0.0063); swing 0.685/0.686 Hz (+0.2 %); largest angle change 9.98/9.92 deg (-0.05, -0.5 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    59.72037544044263,
+    59.722818173907
+   ],
+   "lowest": [
+    59.57623435636756,
+    59.58249206531513
+   ],
+   "swing": [
+    0.6847381591796717,
+    0.6858825683593592
+   ],
+   "angle_change": [
+    9.975346096776093,
+    9.922899631713108
+   ],
+   "plant_V_max": [
+    1.068701791435628,
+    1.0723728399260288
+   ],
+   "steps": 8461,
+   "seconds": 283.3532109
+  },
+  {
+   "check": "V5",
+   "case": "S09_V_dip16: start",
+   "value": "largest gap of 39 voltages 2.8e-06 p.u., of generator and plant power 3.4e-04 %",
+   "mark": "0.001 p.u., 0.5 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "S09_V_dip16",
+   "value": "settled 60.0177/60.0139 Hz (-0.0037); lowest 60.0000/60.0000 (-0.0000); swing 0.675/0.675 Hz (+0.0 %); largest angle change 13.47/13.06 deg (-0.40, -3.0 %); plant trips [None, None]/[None, None]",
+   "mark": "0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg",
+   "passed": true,
+   "settled": [
+    60.017660283433024,
+    60.01394713196036
+   ],
+   "lowest": [
+    59.99999986389213,
+    59.9999839845516
+   ],
+   "swing": [
+    0.674819946289047,
+    0.674819946289047
+   ],
+   "angle_change": [
+    13.465908149079501,
+    13.063498845087086
+   ],
+   "plant_V_max": [
+    1.3214621525306658,
+    1.3861652144757752
+   ],
+   "steps": 7948,
+   "seconds": 125.9988367
+  },
+  {
+   "check": "V5",
+   "case": "test signal at exciter 30",
+   "value": "generator 37: peak -3.2916/-3.2812 mHz (-0.32 %) at 2.39/2.39 s",
+   "mark": "same direction, 10 %",
+   "passed": true
+  },
+  {
+   "check": "V5",
+   "case": "test signal at plant 16",
+   "value": "generator 33: peak -8.1660/-8.1080 mHz (-0.71 %) at 2.31/2.32 s",
+   "mark": "same direction, 10 %",
+   "passed": true
+  },
+  {
+   "check": "V2",
+   "case": "T09_Q_none, Simulink",
+   "value": "largest movement 3.2e-05 Hz in 20 s",
+   "mark": "reported (0.001 Hz in Python)",
+   "passed": null
+  },
+  {
+   "check": "V2",
+   "case": "S09_Q_none, Simulink",
+   "value": "largest movement 2.1e-05 Hz in 20 s",
+   "mark": "reported (0.001 Hz in Python)",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "T09_Q_short16: highest voltage at the converters",
+   "value": "plant 6 1.25/1.41, plant 16 1.50/1.86 p.u. (Python every 10 ms, Simulink every step)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_short16: highest voltage at the converters",
+   "value": "plant 6 1.26/1.33, plant 16 1.59/1.69 p.u. (Python every 10 ms, Simulink every step)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "S09_Q_dip16: highest voltage at the converters",
+   "value": "plant 6 1.14/1.19, plant 16 1.27/1.34 p.u. (Python every 10 ms, Simulink every step)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "S09_V_dip16: highest voltage at the converters",
+   "value": "plant 6 1.17/1.22, plant 16 1.32/1.39 p.u. (Python every 10 ms, Simulink every step)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "T09 short circuit, voltage of bus 16 every 0.5 ms",
+   "value": "peak 1.33/1.53 p.u.; true average over one cycle: highest 1.315/1.326, above 1.2 for 23/24 ms; the lag used by the protection: highest 1.118/1.123",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "S09 short circuit, voltage of bus 16 every 0.5 ms",
+   "value": "peak 1.43/1.52 p.u.; true average over one cycle: highest 1.400/1.405, above 1.2 for 25/27 ms; the lag used by the protection: highest 1.126/1.138",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V5",
+   "case": "all runs from the model and data files as they are now",
+   "value": "model MD5 4e1115a4; other files: none",
+   "mark": "none",
+   "passed": true
+  }
+ ],
+ "made": "2026-12-30 00:34:03",
+ "code": {
+  "grid_v1/andes_check.py": "69406aa84f162510d0d18e2c18ece947f1618c5769beddf0aff50f68bfa95d43",
+  "grid_v1/andes_data.py": "11186a1ad4237ea7aa7dbf52cd4334b6874df508d2de97c40ecd69ea20a65ef3",
+  "grid_v1/check_simulink.py": "c757e5fe6dfd80a304b277655e86f34847cbec5cc1cc03d1db6c2c7b7e881ff5",
+  "grid_v1/export_data.py": "f2a37bc901079468924cfa7fb749bfb939415498395b970c797535ae6dc6079d",
+  "grid_v1/gridv1.py": "64abda3436cdb1c733e9415c4dd1a2cd9723f32a8a0b3276743d9b03734cbbba",
+  "grid_v1/plots.py": "1107ab2b5d1de9d4c8cf4105888f1384b8f67886b1537406a975966efa4f17c5",
+  "grid_v1/report.py": "87df7fee274dad11380e795c84e17149b8e09ac47fa04b050343ac374557b441",
+  "grid_v1/run_checks.py": "6672ffbd75b4ba03df1825e699af9201f4d3a8f2e2e9ae6e9b80a25a37c2f914",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "89f65322f39c3a013cd736ec6fef19e5fb1176960be0257668759a0f99939cc6",
+  "model/wc_checks.m": "abec5aed159bdc3bf934c9929e6c47c23a054fdc15d92b23a95cab3f4b3049ce",
+  "model/wc_run.m": "196b93c1391b8ffb41f204cedc246754bbbb14e1b23cd0eb2f5f588f41e92534",
+  "model/wc_data.json": "e8c3a05acc24fdd3e3c4eddb3710a83e048cdff95b9a8bd036ed1eba0d74698c",
+  "model/thesis_wc.slx": "674e83ca2ab17f6404b5def7963faf2fe3dc2255fd7a258ada50e86724ba83fb"
+ }
+}

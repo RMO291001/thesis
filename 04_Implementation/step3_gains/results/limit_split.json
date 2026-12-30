@@ -1,0 +1,100 @@
+{
+ "small_start_test": {
+  "seconds_at_limit_max": 0.0,
+  "largest_gap": 1.5435237621375109e-07
+ },
+ "0.05 Hz, free": {
+  "PSS alone": {
+   "energy": 1.0,
+   "control": 0.0
+  },
+  "nominal gain": {
+   "energy": 0.6306237187324293,
+   "control": 0.001336584434757983
+  },
+  "one gain": {
+   "energy": 0.6288764257282334,
+   "control": 0.0013952171290766947
+  },
+  "scheduled gain": {
+   "energy": 0.6317974976792862,
+   "control": 0.001478895680847808
+  },
+  "best gain per point": {
+   "energy": 0.6281181771466636,
+   "control": 0.0014381011529803272
+  }
+ },
+ "0.05 Hz, limits acting": {
+  "PSS alone": {
+   "energy": 1.0,
+   "control": 0.0
+  },
+  "nominal gain": {
+   "energy": 0.6228514123162502,
+   "control": 0.0019271828187245915
+  },
+  "one gain": {
+   "energy": 0.6203991489067484,
+   "control": 0.0019600472663831585
+  },
+  "scheduled gain": {
+   "energy": 0.6318039949937588,
+   "control": 0.002286591466287325
+  },
+  "best gain per point": {
+   "energy": 0.6206196157156464,
+   "control": 0.002040712793813755
+  }
+ },
+ "0.2 Hz, free": {
+  "PSS alone": {
+   "energy": 1.0,
+   "control": 0.0
+  },
+  "nominal gain": {
+   "energy": 0.6306237187324293,
+   "control": 0.001336584434757983
+  },
+  "one gain": {
+   "energy": 0.6288764257282334,
+   "control": 0.0013952171290766947
+  },
+  "scheduled gain": {
+   "energy": 0.6317974976792862,
+   "control": 0.001478895680847808
+  },
+  "best gain per point": {
+   "energy": 0.6281181771466636,
+   "control": 0.0014381011529803272
+  }
+ },
+ "0.2 Hz, limits acting": {
+  "PSS alone": {
+   "energy": 1.0,
+   "control": 0.0
+  },
+  "nominal gain": {
+   "energy": 0.9559343660570695,
+   "control": 0.00486773125171537
+  },
+  "one gain": {
+   "energy": 0.9847422777889001,
+   "control": 0.005399185549853409
+  },
+  "scheduled gain": {
+   "energy": 1.0155478934552784,
+   "control": 0.0060402487666455455
+  },
+  "best gain per point": {
+   "energy": 0.9928318868317588,
+   "control": 0.005713034934323566
+  }
+ },
+ "points": [
+  "T09",
+  "T12",
+  "T30"
+ ],
+ "unit": "average cost of PSS alone in the same runs = 1"
+}

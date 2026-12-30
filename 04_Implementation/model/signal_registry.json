@@ -1,0 +1,1079 @@
+{
+  "file": "thesis_wc.slx",
+  "sha256": "2804F784A26E3426B42D8563658FF07ABD314AA142649B0B8C398A54117330FC",
+  "date": "2026-12-30 04:08:59",
+  "matlab": "24.1.0.2537033 (R2024a)",
+  "signals": [
+    {
+      "name": "V1",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 1/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V10",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 10/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V11",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 11/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V12",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 12/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V13",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 13/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V14",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 14/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V15",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 15/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V16",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 16/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V17",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 17/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V18",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 18/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V19",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 19/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V2",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 2/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V20",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 20/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V21",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 21/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V22",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 22/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V23",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 23/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V24",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 24/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V25",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 25/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V26",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 26/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V27",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 27/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V28",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 28/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V29",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 29/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V3",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 3/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V30",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 30/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V31",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 31/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V32",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 32/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V33",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 33/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V34",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 34/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V35",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 35/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V36",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 36/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V37",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 37/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V38",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 38/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V39",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 39/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V4",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 4/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V5",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 5/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V6",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 6/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V7",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 7/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V8",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 8/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "V9",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Bus 9/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "u30",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:1",
+      "by": "model"
+    },
+    {
+      "name": "u31",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:2",
+      "by": "model"
+    },
+    {
+      "name": "u32",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:3",
+      "by": "model"
+    },
+    {
+      "name": "u33",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:4",
+      "by": "model"
+    },
+    {
+      "name": "u34",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/zero for the other exciters:1",
+      "by": "model"
+    },
+    {
+      "name": "u35",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/zero for the other exciters:1",
+      "by": "model"
+    },
+    {
+      "name": "u36",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/zero for the other exciters:1",
+      "by": "model"
+    },
+    {
+      "name": "u37",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/zero for the other exciters:1",
+      "by": "model"
+    },
+    {
+      "name": "u38",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:5",
+      "by": "model"
+    },
+    {
+      "name": "u39",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/zero for the other exciters:1",
+      "by": "model"
+    },
+    {
+      "name": "uq16",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:7",
+      "by": "model"
+    },
+    {
+      "name": "uq6",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Controller socket/to the seven actuators:6",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 30/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 30/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 30/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 30/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 30/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 31/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 31/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 31/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 31/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 31/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 32/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 32/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 32/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 32/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 32/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 33/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 33/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 33/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 33/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 33/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 34/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 34/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 34/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 34/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 34/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 35/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 35/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 35/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 35/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 35/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 36/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 36/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 36/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 36/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 36/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 37/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 37/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 37/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 37/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 37/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 38/Exciter:1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 38/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 38/PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 38/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 38/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "Efd",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 39/Field voltage, fixed (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "Pm",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 39/Governor and turbine:1",
+      "by": "model"
+    },
+    {
+      "name": "Vpss",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 39/no PSS:1",
+      "by": "model"
+    },
+    {
+      "name": "Vt",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Gen bus 39/Terminal voltage (pu):1",
+      "by": "model"
+    },
+    {
+      "name": "dw",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "dw",
+      "source": "thesis_wc/Gen bus 39/Read machine:1",
+      "by": "model"
+    },
+    {
+      "name": "IL12",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:5",
+      "by": "model"
+    },
+    {
+      "name": "IL15",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:6",
+      "by": "model"
+    },
+    {
+      "name": "IL16",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:7",
+      "by": "model"
+    },
+    {
+      "name": "IL18",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:8",
+      "by": "model"
+    },
+    {
+      "name": "IL20",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:9",
+      "by": "model"
+    },
+    {
+      "name": "IL21",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:10",
+      "by": "model"
+    },
+    {
+      "name": "IL23",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:11",
+      "by": "model"
+    },
+    {
+      "name": "IL24",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:12",
+      "by": "model"
+    },
+    {
+      "name": "IL25",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:13",
+      "by": "model"
+    },
+    {
+      "name": "IL26",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:14",
+      "by": "model"
+    },
+    {
+      "name": "IL27",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:15",
+      "by": "model"
+    },
+    {
+      "name": "IL28",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:16",
+      "by": "model"
+    },
+    {
+      "name": "IL29",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:17",
+      "by": "model"
+    },
+    {
+      "name": "IL3",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:1",
+      "by": "model"
+    },
+    {
+      "name": "IL31",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:18",
+      "by": "model"
+    },
+    {
+      "name": "IL39",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:19",
+      "by": "model"
+    },
+    {
+      "name": "IL4",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:2",
+      "by": "model"
+    },
+    {
+      "name": "IL7",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:3",
+      "by": "model"
+    },
+    {
+      "name": "IL8",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Loads, difference to constant current/currents:4",
+      "by": "model"
+    },
+    {
+      "name": "fscope",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Measurements/plus 60 Hz:1",
+      "by": "model"
+    },
+    {
+      "name": "Ia",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/Converter:1",
+      "by": "model"
+    },
+    {
+      "name": "Ic",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/to 100 MVA:1",
+      "by": "model"
+    },
+    {
+      "name": "Ir",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/Converter:2",
+      "by": "model"
+    },
+    {
+      "name": "P16",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/collect:1",
+      "by": "model"
+    },
+    {
+      "name": "V",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "Vf",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/Controls with current limit:3",
+      "by": "model"
+    },
+    {
+      "name": "angle",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/Phase-locked loop:2",
+      "by": "model"
+    },
+    {
+      "name": "iref",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/current phasor:1",
+      "by": "model"
+    },
+    {
+      "name": "prot",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/Protection:1",
+      "by": "model"
+    },
+    {
+      "name": "R16",
+      "units": "pu",
+      "quantity": "average of the voltage of the 345 kV bus over the last cycle, as the plant protection reads it (base 345 kV)",
+      "source": "thesis_wc/Solar plant bus 16/Protection:2",
+      "by": "manual"
+    },
+    {
+      "name": "speed",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 16/Phase-locked loop:3",
+      "by": "model"
+    },
+    {
+      "name": "Ia",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/Converter:1",
+      "by": "model"
+    },
+    {
+      "name": "Ic",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/to 100 MVA:1",
+      "by": "model"
+    },
+    {
+      "name": "Ir",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/Converter:2",
+      "by": "model"
+    },
+    {
+      "name": "P6",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/collect:1",
+      "by": "model"
+    },
+    {
+      "name": "V",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/phase A:1",
+      "by": "model"
+    },
+    {
+      "name": "Vf",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/Controls with current limit:3",
+      "by": "model"
+    },
+    {
+      "name": "angle",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/Phase-locked loop:2",
+      "by": "model"
+    },
+    {
+      "name": "iref",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/current phasor:1",
+      "by": "model"
+    },
+    {
+      "name": "prot",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/Protection:1",
+      "by": "model"
+    },
+    {
+      "name": "R6",
+      "units": "pu",
+      "quantity": "average of the voltage of the 345 kV bus over the last cycle, as the plant protection reads it (base 345 kV)",
+      "source": "thesis_wc/Solar plant bus 6/Protection:2",
+      "by": "manual"
+    },
+    {
+      "name": "speed",
+      "units": "UNKNOWN (tag used more than once)",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/Solar plant bus 6/Phase-locked loop:3",
+      "by": "model"
+    },
+    {
+      "name": "G30",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 30:1",
+      "by": "model"
+    },
+    {
+      "name": "G31",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 31:1",
+      "by": "model"
+    },
+    {
+      "name": "G32",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 32:1",
+      "by": "model"
+    },
+    {
+      "name": "G33",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 33:1",
+      "by": "model"
+    },
+    {
+      "name": "G34",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 34:1",
+      "by": "model"
+    },
+    {
+      "name": "G35",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 35:1",
+      "by": "model"
+    },
+    {
+      "name": "G36",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 36:1",
+      "by": "model"
+    },
+    {
+      "name": "G37",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 37:1",
+      "by": "model"
+    },
+    {
+      "name": "G38",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 38:1",
+      "by": "model"
+    },
+    {
+      "name": "G39",
+      "units": "UNKNOWN",
+      "quantity": "UNKNOWN",
+      "source": "thesis_wc/size 39:1",
+      "by": "model"
+    }
+  ]
+}

@@ -1,0 +1,253 @@
+{
+ "rows": [
+  {
+   "check": "V8",
+   "case": "linear() against the model: version 1, dead band off",
+   "value": "largest gap 0.0008 % of the largest movement (98 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "linear() against the model: all parts off",
+   "value": "largest gap 0.0007 % of the largest movement (107 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "linear() against the model: without hydro governor",
+   "value": "largest gap 0.0008 % of the largest movement (97 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "linear() against the model: without constant-current loads",
+   "value": "largest gap 0.0008 % of the largest movement (98 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "linear() against the model: without plant connection",
+   "value": "largest gap 0.0008 % of the largest movement (98 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "linear() against the model: current follows the voltage at once",
+   "value": "largest gap 0.0008 % of the largest movement (94 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "linear() against the model: version 1, voltage control",
+   "value": "largest gap 0.0008 % of the largest movement (98 states)",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V8",
+   "case": "T09 Q, dead band off",
+   "value": "least damped swing 1.0568 Hz, 8.796 % (advisor 1.057 Hz, 8.80 %); angle bus 30, speed bus 30; 98 states, largest real part +1e-08 per s",
+   "mark": "0.005 Hz, 0.1 points",
+   "passed": true,
+   "hz": 1.0568083604959737,
+   "damping": 8.79648727407468
+  },
+  {
+   "check": "V8",
+   "case": "T09 V, dead band off",
+   "value": "least damped swing 1.0566 Hz, 8.851 %; angle bus 30, speed bus 30; 98 states, largest real part +4e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.056638208643079,
+   "damping": 8.85142234194131
+  },
+  {
+   "check": "V8",
+   "case": "S09 Q, dead band off",
+   "value": "least damped swing 1.0546 Hz, 10.550 % (advisor 1.055 Hz, 10.55 %); angle bus 30, speed bus 30; 80 states, largest real part +3e-09 per s",
+   "mark": "0.005 Hz, 0.1 points",
+   "passed": true,
+   "hz": 1.0545644910841552,
+   "damping": 10.549639706188797
+  },
+  {
+   "check": "V8",
+   "case": "S09 V, dead band off",
+   "value": "least damped swing 1.0481 Hz, 10.773 %; angle bus 30, speed bus 30; 80 states, largest real part +5e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0481387869548553,
+   "damping": 10.772946628953182
+  },
+  {
+   "check": "V8",
+   "case": "T12 Q, dead band off",
+   "value": "least damped swing 1.0528 Hz, 9.979 % (advisor 1.053 Hz, 9.98 %); angle bus 30, speed bus 30; 98 states, largest real part +1e-09 per s",
+   "mark": "0.005 Hz, 0.1 points",
+   "passed": true,
+   "hz": 1.0528252054716893,
+   "damping": 9.978618784106397
+  },
+  {
+   "check": "V8",
+   "case": "T12 V, dead band off",
+   "value": "least damped swing 1.0519 Hz, 10.046 %; angle bus 30, speed bus 30; 98 states, largest real part -6e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.051876941063376,
+   "damping": 10.045893068492122
+  },
+  {
+   "check": "V8",
+   "case": "T30 Q, dead band off",
+   "value": "least damped swing 1.0529 Hz, 11.050 % (advisor 1.053 Hz, 11.05 %); angle bus 30, speed bus 30; 98 states, largest real part -5e-11 per s",
+   "mark": "0.005 Hz, 0.1 points",
+   "passed": true,
+   "hz": 1.052940038260123,
+   "damping": 11.050465829844578
+  },
+  {
+   "check": "V8",
+   "case": "T30 V, dead band off",
+   "value": "least damped swing 1.0503 Hz, 11.167 %; angle bus 30, speed bus 30; 98 states, largest real part +5e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0502684388730499,
+   "damping": 11.16748968005385
+  },
+  {
+   "check": "V8",
+   "case": "S12 Q, dead band off",
+   "value": "least damped swing 1.0554 Hz, 11.599 %; angle bus 30, speed bus 30; 80 states, largest real part -4e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0553968667026807,
+   "damping": 11.598821744390944
+  },
+  {
+   "check": "V8",
+   "case": "S12 V, dead band off",
+   "value": "least damped swing 1.0475 Hz, 11.861 %; angle bus 30, speed bus 30; 80 states, largest real part +7e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0474522781086057,
+   "damping": 11.861385942181675
+  },
+  {
+   "check": "V8",
+   "case": "T09 Q, dead band on",
+   "value": "least damped swing 1.0696 Hz, 9.561 %; angle bus 30, speed bus 30; 98 states, largest real part +6e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0696021933274242,
+   "damping": 9.56103215003741
+  },
+  {
+   "check": "V8",
+   "case": "T09 V, dead band on",
+   "value": "least damped swing 1.0695 Hz, 9.591 %; angle bus 30, speed bus 30; 98 states, largest real part +4e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0695129822710523,
+   "damping": 9.591332780934957
+  },
+  {
+   "check": "V8",
+   "case": "S09 Q, dead band on",
+   "value": "least damped swing 1.0666 Hz, 11.240 %; angle bus 30, speed bus 30; 80 states, largest real part +3e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.066565600079298,
+   "damping": 11.240183030886643
+  },
+  {
+   "check": "V8",
+   "case": "S09 V, dead band on",
+   "value": "least damped swing 1.0605 Hz, 11.414 %; angle bus 30, speed bus 30; 80 states, largest real part +4e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0604544457689307,
+   "damping": 11.413520468681623
+  },
+  {
+   "check": "V8",
+   "case": "T12 Q, dead band on",
+   "value": "least damped swing 1.0653 Hz, 10.730 %; angle bus 30, speed bus 30; 98 states, largest real part +2e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.065272596098945,
+   "damping": 10.730478083808443
+  },
+  {
+   "check": "V8",
+   "case": "T12 V, dead band on",
+   "value": "least damped swing 1.0644 Hz, 10.770 %; angle bus 30, speed bus 30; 98 states, largest real part +2e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0643838647180919,
+   "damping": 10.770125277186258
+  },
+  {
+   "check": "V8",
+   "case": "T30 Q, dead band on",
+   "value": "least damped swing 0.6408 Hz, 11.011 %; angle bus 39, speed bus 39; 98 states, largest real part -7e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 0.6407637001545406,
+   "damping": 11.011304897150168
+  },
+  {
+   "check": "V8",
+   "case": "T30 V, dead band on",
+   "value": "least damped swing 1.0622 Hz, 11.852 %; angle bus 30, speed bus 30; 98 states, largest real part +4e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0621925696970218,
+   "damping": 11.852401912385718
+  },
+  {
+   "check": "V8",
+   "case": "S12 Q, dead band on",
+   "value": "least damped swing 1.0668 Hz, 12.262 %; angle bus 30, speed bus 30; 80 states, largest real part -2e-09 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.0667811100401623,
+   "damping": 12.262250922433205
+  },
+  {
+   "check": "V8",
+   "case": "S12 V, dead band on",
+   "value": "least damped swing 1.0590 Hz, 12.477 %; angle bus 30, speed bus 30; 80 states, largest real part +5e-05 per s",
+   "mark": "reported",
+   "passed": null,
+   "hz": 1.058987966263071,
+   "damping": 12.476510170783333
+  }
+ ],
+ "made": "2026-12-29 23:36:22",
+ "code": {
+  "grid_v1/andes_check.py": "69406aa84f162510d0d18e2c18ece947f1618c5769beddf0aff50f68bfa95d43",
+  "grid_v1/andes_data.py": "11186a1ad4237ea7aa7dbf52cd4334b6874df508d2de97c40ecd69ea20a65ef3",
+  "grid_v1/check_simulink.py": "c757e5fe6dfd80a304b277655e86f34847cbec5cc1cc03d1db6c2c7b7e881ff5",
+  "grid_v1/export_data.py": "f2a37bc901079468924cfa7fb749bfb939415498395b970c797535ae6dc6079d",
+  "grid_v1/gridv1.py": "64abda3436cdb1c733e9415c4dd1a2cd9723f32a8a0b3276743d9b03734cbbba",
+  "grid_v1/plots.py": "1107ab2b5d1de9d4c8cf4105888f1384b8f67886b1537406a975966efa4f17c5",
+  "grid_v1/report.py": "87df7fee274dad11380e795c84e17149b8e09ac47fa04b050343ac374557b441",
+  "grid_v1/run_checks.py": "6672ffbd75b4ba03df1825e699af9201f4d3a8f2e2e9ae6e9b80a25a37c2f914",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "89f65322f39c3a013cd736ec6fef19e5fb1176960be0257668759a0f99939cc6",
+  "model/wc_checks.m": "abec5aed159bdc3bf934c9929e6c47c23a054fdc15d92b23a95cab3f4b3049ce",
+  "model/wc_run.m": "196b93c1391b8ffb41f204cedc246754bbbb14e1b23cd0eb2f5f588f41e92534",
+  "model/wc_data.json": "e8c3a05acc24fdd3e3c4eddb3710a83e048cdff95b9a8bd036ed1eba0d74698c",
+  "model/thesis_wc.slx": "674e83ca2ab17f6404b5def7963faf2fe3dc2255fd7a258ada50e86724ba83fb"
+ }
+}

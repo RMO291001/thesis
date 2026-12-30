@@ -1,0 +1,105 @@
+{
+ "branch_data_differences": [
+  "25-26",
+  "31-6"
+ ],
+ "check1": {
+  "n_swing": 5,
+  "largest_gap": 1.257078424498142e-13,
+  "largest_gap_to_step1_file": 9.751475050863012e-14,
+  "all_75_eigenvalues_gap": 8.356374314849107e-13,
+  "swing": [
+   "-1.6504+5.8900j",
+   "-1.4084+5.7879j",
+   "-1.1416+5.7909j",
+   "-0.8069+6.6883j",
+   "-0.6381+3.8777j"
+  ],
+  "passed": true
+ },
+ "check2": {
+  "same_number": true,
+  "worst_relative_gap": {
+   "0.001": 0.00016610842057174848,
+   "0.0001": 1.6590000693024643e-05,
+   "1e-05": 1.658788931369955e-06
+  },
+  "fast_plants_stable": true,
+  "gap_with_real_time_constants": 0.0033879604757220986,
+  "least_damping_change_points": 0.005928810527815187,
+  "passed": true
+ },
+ "start_residual_pass": true,
+ "voltage_design": {
+  "points_at_current_limit": 0,
+  "damping_change_min": 0.0,
+  "damping_change_max": 0.30900000000000105,
+  "other_integral_gains": {
+   "4": {
+    "least_damping_min": 9.085,
+    "slowest": -0.07717,
+    "safety": 27
+   },
+   "400": {
+    "least_damping_min": 9.215,
+    "slowest": -0.07717,
+    "safety": 27
+   }
+  }
+ },
+ "voltage_test": {
+  "points_at_current_limit": 0,
+  "damping_change_min": 0.18599999999999994,
+  "damping_change_max": 0.30799999999999983,
+  "other_integral_gains": {
+   "4": {
+    "least_damping_min": 9.624,
+    "slowest": -0.17584,
+    "safety": 30
+   },
+   "400": {
+    "least_damping_min": 9.776,
+    "slowest": -0.12563,
+    "safety": 30
+   }
+  }
+ },
+ "voltage_side": {
+  "points_at_current_limit": 0,
+  "damping_change_min": 0.527000000000001,
+  "damping_change_max": 0.8609999999999989,
+  "other_integral_gains": {
+   "4": {
+    "least_damping_min": 11.453,
+    "slowest": -0.1963,
+    "safety": 16
+   },
+   "400": {
+    "least_damping_min": 11.391,
+    "slowest": -0.14149,
+    "safety": 16
+   }
+  }
+ },
+ "forced_limit": {
+  "solves": true,
+  "wanted_voltage": 1.2,
+  "voltage": [
+   1.1345369716553333,
+   1.1407951134888341
+  ],
+  "current": [
+   1.1000000092036912,
+   1.1000000064910223
+  ],
+  "control": [
+   "Q",
+   "Q"
+  ],
+  "residual": 4.411286151177289e-12,
+  "passed": true
+ },
+ "test_below_25pct": 13,
+ "side_points": 16,
+ "created": "2026-12-28T06:27:10"
+}

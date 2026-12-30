@@ -1,0 +1,276 @@
+{
+ "rows": [
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, T09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(b) version 1, grid5, S09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 113 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, T09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, T09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, T09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, S09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, S09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, S09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, T09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, T09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, T09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, S09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, S09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "(a) all parts off, grid4, S09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30; 112 states)",
+   "mark": "1e-9",
+   "passed": null,
+   "gap": 0.0
+  },
+  {
+   "check": "V1",
+   "case": "control: temporary droop time 6.3 -> 6.3001 s",
+   "value": "largest gap 3.5e-08 (Efd bus 30)",
+   "mark": "reported: a changed value must show, an unused one must not",
+   "passed": null
+  },
+  {
+   "check": "V1",
+   "case": "control: dead band 0.036 -> 0.03601 Hz",
+   "value": "largest gap 2.1e-05 (Efd bus 30)",
+   "mark": "reported: a changed value must show, an unused one must not",
+   "passed": null
+  },
+  {
+   "check": "V1",
+   "case": "control: main transformer 0.09 -> 0.090001",
+   "value": "largest gap 2.1e-05 (Efd bus 31)",
+   "mark": "reported: a changed value must show, an unused one must not",
+   "passed": null
+  },
+  {
+   "check": "V1",
+   "case": "control: valve limits off by 0.001 (never reached)",
+   "value": "largest gap 0.0e+00 (angle bus 30)",
+   "mark": "reported: a changed value must show, an unused one must not",
+   "passed": null
+  }
+ ],
+ "made": "2026-12-29 23:20:50",
+ "code": {
+  "grid_v1/andes_check.py": "69406aa84f162510d0d18e2c18ece947f1618c5769beddf0aff50f68bfa95d43",
+  "grid_v1/andes_data.py": "11186a1ad4237ea7aa7dbf52cd4334b6874df508d2de97c40ecd69ea20a65ef3",
+  "grid_v1/check_simulink.py": "c757e5fe6dfd80a304b277655e86f34847cbec5cc1cc03d1db6c2c7b7e881ff5",
+  "grid_v1/export_data.py": "f2a37bc901079468924cfa7fb749bfb939415498395b970c797535ae6dc6079d",
+  "grid_v1/gridv1.py": "64abda3436cdb1c733e9415c4dd1a2cd9723f32a8a0b3276743d9b03734cbbba",
+  "grid_v1/plots.py": "1107ab2b5d1de9d4c8cf4105888f1384b8f67886b1537406a975966efa4f17c5",
+  "grid_v1/report.py": "87df7fee274dad11380e795c84e17149b8e09ac47fa04b050343ac374557b441",
+  "grid_v1/run_checks.py": "6672ffbd75b4ba03df1825e699af9201f4d3a8f2e2e9ae6e9b80a25a37c2f914",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "89f65322f39c3a013cd736ec6fef19e5fb1176960be0257668759a0f99939cc6",
+  "model/wc_checks.m": "abec5aed159bdc3bf934c9929e6c47c23a054fdc15d92b23a95cab3f4b3049ce",
+  "model/wc_run.m": "196b93c1391b8ffb41f204cedc246754bbbb14e1b23cd0eb2f5f588f41e92534",
+  "model/wc_data.json": "e8c3a05acc24fdd3e3c4eddb3710a83e048cdff95b9a8bd036ed1eba0d74698c",
+  "model/thesis_wc.slx": "674e83ca2ab17f6404b5def7963faf2fe3dc2255fd7a258ada50e86724ba83fb"
+ }
+}

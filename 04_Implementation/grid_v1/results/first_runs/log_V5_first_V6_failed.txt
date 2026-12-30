@@ -1,0 +1,73 @@
+wc_data.json: 54733 characters, 10 points
+MATLAB: exit code 0, output in matlab_1229_200922.txt
+C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\check_simulink.py:30: RuntimeWarning: invalid value encountered in divide
+  dv = abs(s['V_pu'][START] - p['V0']).max(); dp = max(100 * abs(s['Pe_pu'][START] / p['Pe_pu'][0] - 1)[on].max(), 100 * abs(s['plant_P_MW'][START] / p['plant_P_MW'][0] - 1).max()); rows.append(row('V5', f'{l}: start', f'largest gap of 39 voltages {dv:.1e} p.u., of generator and plant power {dp:.1e} %', '0.001 p.u., 0.5 %', dv < .001 and dp < .5))
+V5   pass     T09_Q_loss400: start                         largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     T09_Q_loss400                                settled 59.7498/59.7519 Hz (+0.0021); lowest 59.6477/59.6523 (+0.0046); swing 0.632/0.633 Hz (+0.1 %); largest angle change 9.49/9.43 deg (-0.06, -0.6 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     T09_Q_loss6: start                           largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     T09_Q_loss6                                  settled 59.3755/59.3806 Hz (+0.0052); lowest 59.0829/59.0941 (+0.0112); swing 0.624/0.625 Hz (+0.2 %); largest angle change 26.86/26.99 deg (+0.12, +0.5 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     T09_Q_dip16: start                           largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     T09_Q_dip16                                  settled 60.0157/60.0128 Hz (-0.0028); lowest 60.0000/59.9998 (-0.0002); swing 0.624/0.624 Hz (+0.0 %); largest angle change 11.74/11.42 deg (-0.32, -2.7 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     T09_Q_short16: start                         largest gap of 39 voltages 5.8e-06 p.u., of generator and plant power 7.9e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     T09_Q_short16                                settled 60.0546/60.0542 Hz (-0.0005); lowest 60.0000/59.9972 (-0.0028); swing 0.585/0.584 Hz (-0.1 %); largest angle change 41.16/40.61 deg (-0.55, -1.3 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     S09_Q_loss400: start                         largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     S09_Q_loss400                                settled 59.7136/59.7165 Hz (+0.0029); lowest 59.6012/59.6074 (+0.0062); swing 0.674/0.674 Hz (+0.1 %); largest angle change 9.15/9.09 deg (-0.06, -0.7 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     S09_Q_loss6: start                           largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     S09_Q_loss6                                  settled 59.2839/59.2912 Hz (+0.0073); lowest 58.9649/58.9799 (+0.0150); swing 0.660/0.661 Hz (+0.2 %); largest angle change 25.63/25.79 deg (+0.16, +0.6 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     S09_Q_dip16: start                           largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     S09_Q_dip16                                  settled 60.0174/60.0139 Hz (-0.0035); lowest 60.0000/60.0000 (-0.0000); swing 0.668/0.668 Hz (+0.0 %); largest angle change 14.32/13.97 deg (-0.35, -2.4 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     S09_Q_short16: start                         largest gap of 39 voltages 2.3e-06 p.u., of generator and plant power 4.2e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     S09_Q_short16                                settled 60.0480/60.0475 Hz (-0.0005); lowest 60.0000/59.9990 (-0.0010); swing 0.652/0.651 Hz (-0.2 %); largest angle change 22.18/21.33 deg (-0.85, -3.8 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     S09_V_loss400: start                         largest gap of 39 voltages 2.8e-06 p.u., of generator and plant power 3.4e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     S09_V_loss400                                settled 59.7204/59.7228 Hz (+0.0024); lowest 59.5762/59.5825 (+0.0063); swing 0.685/0.686 Hz (+0.2 %); largest angle change 9.98/9.92 deg (-0.05, -0.5 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     S09_V_dip16: start                           largest gap of 39 voltages 2.8e-06 p.u., of generator and plant power 3.4e-04 %  [0.001 p.u., 0.5 %]
+V5   pass     S09_V_dip16                                  settled 60.0177/60.0139 Hz (-0.0037); lowest 60.0000/60.0000 (-0.0000); swing 0.675/0.675 Hz (+0.0 %); largest angle change 13.47/13.06 deg (-0.40, -3.0 %); plant trips [None, None]/[None, None]  [0.02 Hz, 0.05 Hz, 5 %, 5 % or 0.5 deg]
+V5   pass     test signal at exciter 30                    generator 37: peak -3.2916/-3.2812 mHz (-0.32 %) at 2.39/2.39 s  [same direction, 10 %]
+V5   pass     test signal at plant 16                      generator 33: peak -8.1660/-8.1080 mHz (-0.71 %) at 2.31/2.32 s  [same direction, 10 %]
+V2   reported T09_Q_none, Simulink                         largest movement 3.2e-05 Hz in 20 s  [reported (0.001 Hz in Python)]
+V2   reported S09_Q_none, Simulink                         largest movement 2.1e-05 Hz in 20 s  [reported (0.001 Hz in Python)]
+V5   pass     all runs from the model and data files as they are now model MD5 4e1115a4; other files: none  [none]
+--- V5: 1556 s
+multiprocessing.pool.RemoteTraceback: 
+"""
+Traceback (most recent call last):
+  File "C:\Users\ribbi\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\pool.py", line 125, in worker
+    result = (True, func(*args, **kwds))
+                    ~~~~^^^^^^^^^^^^^^^
+  File "C:\Users\ribbi\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\pool.py", line 48, in mapstar
+    return list(map(*args))
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\run_checks.py", line 40, in job
+    t0 = time.time(); o = N.options(**a.get('opt', {})); g = N.Grid(a['runs'], o); r = g.run(a['tend'], a.get('dt', .002), a.get('out', .01), a.get('signal') and SIGNALS[a['signal']], start=a.get('start')); used = time.time() - t0; e, res = r['ext'], []
+                                                                                       ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\gridv1.py", line 273, in run
+    k2 = self.rhs(X + dt / 2 * k1, Z, s, ue, uq); k3 = self.rhs(X + dt / 2 * k2, Z, s, ue, uq); k4 = self.rhs(X + dt * k3, Z, s, ue, uq); X = self.clip(X + dt / 6 * (k1 + 2 * k2 + 2 * k3 + k4))
+                                                                                                     ~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\gridv1.py", line 208, in rhs
+    V, ej, Ipl = self.network(X, Z, s); v = V[:, :10] / ej; vq, vd = v.real, -v.imag; Id, Iq = (Eq - vq) / self.xdp, (vd - Ed) / self.xqp; Pe = (vd * Id + vq * Iq) * self.on
+                 ~~~~~~~~~~~~^^^^^^^^^
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\gridv1.py", line 173, in network
+    raise ArithmeticError('load voltages not solved (a solver failure, not grid instability)')
+ArithmeticError: load voltages not solved (a solver failure, not grid instability)
+"""
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\run_checks.py", line 228, in <module>
+    elif k == 'V6': V6(sim and not full)
+                    ~~^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\run_checks.py", line 139, in V6
+    res = pool([dict(labels=[f'{p}_{m}_{s:+d}' for p, m, s in FORCED], runs=[(P(p, m), None) for p, m, _ in FORCED], tend=3, signal='push', start=X)] + [dict(labels=['T09_Q_low'], runs=[(P('T09'), dict(kind='shunt', bus=16, b=C.SHUNT['low'], t=1.0))], tend=8, dt=.001, keep='py'), dict(labels=['T09_Q_high'], runs=[(P('T09'), dict(kind='shunt', bus=16, b=C.SHUNT['high'], t=1.0))], tend=8, dt=.001, keep='py')])
+  File "C:\Users\ribbi\OneDrive\Desktop\Thesis Main\04_Implementation\grid_v1\run_checks.py", line 68, in pool
+    with Pool(WORKERS) as q: res = dict(zip(order, q.map(job, [jobs[i] for i in order], chunksize=1)))
+                                                   ~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\ribbi\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\pool.py", line 367, in map
+    return self._map_async(func, iterable, mapstar, chunksize).get()
+           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "C:\Users\ribbi\AppData\Local\Programs\Python\Python314\Lib\multiprocessing\pool.py", line 774, in get
+    raise self._value
+ArithmeticError: load voltages not solved (a solver failure, not grid instability)
+
+real	26m39.150s
+user	0m0.015s
+sys	0m0.015s

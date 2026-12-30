@@ -1,0 +1,2 @@
+nonlinear: 90 runs, 1461 s | stopped runs: none
+Mon Dec 28 10:01:56 BST 2026

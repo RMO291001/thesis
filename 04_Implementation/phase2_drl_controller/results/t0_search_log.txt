@@ -1,0 +1,77 @@
+random gains: A11 rule, noise 0.01, seed 0 | penalty weight 10000 | deltas (0.1, 0.03, 0.01, 0.003, 0.001, 0.0003)
+  main: C1, swing modes | start K = 0: after stage 1 -6.5161, after stage 2 -6.5161
+  main: C1, swing modes | start clipped LQR: after stage 1 -13.1002, after stage 2 -13.1002
+  main: C1, swing modes | start random 1: after stage 1 -8.7992, after stage 2 -8.7921
+  main: C1, swing modes | start random 2: after stage 1 -8.9617, after stage 2 -8.7528
+  main: C1, swing modes | start random 3: after stage 1 -9.1645, after stage 2 -8.6434
+  main: C1, swing modes | start random 4: after stage 1 -9.2346, after stage 2 -9.2281
+  main: C1, swing modes | start random 5: after stage 1 -9.0587, after stage 2 -7.9612
+  main: C1, swing modes | start random 6: after stage 1 -8.8528, after stage 2 -8.8441
+  main: C1, swing modes | start random 7: after stage 1 -9.1737, after stage 2 -9.1605
+  main: C1, swing modes | start random 8: after stage 1 -7.0740, after stage 2 -7.0740
+  main: C1, swing modes | start random 9: after stage 1 -9.8916, after stage 2 -9.3037
+  main: C1, swing modes | start random 10: after stage 1 -9.6365, after stage 2 -9.5169
+  main: C1, swing modes | start random 11: after stage 1 -9.3979, after stage 2 -9.3979
+  main: C1, swing modes | start random 12: after stage 1 -9.3981, after stage 2 -8.5293
+  main: C1, swing modes | start random 13: after stage 1 -9.0256, after stage 2 -8.9432
+  main: C1, swing modes | start random 14: after stage 1 -6.9170, after stage 2 -6.9162
+  main: C1, swing modes | start random 15: after stage 1 -8.7000, after stage 2 -8.6970
+  main: C1, swing modes | start random 16: after stage 1 -8.0561, after stage 2 -7.4455
+  main: C1, swing modes | start random 17: after stage 1 -9.1741, after stage 2 -8.5956
+  main: C1, swing modes | start random 18: after stage 1 -8.6157, after stage 2 -8.6132
+  main: C1, swing modes | start random 19: after stage 1 -8.6343, after stage 2 -8.6162
+  main: C1, swing modes | start random 20: after stage 1 -7.5501, after stage 2 -7.1622
+  main: C1, swing modes | start best of 1000 random (no. 63): after stage 1 -9.3828, after stage 2 -9.3790
+main: C1, swing modes: best reward -6.5161 (from start K = 0) | K = 0: -10.0000 | clipped LQR: -80.4837 | best of 1000 random: -9.6756 | search finished by the T0.2 condition: True
+    reward evaluations 9937 | 45 s | entries at a limit 0 of 375 | largest real part -1.50e-08 | smallest swing damping ratio 0.0059 (K = 0: 0.1136)
+  P as printed, swing modes | start K = 0: after stage 1 -7.1123, after stage 2 -7.1123
+  P as printed, swing modes | start clipped LQR: after stage 1 -26.7863, after stage 2 -26.7863
+  P as printed, swing modes | start random 1: after stage 1 -8.8700, after stage 2 -8.7470
+  P as printed, swing modes | start random 2: after stage 1 -7.5405, after stage 2 -7.4932
+  P as printed, swing modes | start random 3: after stage 1 -7.2278, after stage 2 -7.2278
+  P as printed, swing modes | start random 4: after stage 1 -9.6502, after stage 2 -9.5278
+  P as printed, swing modes | start random 5: after stage 1 -7.8894, after stage 2 -7.8894
+  P as printed, swing modes | start random 6: after stage 1 -7.8021, after stage 2 -7.7292
+  P as printed, swing modes | start random 7: after stage 1 -8.2333, after stage 2 -8.2333
+  P as printed, swing modes | start random 8: after stage 1 -7.9922, after stage 2 -7.9884
+  P as printed, swing modes | start random 9: after stage 1 -9.7946, after stage 2 -8.8625
+  P as printed, swing modes | start random 10: after stage 1 -8.6487, after stage 2 -8.6487
+  P as printed, swing modes | start random 11: after stage 1 -8.9331, after stage 2 -8.9331
+  P as printed, swing modes | start random 12: after stage 1 -8.2069, after stage 2 -8.2059
+  P as printed, swing modes | start random 13: after stage 1 -8.2585, after stage 2 -8.2585
+  P as printed, swing modes | start random 14: after stage 1 -8.1928, after stage 2 -8.1463
+  P as printed, swing modes | start random 15: after stage 1 -8.5040, after stage 2 -8.5027
+  P as printed, swing modes | start random 16: after stage 1 -7.5342, after stage 2 -7.5342
+  P as printed, swing modes | start random 17: after stage 1 -8.0110, after stage 2 -8.0110
+  P as printed, swing modes | start random 18: after stage 1 -8.1878, after stage 2 -8.1876
+  P as printed, swing modes | start random 19: after stage 1 -6.0749, after stage 2 -6.0158
+  P as printed, swing modes | start random 20: after stage 1 -8.2647, after stage 2 -8.1130
+  P as printed, swing modes | start best of 1000 random (no. 180): after stage 1 -9.4898, after stage 2 -8.7738
+P as printed, swing modes: best reward -6.0158 (from start random 19) | K = 0: -10.0000 | clipped LQR: -88.8357 | best of 1000 random: -9.4898 | search finished by the T0.2 condition: True
+    reward evaluations 21334 | 105 s | entries at a limit 0 of 375 | largest real part -9.17e-06 | smallest swing damping ratio 0.0041 (K = 0: 0.1136)
+  C1, all eigenvalues | start K = 0: after stage 1 -8.9849, after stage 2 -8.9842
+  C1, all eigenvalues | start clipped LQR: after stage 1 -8.8156, after stage 2 -8.8156
+  C1, all eigenvalues | start random 1: after stage 1 -9.9781, after stage 2 -9.4839
+  C1, all eigenvalues | start random 2: after stage 1 -9.5251, after stage 2 -9.5248
+  C1, all eigenvalues | start random 3: after stage 1 -10.0131, after stage 2 -9.4673
+  C1, all eigenvalues | start random 4: after stage 1 -10.0066, after stage 2 -9.5078
+  C1, all eigenvalues | start random 5: after stage 1 -8.7177, after stage 2 -8.7070
+  C1, all eigenvalues | start random 6: after stage 1 -9.9764, after stage 2 -9.4779
+  C1, all eigenvalues | start random 7: after stage 1 -9.6747, after stage 2 -9.6334
+  C1, all eigenvalues | start random 8: after stage 1 -9.1929, after stage 2 -9.1879
+  C1, all eigenvalues | start random 9: after stage 1 -10.0193, after stage 2 -9.5738
+  C1, all eigenvalues | start random 10: after stage 1 -9.9649, after stage 2 -9.4561
+  C1, all eigenvalues | start random 11: after stage 1 -9.9499, after stage 2 -9.9489
+  C1, all eigenvalues | start random 12: after stage 1 -9.5686, after stage 2 -9.5677
+  C1, all eigenvalues | start random 13: after stage 1 -9.8427, after stage 2 -9.8398
+  C1, all eigenvalues | start random 14: after stage 1 -9.1486, after stage 2 -9.1483
+  C1, all eigenvalues | start random 15: after stage 1 -10.0156, after stage 2 -9.5277
+  C1, all eigenvalues | start random 16: after stage 1 -9.1657, after stage 2 -9.1573
+  C1, all eigenvalues | start random 17: after stage 1 -9.7116, after stage 2 -9.7110
+  C1, all eigenvalues | start random 18: after stage 1 -9.9982, after stage 2 -9.4942
+  C1, all eigenvalues | start random 19: after stage 1 -8.6755, after stage 2 -8.6686
+  C1, all eigenvalues | start random 20: after stage 1 -8.4943, after stage 2 -8.4940
+  C1, all eigenvalues | start best of 1000 random (no. 53): after stage 1 -9.4860, after stage 2 -9.4733
+C1, all eigenvalues: best reward -8.4940 (from start random 20) | K = 0: -10.0000 | clipped LQR: -11.7552 | best of 1000 random: -9.9499 | search finished by the T0.2 condition: True
+    reward evaluations 11032 | 53 s | entries at a limit 0 of 375 | largest real part 1.00e-06 | smallest swing damping ratio -0.0000 (K = 0: 0.1136)
+saved t0_search.mat

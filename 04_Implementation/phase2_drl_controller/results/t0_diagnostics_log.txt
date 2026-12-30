@@ -1,0 +1,30 @@
+1. Saved best gain of the main setting, and the gain the reviewer found
+saved best gain (t0_search.mat): reward C1 swing -6.5161, reward D -16.3955 | stable by A7 True | largest real part -1.50e-08 | smallest swing damping ratio 0.006
+   fitted weights, with switching: figure start 52.881 | gate starts 0 of 20 (median 50.535) | fresh seeds 12345 and 777: 0 and 0 of 20
+   equal weights, with switching: figure start 49.256 | gate starts 0 of 20 (median 49.176) | fresh seeds 12345 and 777: 0 and 0 of 20
+   reward gradient norm at the saved gain: 15.8 (zero at a true optimum inside the limits)
+reviewer's gain (review_counterexample_gain.mat): reward C1 swing -6.4293, reward D -8.0885 | stable by A7 True | largest real part -2.10e-06 | smallest swing damping ratio 0.251
+   fitted weights, with switching: figure start 0.874 | gate starts 17 of 20 (median 0.876) | fresh seeds 12345 and 777: 13 and 12 of 20
+   equal weights, with switching: figure start 0.840 | gate starts 19 of 20 (median 0.858) | fresh seeds 12345 and 777: 15 and 16 of 20
+2. A4 tie-break at the saved main gain: reward -6.51675 without it, -6.51606 with it
+3. Saved best gain for C1 with all eigenvalues: largest real part 9.9993e-07 (A7 tolerance 1e-6)
+4. A constant gain designed on the energy measure itself: LQR with Q = eq. 19 as a quadratic form, R = 100 x identity, clipped (A5), shifted (A6)
+Q from equal weights: reward C1 swing -31.8691, reward D -4.5291 | stable by A7 True | largest real part -1.36e-06 | smallest swing damping ratio 0.239
+   fitted weights, with switching: figure start 0.760 | gate starts 20 of 20 (median 0.676) | fresh seeds 12345 and 777: 20 and 20 of 20
+   equal weights, with switching: figure start 0.740 | gate starts 20 of 20 (median 0.665) | fresh seeds 12345 and 777: 20 and 20 of 20
+Q from fitted weights: reward C1 swing -30.8584, reward D -4.5480 | stable by A7 True | largest real part -5.32e-06 | smallest swing damping ratio 0.232
+   fitted weights, with switching: figure start 0.760 | gate starts 20 of 20 (median 0.664) | fresh seeds 12345 and 777: 20 and 20 of 20
+   equal weights, with switching: figure start 0.747 | gate starts 20 of 20 (median 0.666) | fresh seeds 12345 and 777: 20 and 20 of 20
+5. Multiples of the plan's LQR gain (Q from neData.mat, R = identity), with the A6 shift
+0.02 x LQR: reward C1 swing -10.6404, reward D -8.5516 | stable by A7 True | largest real part -2.21e-06 | smallest swing damping ratio 0.164
+   fitted weights, with switching: figure start 0.882 | gate starts 18 of 20 (median 0.887) | fresh seeds 12345 and 777: 17 and 19 of 20
+   equal weights, with switching: figure start 0.868 | gate starts 20 of 20 (median 0.875) | fresh seeds 12345 and 777: 19 and 20 of 20
+0.05 x LQR: reward C1 swing -12.2672, reward D -6.9830 | stable by A7 True | largest real part -1.31e-06 | smallest swing damping ratio 0.216
+   fitted weights, with switching: figure start 0.838 | gate starts 19 of 20 (median 0.817) | fresh seeds 12345 and 777: 18 and 18 of 20
+   equal weights, with switching: figure start 0.812 | gate starts 20 of 20 (median 0.798) | fresh seeds 12345 and 777: 20 and 20 of 20
+0.2 x LQR: reward C1 swing -25.4264, reward D -5.0663 | stable by A7 True | largest real part -5.99e-07 | smallest swing damping ratio 0.268
+   fitted weights, with switching: figure start 0.896 | gate starts 16 of 20 (median 0.774) | fresh seeds 12345 and 777: 15 and 13 of 20
+   equal weights, with switching: figure start 0.845 | gate starts 20 of 20 (median 0.744) | fresh seeds 12345 and 777: 18 and 18 of 20
+1.0 x LQR: reward C1 swing -80.4837, reward D -4.3574 | stable by A7 True | largest real part -3.58e-07 | smallest swing damping ratio 0.293
+   fitted weights, with switching: figure start 1.020 | gate starts 13 of 20 (median 0.843) | fresh seeds 12345 and 777: 14 and 9 of 20
+   equal weights, with switching: figure start 0.942 | gate starts 14 of 20 (median 0.806) | fresh seeds 12345 and 777: 15 and 13 of 20

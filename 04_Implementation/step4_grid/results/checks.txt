@@ -1,0 +1,92 @@
+M1 PASS: new parts off against step 2 (limit 1 % or 0.001 per second)
+   T09 Q: 83 against 83 eigenvalues, largest gap 1.31e-08 per second, 1.77e-06 % for those above 0.1; near zero 1.19e-08 per second PASS
+   T09 V: 83 against 83 eigenvalues, largest gap 3.42e-08 per second, 2.57e-05 % for those above 0.1; near zero 1.39e-09 per second PASS
+   T12 Q: 83 against 83 eigenvalues, largest gap 1.66e-08 per second, 1.34e-06 % for those above 0.1; near zero 1.57e-08 per second PASS
+   T12 V: 83 against 83 eigenvalues, largest gap 1.57e-07 per second, 7.69e-06 % for those above 0.1; near zero 3.45e-10 per second PASS
+   T30 Q: 83 against 83 eigenvalues, largest gap 1.06e-08 per second, 1.69e-06 % for those above 0.1; near zero 6.41e-09 per second PASS
+   T30 V: 83 against 83 eigenvalues, largest gap 1.13e-07 per second, 7.87e-05 % for those above 0.1; near zero 2.09e-08 per second PASS
+M2 PASS: no event, 20 s, largest change of any generator (limit 0.001 Hz): T09 Q 1.3e-14, T09 V 4.6e-15, T12 Q 9.6e-15, T12 V 5.0e-15, T30 Q 1.2e-14, T30 V 1.2e-14, S09 Q 9.1e-15, S09 V 5.7e-15, S12 Q 1.3e-14, S12 V 9.1e-15
+M3 PASS: settled frequency against the droop formula (limit 5 %); 20 of 20 runs count
+   T09 Q a: -0.2667 Hz, formula -0.2667 (+0.00 %); imbalance 1111 MW, solar lost 1131 MW (formula with it -0.2715); without the damping of bus 39 -0.3334; governor at limit False; moves 1.1e-10 Hz in the last 5 s
+   T09 V a: -0.2718 Hz, formula -0.2718 (+0.00 %); imbalance 1132 MW, solar lost 1131 MW (formula with it -0.2715); without the damping of bus 39 -0.3397; governor at limit False; moves 1.8e-12 Hz in the last 5 s
+   S09 Q a: -0.3167 Hz, formula -0.3167 (+0.00 %); imbalance 1108 MW, solar lost 1131 MW (formula with it -0.3232); without the damping of bus 39 -0.4156; governor at limit False; moves 1.6e-10 Hz in the last 5 s
+   S09 V a: -0.3202 Hz, formula -0.3202 (+0.00 %); imbalance 1121 MW, solar lost 1131 MW (formula with it -0.3232); without the damping of bus 39 -0.4203; governor at limit False; moves 4.7e-12 Hz in the last 5 s
+   T12 Q a: -0.1617 Hz, formula -0.1617 (+0.00 %); imbalance 674 MW, solar lost 699 MW (formula with it -0.1677); without the damping of bus 39 -0.2022; governor at limit False; moves 7.7e-11 Hz in the last 5 s
+   T12 V a: -0.1671 Hz, formula -0.1671 (+0.00 %); imbalance 696 MW, solar lost 699 MW (formula with it -0.1677); without the damping of bus 39 -0.2088; governor at limit False; moves 9.1e-13 Hz in the last 5 s
+   S12 Q a: -0.1906 Hz, formula -0.1906 (+0.00 %); imbalance 667 MW, solar lost 699 MW (formula with it -0.1996); without the damping of bus 39 -0.2501; governor at limit False; moves 9.9e-11 Hz in the last 5 s
+   S12 V a: -0.1949 Hz, formula -0.1949 (+0.00 %); imbalance 682 MW, solar lost 699 MW (formula with it -0.1996); without the damping of bus 39 -0.2558; governor at limit False; moves 2.6e-12 Hz in the last 5 s
+   T09 Q b: -0.1365 Hz, formula -0.1365 (+0.00 %); imbalance 569 MW, solar lost 566 MW (formula with it -0.1357); without the damping of bus 39 -0.1706; governor at limit False; moves 6.1e-11 Hz in the last 5 s
+   T09 V b: -0.1365 Hz, formula -0.1365 (+0.00 %); imbalance 569 MW, solar lost 566 MW (formula with it -0.1357); without the damping of bus 39 -0.1706; governor at limit False; moves 6.7e-13 Hz in the last 5 s
+   S09 Q b: -0.1631 Hz, formula -0.1631 (+0.00 %); imbalance 571 MW, solar lost 566 MW (formula with it -0.1616); without the damping of bus 39 -0.2140; governor at limit False; moves 7.0e-11 Hz in the last 5 s
+   S09 V b: -0.1611 Hz, formula -0.1611 (+0.00 %); imbalance 564 MW, solar lost 566 MW (formula with it -0.1616); without the damping of bus 39 -0.2115; governor at limit False; moves 4.7e-13 Hz in the last 5 s
+   T12 Q b: -0.0821 Hz, formula -0.0821 (+0.00 %); imbalance 342 MW, solar lost 349 MW (formula with it -0.0838); without the damping of bus 39 -0.1026; governor at limit False; moves 4.1e-11 Hz in the last 5 s
+   T12 V b: -0.0837 Hz, formula -0.0837 (+0.00 %); imbalance 349 MW, solar lost 349 MW (formula with it -0.0838); without the damping of bus 39 -0.1046; governor at limit False; moves 2.8e-13 Hz in the last 5 s
+   S12 Q b: -0.0971 Hz, formula -0.0971 (+0.00 %); imbalance 340 MW, solar lost 349 MW (formula with it -0.0998); without the damping of bus 39 -0.1275; governor at limit False; moves 4.6e-11 Hz in the last 5 s
+   S12 V b: -0.0984 Hz, formula -0.0984 (+0.00 %); imbalance 345 MW, solar lost 349 MW (formula with it -0.0998); without the damping of bus 39 -0.1292; governor at limit False; moves 9.1e-14 Hz in the last 5 s
+   T09 Q a | D = 0: -0.3290 Hz, formula -0.3290 (-0.00 %); imbalance 1097 MW, solar lost 1131 MW (formula with it -0.3393); without the damping of bus 39 -0.3290; governor at limit False; moves 8.9e-10 Hz in the last 5 s
+   S09 Q a | D = 0: -0.4130 Hz, formula -0.4130 (-0.00 %); imbalance 1101 MW, solar lost 1131 MW (formula with it -0.4241); without the damping of bus 39 -0.4130; governor at limit False; moves 3.7e-09 Hz in the last 5 s
+   T12 Q a | D = 0: -0.2002 Hz, formula -0.2002 (-0.00 %); imbalance 667 MW, solar lost 699 MW (formula with it -0.2096); without the damping of bus 39 -0.2002; governor at limit False; moves 5.4e-10 Hz in the last 5 s
+   S12 Q a | D = 0: -0.2500 Hz, formula -0.2500 (-0.00 %); imbalance 667 MW, solar lost 699 MW (formula with it -0.2620); without the damping of bus 39 -0.2500; governor at limit False; moves 3.4e-09 Hz in the last 5 s
+M4 PASS: 2 ms against 1 ms (limits 0.005 Hz and 1 %)
+   S09 Q a: lowest frequency 59.6064 Hz, change 9.0e-09 Hz; largest angle difference 55.51 deg, change 1.3e-04 %; its largest move from the start 22.07 deg, change 2.1e-03 %; lowest single generator 59.6032 Hz; lowest plant voltages 0.990, 0.990; loss of synchronism None / None
+   S09 V a: lowest frequency 59.5482 Hz, change 4.8e-09 Hz; largest angle difference 58.75 deg, change 7.0e-05 %; its largest move from the start 22.11 deg, change 5.3e-04 %; lowest single generator 59.5359 Hz; lowest plant voltages 0.996, 1.016; loss of synchronism None / None
+   T09 Q a: lowest frequency 59.6499 Hz, change 2.5e-08 Hz; largest angle difference 58.01 deg, change 1.1e-04 %; its largest move from the start 20.59 deg, change 4.2e-04 %; lowest single generator 59.6424 Hz; lowest plant voltages 0.996, 1.007; loss of synchronism None / None
+   T09 V a: lowest frequency 59.5955 Hz, change 8.1e-09 Hz; largest angle difference 60.00 deg, change 1.5e-05 %; its largest move from the start 20.55 deg, change 2.5e-03 %; lowest single generator 59.5878 Hz; lowest plant voltages 0.999, 1.022; loss of synchronism None / None
+   S09 Q b: lowest frequency 59.7980 Hz, change 3.2e-09 Hz; largest angle difference 53.41 deg, change 2.5e-05 %; its largest move from the start 10.14 deg, change 1.9e-03 %; lowest single generator 59.7968 Hz; lowest plant voltages 1.015, 1.015; loss of synchronism None / None
+   S09 V b: lowest frequency 59.7570 Hz, change 1.3e-09 Hz; largest angle difference 55.74 deg, change 8.2e-06 %; its largest move from the start 9.31 deg, change 1.7e-04 %; lowest single generator 59.7515 Hz; lowest plant voltages 1.020, 1.029; loss of synchronism None / None
+   T09 Q b: lowest frequency 59.8214 Hz, change 2.9e-09 Hz; largest angle difference 54.28 deg, change 1.1e-05 %; its largest move from the start 9.43 deg, change 6.8e-04 %; lowest single generator 59.8180 Hz; lowest plant voltages 1.020, 1.032; loss of synchronism None / None
+   T09 V b: lowest frequency 59.7843 Hz, change 1.3e-09 Hz; largest angle difference 54.85 deg, change 2.6e-06 %; its largest move from the start 8.72 deg, change 2.8e-03 %; lowest single generator 59.7810 Hz; lowest plant voltages 1.025, 1.033; loss of synchronism None / None
+   S09 Q c: lowest frequency 59.9983 Hz, change 6.2e-07 Hz; largest angle difference 70.69 deg, change 2.8e-02 %; its largest move from the start 21.55 deg, change 9.1e-02 %; lowest single generator 59.9228 Hz; lowest plant voltages 0.813, 0.496; loss of synchronism None / None
+   S09 V c: lowest frequency 59.9958 Hz, change 7.8e-06 Hz; largest angle difference 70.00 deg, change 6.6e-03 %; its largest move from the start 20.26 deg, change 2.3e-02 %; lowest single generator 59.9142 Hz; lowest plant voltages 0.814, 0.497; loss of synchronism None / None
+   T09 Q c: lowest frequency 59.9981 Hz, change 8.6e-07 Hz; largest angle difference 67.57 deg, change 2.3e-02 %; its largest move from the start 17.12 deg, change 9.3e-02 %; lowest single generator 59.9510 Hz; lowest plant voltages 0.806, 0.498; loss of synchronism None / None
+   T09 V c: lowest frequency 59.9955 Hz, change 9.4e-06 Hz; largest angle difference 66.03 deg, change 1.7e-03 %; its largest move from the start 16.78 deg, change 6.8e-03 %; lowest single generator 59.9426 Hz; lowest plant voltages 0.809, 0.499; loss of synchronism None / None
+M5 PASS: loss of all of plant 6, ours against ANDES (limits 0.02 Hz, 0.05 Hz, 5 %)
+   T09 with phase-locked loop: settled 59.7333 / 59.7333 Hz; lowest 59.6499 / 59.6498 Hz; main swing 0.6241 / 0.6237 Hz (+0.06 %) PASS; peaks ([[0.624, 1.0], [1.217, 0.01], [1.782, 0.002]], [(0.624, 1.0), (1.217, 0.01), (1.672, 0.002)]); moves in the last 5 s 1.8e-06 / 1.5e-06 Hz
+   T09 loop off: settled 59.7333 / 59.7333 Hz; lowest 59.6499 / 59.6498 Hz; main swing 0.6241 / 0.6237 Hz (+0.06 %) PASS; peaks ([[0.624, 1.0], [1.217, 0.01], [1.782, 0.002]], [(0.624, 1.0), (1.217, 0.01), (1.672, 0.002)]); moves in the last 5 s 1.8e-06 / 1.5e-06 Hz
+   S09 with phase-locked loop: settled 59.6833 / 59.6833 Hz; lowest 59.6064 / 59.6064 Hz; main swing 0.6569 / 0.6565 Hz (+0.06 %) PASS; peaks ([[0.657, 1.0], [1.181, 0.021], [1.88, 0.002]], [(0.657, 1.0), (1.181, 0.02), (1.88, 0.002)]); moves in the last 5 s 5.2e-06 / 4.7e-06 Hz
+   S09 loop off: settled 59.6833 / 59.6833 Hz; lowest 59.6064 / 59.6064 Hz; main swing 0.6569 / 0.6565 Hz (+0.06 %) PASS; peaks ([[0.657, 1.0], [1.181, 0.021], [1.879, 0.002]], [(0.657, 1.0), (1.181, 0.02), (1.88, 0.002)]); moves in the last 5 s 5.1e-06 / 4.7e-06 Hz
+   ANDES's own step at T09, 10 ms against 5 ms over 12 s: average frequency differs by at most 4.8e-05 Hz
+   ANDES's own step at S09, 10 ms against 5 ms over 12 s: average frequency differs by at most 8.2e-05 Hz
+Voltage dip in ANDES, same reactance (reported only), ours / ANDES:
+   T09 phase-locked loop on: first instant 0.5000 / 0.4744 p.u.; just before the end 0.5684 / 0.5684; highest speed +0.3005 / +0.2999 Hz; largest gaps 0.0168 Hz, 0.0389 p.u.
+   T09 loop off: first instant 0.4744 / 0.4744 p.u.; just before the end 0.5684 / 0.5684; highest speed +0.2987 / +0.2999 Hz; largest gaps 0.0114 Hz, 0.0024 p.u.
+   T09 loop off, power divided by the unfiltered voltage as in ANDES: first instant 0.4744 / 0.4744 p.u.; just before the end 0.5684 / 0.5684; highest speed +0.3000 / +0.2999 Hz; largest gaps 0.0003 Hz, 0.0004 p.u.
+   S09 phase-locked loop on: first instant 0.5000 / 0.4587 p.u.; just before the end 0.5676 / 0.5674; highest speed +0.3433 / +0.3427 Hz; largest gaps 0.0248 Hz, 0.0499 p.u.
+   S09 loop off: first instant 0.4588 / 0.4587 p.u.; just before the end 0.5675 / 0.5674; highest speed +0.3417 / +0.3427 Hz; largest gaps 0.0148 Hz, 0.0058 p.u.
+   S09 loop off, power divided by the unfiltered voltage as in ANDES: first instant 0.4588 / 0.4587 p.u.; just before the end 0.5674 / 0.5674; highest speed +0.3428 / +0.3427 Hz; largest gaps 0.0002 Hz, 0.0006 p.u.
+M6 PASS: 58 runs and 8 forced ones, together: exciter -4.530 to 5.640 (limits -4.53, 5.64); PSS -5.000 to 5.000 (limits -5.0, 5.0); valve 0.0000 to 1.0500 (limits 0.0, 1.05); plant current up to 1.1000000 (limit 1.1)
+   the runs of M2 to M5 alone: exciter -4.530 to 5.640; PSS -0.211 to 0.238; valve 0.1178 to 1.0367; plant current up to 1.0995355
+   full model at rest, T09 Q: 107 states, 0 unstable; largest real parts [-0.0, -0.131717, -0.131927, -0.132007]; least damped (real part, Hz, damping %) [[-0.6788, 1.0858, 9.9], [-0.748, 0.6234, 18.76], [-1.2675, 0.9162, 21.5]]
+   full model at rest, T09 V: 107 states, 0 unstable; largest real parts [0.0, -0.131711, -0.131927, -0.131987]; least damped (real part, Hz, damping %) [[-0.692, 1.0863, 10.09], [-0.7476, 0.6451, 18.14], [-1.2997, 0.9125, 22.11]]
+   full model at rest, T12 Q: 107 states, 0 unstable; largest real parts [0.0, -0.132034, -0.132202, -0.132256]; least damped (real part, Hz, damping %) [[-0.7551, 1.0812, 11.05], [-0.7375, 0.6293, 18.34], [-1.2849, 0.921, 21.68]]
+   full model at rest, T12 V: 107 states, 0 unstable; largest real parts [0.0, -0.132015, -0.132196, -0.132225]; least damped (real part, Hz, damping %) [[-0.7704, 1.0806, 11.27], [-0.749, 0.6513, 18.01], [-1.3158, 0.9212, 22.17]]
+   full model at rest, T30 Q: 107 states, 0 unstable; largest real parts [-0.0, -0.132299, -0.132443, -0.132477]; least damped (real part, Hz, damping %) [[-0.8233, 1.08, 12.04], [-0.7029, 0.6354, 17.34], [-1.1911, 0.9361, 19.85]]
+   full model at rest, T30 V: 107 states, 0 unstable; largest real parts [-0.0, -0.13228, -0.132439, -0.132459]; least damped (real part, Hz, damping %) [[-0.8399, 1.0771, 12.32], [-0.7188, 0.6583, 17.12], [-1.2275, 0.9392, 20.37]]
+   full model at rest, S09 Q: 87 states, 0 unstable; largest real parts [-0.0, -0.13197, -0.132189, -0.13234]; least damped (real part, Hz, damping %) [[-0.7907, 1.0819, 11.55], [-0.8449, 0.6596, 19.98], [-1.323, 0.9207, 22.3]]
+   full model at rest, S09 V: 87 states, 0 unstable; largest real parts [0.0, -0.131968, -0.132162, -0.13233]; least damped (real part, Hz, damping %) [[-0.8229, 1.0753, 12.09], [-0.8623, 0.6907, 19.49], [-1.4616, 0.8968, 25.11]]
+   full model at rest, S12 Q: 87 states, 0 unstable; largest real parts [0.0, -0.132248, -0.132439, -0.132567]; least damped (real part, Hz, damping %) [[-0.8589, 1.0812, 12.54], [-0.8149, 0.6659, 19.12], [-1.2824, 0.9325, 21.38]]
+   full model at rest, S12 V: 87 states, 0 unstable; largest real parts [0.0, -0.132256, -0.132419, -0.132568]; least damped (real part, Hz, damping %) [[-0.8953, 1.0721, 13.17], [-0.8182, 0.6965, 18.38], [-1.3493, 0.9241, 22.63]]
+Side runs, decide nothing:
+   T09 Q a | governor set A: lowest 59.7333, end 59.7333 Hz (moves 3.9e-07), largest angle difference 60.6 deg, loss of synchronism None, lowest plant voltages 1.004 1.017
+   S09 Q a | governor set A: lowest 59.6833, end 59.6833 Hz (moves 5.3e-07), largest angle difference 57.2 deg, loss of synchronism None, lowest plant voltages 0.998 0.999
+   T09 Q a | no governors: lowest 58.8767, end 58.8767 Hz (moves 1.0e-01), largest angle difference 52.0 deg, loss of synchronism None, lowest plant voltages 0.988 0.997
+   S09 Q a | no governors: lowest 58.8893, end 58.8893 Hz (moves 9.0e-02), largest angle difference 54.0 deg, loss of synchronism None, lowest plant voltages 0.982 0.981
+   T09 Q a | loop 60, 200: lowest 59.6499, end 59.7275 Hz (moves 1.7e-02), largest angle difference 58.0 deg, loss of synchronism None, lowest plant voltages 0.996 1.007
+   S09 Q a | loop 60, 200: lowest 59.6065, end 59.6735 Hz (moves 2.0e-02), largest angle difference 55.5 deg, loss of synchronism None, lowest plant voltages 0.990 0.989
+   T09 Q a | loop 20, 400: lowest 59.6499, end 59.7275 Hz (moves 1.7e-02), largest angle difference 58.0 deg, loss of synchronism None, lowest plant voltages 0.996 1.007
+   S09 Q a | loop 20, 400: lowest 59.6064, end 59.6735 Hz (moves 2.0e-02), largest angle difference 55.5 deg, loss of synchronism None, lowest plant voltages 0.990 0.990
+   T09 Q a | active current first: lowest 59.6499, end 59.7275 Hz (moves 1.7e-02), largest angle difference 58.0 deg, loss of synchronism None, lowest plant voltages 0.996 1.007
+   S09 Q a | active current first: lowest 59.6064, end 59.6735 Hz (moves 2.0e-02), largest angle difference 55.5 deg, loss of synchronism None, lowest plant voltages 0.990 0.990
+   T09 Q c | loop 60, 200: lowest 59.9982, end 59.9994 Hz (moves 7.6e-04), largest angle difference 67.4 deg, loss of synchronism None, lowest plant voltages 0.808 0.499
+   T09 V c | loop 60, 200: lowest 59.9956, end 59.9998 Hz (moves 6.9e-04), largest angle difference 65.8 deg, loss of synchronism None, lowest plant voltages 0.810 0.500
+   S09 Q c | loop 60, 200: lowest 59.9983, end 59.9992 Hz (moves 6.9e-04), largest angle difference 70.4 deg, loss of synchronism None, lowest plant voltages 0.816 0.497
+   S09 V c | loop 60, 200: lowest 59.9959, end 59.9998 Hz (moves 7.9e-04), largest angle difference 69.6 deg, loss of synchronism None, lowest plant voltages 0.816 0.498
+   T09 Q c | loop 20, 400: lowest 59.9981, end 59.9994 Hz (moves 7.8e-04), largest angle difference 67.7 deg, loss of synchronism None, lowest plant voltages 0.815 0.500
+   T09 V c | loop 20, 400: lowest 59.9955, end 59.9998 Hz (moves 7.0e-04), largest angle difference 66.1 deg, loss of synchronism None, lowest plant voltages 0.817 0.500
+   S09 Q c | loop 20, 400: lowest 59.9982, end 59.9991 Hz (moves 7.2e-04), largest angle difference 70.8 deg, loss of synchronism None, lowest plant voltages 0.826 0.500
+   S09 V c | loop 20, 400: lowest 59.9958, end 59.9997 Hz (moves 8.0e-04), largest angle difference 69.8 deg, loss of synchronism None, lowest plant voltages 0.825 0.500
+   T09 Q c | active current first: lowest 59.9974, end 59.9991 Hz (moves 1.1e-03), largest angle difference 72.9 deg, loss of synchronism None, lowest plant voltages 0.778 0.477
+   T09 V c | active current first: lowest 59.9942, end 59.9998 Hz (moves 9.1e-04), largest angle difference 70.6 deg, loss of synchronism None, lowest plant voltages 0.792 0.488
+   S09 Q c | active current first: lowest 59.9976, end 59.9988 Hz (moves 9.8e-04), largest angle difference 77.9 deg, loss of synchronism None, lowest plant voltages 0.772 0.454
+   S09 V c | active current first: lowest 59.9939, end 59.9996 Hz (moves 1.2e-03), largest angle difference 78.4 deg, loss of synchronism None, lowest plant voltages 0.770 0.450
+Computing time of one 20 s run at 2 ms: one run alone (s) 20.64; batch of 16, per run in one process (s) 3.44; batch of 16, runs per hour with four processes 4,183; batch of 64, per run in one process (s) 1.55; batch of 64, runs per hour with four processes 9,276; batch of 256, per run in one process (s) 1.21; batch of 256, runs per hour with four processes 11,926

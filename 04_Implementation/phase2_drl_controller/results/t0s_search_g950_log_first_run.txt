@@ -1,0 +1,27 @@
+discount 0.95 | c = 0.105543 | random gains: A11 rule, noise 0.01, seed 0 | stable among the 1000: 995
+references: K = 0 -30.081881 | clipped LQR -26.271993 | best of 1000 random -29.386974
+  start K = 0: -30.081881 -> -21.93438900 | 53 iterations, 904 evaluations, 13 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 7.75e+00
+  start clipped LQR: -26.271993 -> -19.84039542 | 136 iterations, 310 evaluations, 6 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 2.05e-02
+  start random 1: -29.688392 -> -22.27470655 | 37 iterations, 506 evaluations, 7 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 4.45e+00
+  start random 2: -32.032090 -> -23.39729727 | 25 iterations, 329 evaluations, 5 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 2.80e+00
+  start random 3: -31.131914 -> -20.66528616 | 34 iterations, 282 evaluations, 4 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 5.38e-01
+  start random 4: -30.702758 -> -21.14851942 | 24 iterations, 198 evaluations, 3 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 5.31e+00
+  start random 5: -30.919450 -> -20.77811373 | 26 iterations, 204 evaluations, 3 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 7.55e-01
+  start random 6: -29.492123 -> -23.03323315 | 31 iterations, 539 evaluations, 8 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 1.95e+00
+  start random 7: -31.287950 -> -21.49620105 | 56 iterations, 806 evaluations, 13 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 2.19e+00
+  start random 8: -30.727443 -> -21.83350673 | 30 iterations, 454 evaluations, 7 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 4.76e+00
+  start random 9: -30.956075 -> -21.48220958 | 45 iterations, 631 evaluations, 13 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 1.84e+00
+  start random 10: -30.148848 -> -22.08919950 | 39 iterations, 523 evaluations, 12 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 3.19e+00
+  start random 11: -30.568033 -> -22.23011634 | 29 iterations, 434 evaluations, 11 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 5.97e+00
+  start random 12: -31.178625 -> -21.90267390 | 38 iterations, 625 evaluations, 14 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 4.11e+00
+  start random 13: -30.323975 -> -23.71737333 | 22 iterations, 291 evaluations, 7 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 6.34e+00
+  start random 14: -31.227362 -> -22.37552193 | 36 iterations, 516 evaluations, 10 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 1.81e+00
+  start random 15: -30.586324 -> -20.99607586 | 103 iterations, 1755 evaluations, 28 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 6.29e-01
+  start random 16: -30.226432 -> -23.10111854 | 28 iterations, 444 evaluations, 8 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 2.48e+00
+  start random 17: -30.898433 -> -21.70542780 | 36 iterations, 521 evaluations, 8 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 2.80e+00
+  start random 18: -30.622443 -> -21.87909216 | 36 iterations, 529 evaluations, 8 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 4.88e+00
+  start random 19: -30.614133 -> -21.75997311 | 39 iterations, 532 evaluations, 8 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 2.13e+00
+  start random 20: -30.527747 -> -21.86449364 | 47 iterations, 909 evaluations, 13 s | converged False (ABNORMAL: ) | largest gradient entry inside the limits 1.03e+01
+  start best of 1000 random (no. 530): -29.386974 -> -23.26035198 | 45 iterations, 654 evaluations, 9 s | converged False (CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH) | largest gradient entry inside the limits 1.55e+00
+best value -19.84039542 from start clipped LQR | best run converged: False | converged runs 0 of 23 | converged and within 1 % of the best: 0 | T0.2 condition (best at least as high as the references): True
+saved t0s_search_g950.mat | 66 s in all

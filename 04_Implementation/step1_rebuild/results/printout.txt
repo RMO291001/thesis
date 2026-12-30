@@ -1,0 +1,100 @@
+
+printed | reading: first reading (README) | loads / 1 -> PASS
+  modes 5/5 | -0.6347 +/- j3.7672 (gap 0.00003) | -0.7738 +/- j6.7683 (gap 0.00005) | -1.1310 +/- j5.7304 (gap 0.00003) | -1.1467 +/- j5.9095 (gap 0.00002) | -1.5219 +/- j5.8922 (gap 0.00005)
+  eigenvalues 75/75 | worst 0.0007038 % at [-3.6319, 0.0] | near zero: 2, worst gap 5e-06
+  A: largest gap 0.0002381 at ['speed G1 (bus 30)', 'angle G1 (bus 30)'] (-49.952 against -49.952; largest entry 9000) | overall 1.69e-06 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 5.4e-06 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 8.1e-07 of 0.197 Hz | angle gap 6.8e-07 of 0.444 rad
+  voltages: largest gap 0.1166 at bus 7, rms 0.0390, angle 0.89 deg, lowest 0.890
+
+tenth | reading: first reading (README) | loads / 10 -> FAIL
+  modes 0/5 | -0.6381 +/- j3.8777 (gap 0.11047) | -0.8069 +/- j6.6883 (gap 0.08010) | -1.1416 +/- j5.7909 (gap 0.06052) | -1.1416 +/- j5.7909 (gap 0.11858) | -1.6504 +/- j5.8899 (gap 0.12850)
+  eigenvalues 24/75 | worst 14 % at [-9.7384, 0.0] | near zero: 2, worst gap 0.0002
+  A: largest gap 10.98 at ['speed G2 (bus 31)', 'Eqp G2 (bus 31)'] (-46.233 against -35.256; largest entry 9000) | overall 0.0579 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.18 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.013 of 0.197 Hz | angle gap 0.037 of 0.444 rad
+  voltages: largest gap 0.0190 at bus 4, rms 0.0078, angle 1.22 deg, lowest 0.983
+
+printed_gain1 | reading: exciter gain 1 instead of 200 | loads / 1 -> FAIL
+  modes 0/5 | -0.3306 +/- j3.7938 (gap 0.30415) | -0.2666 +/- j6.8928 (gap 0.50721) | -0.2432 +/- j5.8864 (gap 0.88778) | -0.2432 +/- j5.8864 (gap 0.90348) | -0.2432 +/- j5.8864 (gap 1.27868)
+  eigenvalues 2/75 | worst 108.9 % at [-42.7453, -62.8273] | near zero: 2, worst gap 0.054
+  A: largest gap 48.9 at ['Eqp G9 (bus 38)', 'Efd G9 (bus 38)'] (0.24574 against 49.148; largest entry 9000) | overall 0.329 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 1 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.12 of 0.197 Hz | angle gap 0.22 of 0.444 rad
+  voltages: largest gap 0.1166 at bus 7, rms 0.0390, angle 0.89 deg, lowest 0.890
+
+tenth_gain1 | reading: exciter gain 1 instead of 200 | loads / 10 -> FAIL
+  modes 0/5 | -0.3561 +/- j3.8528 (gap 0.27859) | -0.2698 +/- j6.9481 (gap 0.50404) | -0.2524 +/- j5.9154 (gap 0.87859) | -0.2524 +/- j5.9154 (gap 0.89429) | -0.2524 +/- j5.9154 (gap 1.26949)
+  eigenvalues 1/75 | worst 108.8 % at [-42.7453, -62.8273] | near zero: 2, worst gap 0.068
+  A: largest gap 48.9 at ['Eqp G9 (bus 38)', 'Efd G9 (bus 38)'] (0.24574 against 49.148; largest entry 9000) | overall 0.334 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 1 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.13 of 0.197 Hz | angle gap 0.22 of 0.444 rad
+  voltages: largest gap 0.0190 at bus 4, rms 0.0078, angle 1.22 deg, lowest 0.983
+
+printed_xqp | reading: x'q set equal to x'd for every machine with a q-axis winding | loads / 1 -> FAIL
+  modes 0/5 | -0.6911 +/- j3.8300 (gap 0.06283) | -0.7582 +/- j6.8228 (gap 0.05438) | -1.1786 +/- j5.8464 (gap 0.11600) | -1.1786 +/- j5.8464 (gap 0.06310) | -1.1786 +/- j5.8464 (gap 0.34334)
+  eigenvalues 42/75 | worst 55.86 % at [-0.8339, 0.0] | near zero: 2, worst gap 1.9e-05
+  A: largest gap 25.28 at ['speed G7 (bus 36)', 'Edp G7 (bus 36)'] (-30.162 against -4.879; largest entry 9000) | overall 0.201 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.3 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.014 of 0.197 Hz | angle gap 0.032 of 0.444 rad
+  voltages: largest gap 0.1166 at bus 7, rms 0.0390, angle 0.89 deg, lowest 0.890
+
+tenth_xqp | reading: x'q set equal to x'd for every machine with a q-axis winding | loads / 10 -> FAIL
+  modes 0/5 | -0.6985 +/- j3.9395 (gap 0.17233) | -0.7843 +/- j6.7374 (gap 0.03100) | -1.1944 +/- j5.8812 (gap 0.15081) | -1.1944 +/- j5.8812 (gap 0.04773) | -1.5135 +/- j6.1978 (gap 0.30545)
+  eigenvalues 23/75 | worst 50.38 % at [-0.8667, 0.0] | near zero: 2, worst gap 0.00021
+  A: largest gap 22.36 at ['speed G7 (bus 36)', 'Edp G7 (bus 36)'] (-27.239 against -4.879; largest entry 9000) | overall 0.193 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.24 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.022 of 0.197 Hz | angle gap 0.059 of 0.444 rad
+  voltages: largest gap 0.0190 at bus 4, rms 0.0078, angle 1.22 deg, lowest 0.983
+
+printed_bus29 | reading: bus 29 as an ordinary load bus | loads / 1 -> FAIL
+  modes 0/5 | -0.6347 +/- j3.7662 (gap 0.00096) | -0.7707 +/- j6.7722 (gap 0.00376) | -1.1258 +/- j5.7317 (gap 0.00519) | -1.1438 +/- j5.9088 (gap 0.00291) | -1.5206 +/- j5.8923 (gap 0.00129)
+  eigenvalues 75/75 | worst 0.9511 % at [-17.7647, 0.0] | near zero: 2, worst gap 5e-06
+  A: largest gap 1.081 at ['speed G9 (bus 38)', 'Edp G9 (bus 38)'] (1.5253 against 2.6068; largest entry 9000) | overall 0.00451 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.0057 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.00057 of 0.197 Hz | angle gap 0.00082 of 0.444 rad
+  voltages: largest gap 0.1168 at bus 7, rms 0.0393, angle 0.89 deg, lowest 0.890
+
+tenth_bus29 | reading: bus 29 as an ordinary load bus | loads / 10 -> FAIL
+  modes 0/5 | -0.6381 +/- j3.8782 (gap 0.11097) | -0.8087 +/- j6.6860 (gap 0.08235) | -1.1454 +/- j5.7905 (gap 0.06011) | -1.1454 +/- j5.7905 (gap 0.11899) | -1.6511 +/- j5.8900 (gap 0.12922)
+  eigenvalues 23/75 | worst 14.04 % at [-9.7384, 0.0] | near zero: 2, worst gap 0.0002
+  A: largest gap 10.99 at ['speed G2 (bus 31)', 'Eqp G2 (bus 31)'] (-46.246 against -35.256; largest entry 9000) | overall 0.0582 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.18 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.013 of 0.197 Hz | angle gap 0.037 of 0.444 rad
+  voltages: largest gap 0.0191 at bus 4, rms 0.0079, angle 1.22 deg, lowest 0.983
+
+printed_tap | reading: transformer tap on the second bus of the line row | loads / 1 -> FAIL
+  modes 0/5 | -0.6075 +/- j3.6537 (gap 0.11348) | -0.7816 +/- j6.6640 (gap 0.10438) | -1.0836 +/- j5.6604 (gap 0.07002) | -1.1618 +/- j5.8707 (gap 0.03884) | -1.2797 +/- j5.8713 (gap 0.24220)
+  eigenvalues 31/75 | worst 9.757 % at [-1.0299, 0.0] | near zero: 2, worst gap 0.00072
+  A: largest gap 16.83 at ['speed G9 (bus 38)', 'Edp G9 (bus 38)'] (19.437 against 2.6068; largest entry 9000) | overall 0.0814 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.18 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.018 of 0.197 Hz | angle gap 0.044 of 0.444 rad
+  voltages: largest gap 0.1799 at bus 7, rms 0.0894, angle 2.78 deg, lowest 0.827
+
+tenth_tap | reading: transformer tap on the second bus of the line row | loads / 10 -> FAIL
+  modes 0/5 | -0.6082 +/- j3.7848 (gap 0.02652) | -0.8105 +/- j6.5790 (gap 0.18938) | -1.0920 +/- j5.7399 (gap 0.03898) | -1.2746 +/- j5.8198 (gap 0.12789) | -1.3991 +/- j5.8925 (gap 0.12277)
+  eigenvalues 24/75 | worst 23.87 % at [-1.0299, 0.0] | near zero: 2, worst gap 0.00041
+  A: largest gap 16.47 at ['speed G9 (bus 38)', 'Edp G9 (bus 38)'] (19.073 against 2.6068; largest entry 9000) | overall 0.103 %
+  B1: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  B2: largest gap 0 at ['angle G1 (bus 30)', 'input 1'] (0 against 0; largest entry 66.67) | overall 0 %
+  input to speeds and angle differences, 0.5 to 60 rad/s: worst relative gap 0.2 (the B gaps above cannot see the exciter gain, this can)
+  response: speed gap 0.0098 of 0.197 Hz | angle gap 0.017 of 0.444 rad
+  voltages: largest gap 0.1125 at bus 19, rms 0.0459, angle 2.19 deg, lowest 0.930

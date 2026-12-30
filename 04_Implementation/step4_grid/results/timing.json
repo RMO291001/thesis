@@ -1,0 +1,9 @@
+{
+ "one run alone (s)": 20.64167022705078,
+ "batch of 16, per run in one process (s)": 3.4428051859140396,
+ "batch of 16, runs per hour with four processes": 4182.635735218606,
+ "batch of 64, per run in one process (s)": 1.5523308888077736,
+ "batch of 64, runs per hour with four processes": 9276.372778396193,
+ "batch of 256, per run in one process (s)": 1.2074116384610534,
+ "batch of 256, runs per hour with four processes": 11926.338575263362
+}

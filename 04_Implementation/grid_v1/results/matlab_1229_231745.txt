@@ -1,0 +1,19 @@
+thesis setup ok, cache C:\Users\ribbi\thesis-matlab-cache
+T09_Q_loss400: 9797 steps, 906 s, reached 60.00 s; frequency 59.6523 to 60.0000, end 59.7519 Hz 
+T09_Q_loss6: 9037 steps, 313 s, reached 60.00 s; frequency 59.0941 to 60.0000, end 59.3806 Hz 
+T09_Q_dip16: 7857 steps, 110 s, reached 60.00 s; frequency 59.9998 to 60.0468, end 60.0128 Hz 
+T09_Q_short16: 9381 steps, 132 s, reached 60.00 s; frequency 59.9972 to 60.0593, end 60.0542 Hz 
+S09_Q_loss400: 10475 steps, 547 s, reached 60.00 s; frequency 59.6074 to 60.0000, end 59.7165 Hz 
+S09_Q_loss6: 8685 steps, 264 s, reached 60.00 s; frequency 58.9799 to 60.0000, end 59.2912 Hz 
+S09_Q_dip16: 7877 steps, 110 s, reached 60.00 s; frequency 60.0000 to 60.0534, end 60.0139 Hz 
+S09_Q_short16: 8563 steps, 127 s, reached 60.00 s; frequency 59.9990 to 60.0561, end 60.0475 Hz 
+S09_V_loss400: 8461 steps, 283 s, reached 60.00 s; frequency 59.5825 to 60.0000, end 59.7228 Hz 
+S09_V_dip16: 7948 steps, 126 s, reached 60.00 s; frequency 60.0000 to 60.0509, end 60.0139 Hz 
+T09_Q_none: 2011 steps, 35 s, reached 20.00 s; frequency 60.0000 to 60.0000, end 60.0000 Hz 
+S09_Q_none: 2066 steps, 35 s, reached 20.00 s; frequency 60.0000 to 60.0000, end 60.0000 Hz 
+T09_Q_pulse30: 2285 steps, 36 s, reached 20.00 s; frequency 59.9991 to 60.0000, end 59.9995 Hz 
+T09_Q_pulse16: 2246 steps, 36 s, reached 20.00 s; frequency 59.9959 to 60.0000, end 59.9979 Hz 
+T09_Q_fine: 2628 steps, 89 s, reached 1.30 s; frequency 59.9972 to 60.0464, end 60.0232 Hz 
+S09_Q_fine: 2305 steps, 55 s, reached 1.30 s; frequency 59.9990 to 60.0561, end 60.0281 Hz 
+T09_Q_low: 2867 steps, 77 s, reached 8.00 s; frequency 59.9643 to 60.3163, end 59.9643 Hz 
+T09_Q_high: 2613 steps, 84 s, reached 8.00 s; frequency 58.9132 to 60.0000, end 58.9132 Hz 

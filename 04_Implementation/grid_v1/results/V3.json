@@ -1,0 +1,272 @@
+{
+ "rows": [
+  {
+   "check": "V3",
+   "case": "T09_Q_loss400",
+   "value": "settled 59.7575, formula 59.7576 Hz (+0.023 % of the deviation); last 5 s 8.4e-06 Hz; highest valve 61.1 % of its limit; power taken over 412 MW",
+   "mark": "5 %, 0.0001 Hz, no valve at its limit",
+   "passed": true,
+   "summary": {
+    "run": "T09_Q_loss400",
+    "lowest": 59.647689810447964,
+    "highest": 60.0,
+    "one_speed": 0.3537874165182911,
+    "angle": 55.24740475531448,
+    "angle_change": 9.485114433360538,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.757527234091974,
+    "still_moving": 8.394008941370323e-06,
+    "Pe_rise": 4.121457435530878,
+    "droop": 1198.0,
+    "opening_of_limit": 0.6110775814611326,
+    "opening_low": 0.14249300801538592,
+    "over": {
+     "field": [
+      -4.53,
+      2.906251216211738
+     ],
+     "pss": [
+      -0.050904848507442736,
+      0.0037119740529667836
+     ],
+     "valve_above_limit": -0.2205190113115379,
+     "valve_low": 0.14249300801538592,
+     "current": 0.9614289791909011
+    },
+    "grid_voltage": [
+     [
+      1.0186070214763663,
+      1.0527925757525127
+     ],
+     [
+      1.0244617027533414,
+      1.0599566377979643
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     0.6463454722490354,
+     1.0
+    ],
+    "seconds": 345.3539064526558,
+    "batch": 4,
+    "dt": 0.002,
+    "tend": 240,
+    "swing_hz": 0.6325531005859342,
+    "swing_at_edge": false
+   },
+   "formula": 59.757583100056884
+  },
+  {
+   "check": "V3",
+   "case": "T09_V_loss400",
+   "value": "settled 59.7609, formula 59.7610 Hz (+0.023 % of the deviation); last 5 s 8.1e-06 Hz; highest valve 61.7 % of its limit; power taken over 405 MW",
+   "mark": "5 %, 0.0001 Hz, no valve at its limit",
+   "passed": true,
+   "summary": {
+    "run": "T09_V_loss400",
+    "lowest": 59.6301382841483,
+    "highest": 60.0,
+    "one_speed": 0.37347051987221885,
+    "angle": 55.288011131867876,
+    "angle_change": 10.426608041728608,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.76089941005723,
+    "still_moving": 8.127369528737605e-06,
+    "Pe_rise": 4.054153473495407,
+    "droop": 1198.0,
+    "opening_of_limit": 0.6166929083118032,
+    "opening_low": 0.14250794790501695,
+    "over": {
+     "field": [
+      -4.53,
+      2.9531291629722842
+     ],
+     "pss": [
+      -0.051373727473728495,
+      0.004908901986805721
+     ],
+     "valve_above_limit": -0.2173351209872076,
+     "valve_low": 0.14250794790501695,
+     "current": 0.9622804030149104
+    },
+    "grid_voltage": [
+     [
+      1.0237967991962387,
+      1.0441914700589536
+     ],
+     [
+      1.0245231817777691,
+      1.0461313717976957
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     0.6463454722490354,
+     1.0
+    ],
+    "seconds": 345.3539064526558,
+    "batch": 4,
+    "dt": 0.002,
+    "tend": 240,
+    "swing_hz": 0.6371307373046841,
+    "swing_at_edge": false
+   },
+   "formula": 59.76095391618554
+  },
+  {
+   "check": "V3",
+   "case": "S09_Q_loss400",
+   "value": "settled 59.7239, formula 59.7240 Hz (+0.023 % of the deviation); last 5 s 9.8e-06 Hz; highest valve 75.0 % of its limit; power taken over 415 MW",
+   "mark": "5 %, 0.0001 Hz, no valve at its limit",
+   "passed": true,
+   "summary": {
+    "run": "S09_Q_loss400",
+    "lowest": 59.60122908671953,
+    "highest": 60.0,
+    "one_speed": 0.400112297947371,
+    "angle": 53.45263610876977,
+    "angle_change": 9.149721774637458,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.723888601771606,
+    "still_moving": 9.84815472809819e-06,
+    "Pe_rise": 4.152832833357113,
+    "droop": 1038.0,
+    "opening_of_limit": 0.750168792537824,
+    "opening_low": 0.17718342516253707,
+    "over": {
+     "field": [
+      -4.53,
+      3.3718530399618487
+     ],
+     "pss": [
+      -0.05615642870843649,
+      0.0038631458136518873
+     ],
+     "valve_above_limit": -0.14165429463105383,
+     "valve_low": 0.17718342516253707,
+     "current": 0.9791740653410165
+    },
+    "grid_voltage": [
+     [
+      1.011937732579261,
+      1.0491599875000899
+     ],
+     [
+      1.00567879253637,
+      1.0442208730294162
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     0.6463454722490354,
+     1.0
+    ],
+    "seconds": 345.3539064526558,
+    "batch": 4,
+    "dt": 0.002,
+    "tend": 240,
+    "swing_hz": 0.6735229492187464,
+    "swing_at_edge": false
+   },
+   "formula": 59.72395185934352
+  },
+  {
+   "check": "V3",
+   "case": "S09_V_loss400",
+   "value": "settled 59.7300, formula 59.7301 Hz (+0.023 % of the deviation); last 5 s 9.4e-06 Hz; highest valve 75.8 % of its limit; power taken over 405 MW",
+   "mark": "5 %, 0.0001 Hz, no valve at its limit",
+   "passed": true,
+   "summary": {
+    "run": "S09_V_loss400",
+    "lowest": 59.57623435914793,
+    "highest": 60.0,
+    "one_speed": 0.4273630261810332,
+    "angle": 56.86897550393321,
+    "angle_change": 9.975346150078172,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.73001189573823,
+    "still_moving": 9.385323365584952e-06,
+    "Pe_rise": 4.0469366803939115,
+    "droop": 1038.0,
+    "opening_of_limit": 0.7581728247128487,
+    "opening_low": 0.17717668464879813,
+    "over": {
+     "field": [
+      -4.53,
+      3.374022087003114
+     ],
+     "pss": [
+      -0.0562491236831795,
+      0.0056038701022123535
+     ],
+     "valve_above_limit": -0.1371160083878148,
+     "valve_low": 0.17717668464879813,
+     "current": 0.9570803154004502
+    },
+    "grid_voltage": [
+     [
+      1.0225046057584632,
+      1.0442692463128862
+     ],
+     [
+      1.027100669428141,
+      1.046708495353093
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     0.6463454722490354,
+     1.0
+    ],
+    "seconds": 345.3539064526558,
+    "batch": 4,
+    "dt": 0.002,
+    "tend": 240,
+    "swing_hz": 0.6846618652343713,
+    "swing_at_edge": false
+   },
+   "formula": 59.730073024254686
+  }
+ ],
+ "made": "2026-12-29 23:41:00",
+ "code": {
+  "grid_v1/andes_check.py": "69406aa84f162510d0d18e2c18ece947f1618c5769beddf0aff50f68bfa95d43",
+  "grid_v1/andes_data.py": "11186a1ad4237ea7aa7dbf52cd4334b6874df508d2de97c40ecd69ea20a65ef3",
+  "grid_v1/check_simulink.py": "c757e5fe6dfd80a304b277655e86f34847cbec5cc1cc03d1db6c2c7b7e881ff5",
+  "grid_v1/export_data.py": "f2a37bc901079468924cfa7fb749bfb939415498395b970c797535ae6dc6079d",
+  "grid_v1/gridv1.py": "64abda3436cdb1c733e9415c4dd1a2cd9723f32a8a0b3276743d9b03734cbbba",
+  "grid_v1/plots.py": "1107ab2b5d1de9d4c8cf4105888f1384b8f67886b1537406a975966efa4f17c5",
+  "grid_v1/report.py": "87df7fee274dad11380e795c84e17149b8e09ac47fa04b050343ac374557b441",
+  "grid_v1/run_checks.py": "6672ffbd75b4ba03df1825e699af9201f4d3a8f2e2e9ae6e9b80a25a37c2f914",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "89f65322f39c3a013cd736ec6fef19e5fb1176960be0257668759a0f99939cc6",
+  "model/wc_checks.m": "abec5aed159bdc3bf934c9929e6c47c23a054fdc15d92b23a95cab3f4b3049ce",
+  "model/wc_run.m": "196b93c1391b8ffb41f204cedc246754bbbb14e1b23cd0eb2f5f588f41e92534",
+  "model/wc_data.json": "e8c3a05acc24fdd3e3c4eddb3710a83e048cdff95b9a8bd036ed1eba0d74698c",
+  "model/thesis_wc.slx": "674e83ca2ab17f6404b5def7963faf2fe3dc2255fd7a258ada50e86724ba83fb"
+ }
+}

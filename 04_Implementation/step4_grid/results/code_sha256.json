@@ -1,0 +1,18 @@
+{
+ "started": "2026-12-28 21:00:21",
+ "finished": "2026-12-28 21:11:12",
+ "code_unchanged_during_run": true,
+ "files": {
+  "step4_grid/andes_check.py": "e0625a44014200499dc736d89f7a97f52b26a964fe4092722e37bc5bff82dd43",
+  "step4_grid/andes_data.py": "43a9a0de76d34480de5484cbb913f6b42daf00676bc7b5f359e7d9df658074b3",
+  "step4_grid/dip_compare.py": "20f59afb2e96d1513691b9c7668f8eccf425b25d2f50473322fdd254d2813626",
+  "step4_grid/grid4.py": "afc42de6d1c7c0b55eace198fe714a8941f511eb9231e99eed02e3ac692431ec",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step4_grid/observe.py": "d75b3081b69aecdca898c94d7190776caae80ba6fe4d0b6e6cfb8c98c861859b",
+  "step4_grid/plots.py": "2ff3c21b167e80e08c9dfc7c53e5d4d994272e8b40aadc45783e0cabf92807fd",
+  "step4_grid/report.py": "b67688b263c8983ec988ec7fac45572b1d42ae52cbf2fa661014b7f6343a8f27",
+  "step4_grid/run_checks.py": "599cc313fcfb68892543c783baf4df1527e5059f20dd89a62345744201b2d20d",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206"
+ }
+}

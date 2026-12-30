@@ -1,0 +1,8 @@
+Q no limits  0.001 Hz: speed gap to the linear model 0.0361 % of the peak | largest angle spread 52 deg | lowest voltage 0.983 | largest change of exciter output 0.374 p.u.
+V no limits  0.001 Hz: speed gap to the linear model 0.0424 % of the peak | largest angle spread 51 deg | lowest voltage 0.983 | largest change of exciter output 0.374 p.u.
+Q no limits   0.05 Hz: speed gap to the linear model 1.79 % of the peak | largest angle spread 55 deg | lowest voltage 0.955 | largest change of exciter output 18.7 p.u.
+Q limits act  0.05 Hz: speed gap to the linear model 16.9 % of the peak | largest angle spread 55 deg | lowest voltage 0.973 | largest change of exciter output 7.29 p.u.
+V limits act  0.05 Hz: speed gap to the linear model 16.6 % of the peak | largest angle spread 53 deg | lowest voltage 0.973 | largest change of exciter output 7.36 p.u.
+Q no limits    0.2 Hz: speed gap to the linear model 7.03 % of the peak | largest angle spread 64 deg | lowest voltage 0.872 | largest change of exciter output 74.7 p.u.
+Q limits act   0.2 Hz: speed gap to the linear model 22.2 % of the peak | largest angle spread 66 deg | lowest voltage 0.972 | largest change of exciter output 7.29 p.u.
+V limits act   0.2 Hz: speed gap to the linear model 21.9 % of the peak | largest angle spread 64 deg | lowest voltage 0.972 | largest change of exciter output 7.36 p.u.

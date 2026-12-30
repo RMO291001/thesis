@@ -1,0 +1,32 @@
+branches whose r, x, b or tap differ between the data file and MATPOWER: ['25-26', '31-6']
+check 1, plants at zero output: {'n_swing': 5, 'largest_gap': 1.257078424498142e-13, 'largest_gap_to_step1_file': 9.751475050863012e-14, 'all_75_eigenvalues_gap': 8.356374314849107e-13, 'swing': ['-1.6504+5.8900j', '-1.4084+5.7879j', '-1.1416+5.7909j', '-0.8069+6.6883j', '-0.6381+3.8777j'], 'passed': True}
+design: solve 27/27 | voltage 0.9831 (bus 32, D01) to 1.0654 (bus 26, D06) | largest flow 1087.6 MVA on 6-5 (D25)
+   above MATPOWER ratings: 10 points, worst 117.4 % on 16-17 (D21) | outside reactive limits (data file): 0 points | (MATPOWER limits): 27 points
+   least damped 9.138 % at 1.0709 Hz (D09), range to 12.243 % | slowest real part -0.07016 (D27) | safety limits met 27/27 | exciter output at rest 1.107 to 4.318 | short-circuit ratio bus 6 from 5.17, bus 16 from 6.45, both plants counted from 3.89, weighted without loads from 2.53
+   generator factor 0.4978 to 1.1008, largest generator 1100.3 MW | bus 29 reactive supply -113.6 to 31.2 Mvar | plant current up to 0.978 | largest start residual 4e-12 (PASS, limit 1e-9)
+test: solve 30/30 | voltage 0.9831 (bus 32, T01) to 1.0649 (bus 26, T10) | largest flow 988.2 MVA on 6-5 (T04)
+   above MATPOWER ratings: 4 points, worst 112.6 % on 16-17 (T19) | outside reactive limits (data file): 0 points | (MATPOWER limits): 30 points
+   least damped 9.683 % at 1.0693 Hz (T09), range to 11.89 % | slowest real part -0.07169 (T06) | safety limits met 30/30 | exciter output at rest 1.118 to 3.864 | short-circuit ratio bus 6 from 5.18, bus 16 from 6.46, both plants counted from 3.89, weighted without loads from 2.58
+   generator factor 0.57 to 0.972, largest generator 971.5 MW | bus 29 reactive supply -101.5 to -20.7 Mvar | plant current up to 0.9369 | largest start residual 4e-12 (PASS, limit 1e-9)
+side: solve 16/16 | voltage 0.9598 (bus 35, S16) to 1.0589 (bus 2, S09) | largest flow 1065.6 MVA on 6-5 (S04)
+   above MATPOWER ratings: 5 points, worst 116.9 % on 4-5 (S04) | outside reactive limits (data file): 0 points | (MATPOWER limits): 16 points
+   least damped 11.334 % at 1.0656 Hz (S09), range to 12.616 % | slowest real part -0.07777 (S06) | safety limits met 16/16 | exciter output at rest 1.141 to 4.255 | short-circuit ratio bus 6 from 4.98, bus 16 from 4.82, both plants counted from 3.45, weighted without loads from 1.97
+   generator factor 0.7087 to 1.045, largest generator 1044.5 MW | bus 29 reactive supply -69.0 to 54.0 Mvar | plant current up to 0.9531 | largest start residual 4e-12 (PASS, limit 1e-9)
+check 2, very fast converter against constant power: {'same_number': True, 'worst_relative_gap': {'0.001': 0.00016610842057174848, '0.0001': 1.6590000693024643e-05, '1e-05': 1.658788931369955e-06}, 'fast_plants_stable': True, 'gap_with_real_time_constants': 0.0033879604757220986, 'least_damping_change_points': 0.005928810527815187, 'passed': True}
+design, voltage control: solve 27/27 | voltage 0.9831 (bus 32, D01) to 1.0643 (bus 25, D01) | largest flow 1087.6 MVA on 6-5 (D25)
+   above MATPOWER ratings: 10 points, worst 117.6 % on 16-17 (D21) | outside reactive limits (data file): 0 points | (MATPOWER limits): 27 points
+   least damped 9.298 % at 1.0715 Hz (D09), range to 12.243 % | slowest real part -0.07717 (D19) | safety limits met 27/27 | exciter output at rest 1.118 to 4.318 | short-circuit ratio bus 6 from 5.16, bus 16 from 6.45, both plants counted from 3.88, weighted without loads from 2.53
+   generator factor 0.4978 to 1.1008, largest generator 1100.3 MW | bus 29 reactive supply -101.9 to 31.2 Mvar | plant current up to 0.9784 | largest start residual 4e-12 (PASS, limit 1e-9)
+    {'points_at_current_limit': 0, 'damping_change_min': 0.0, 'damping_change_max': 0.30900000000000105, 'other_integral_gains': {'4': {'least_damping_min': 9.085, 'slowest': -0.07717, 'safety': 27}, '400': {'least_damping_min': 9.215, 'slowest': -0.07717, 'safety': 27}}}
+test, voltage control: solve 30/30 | voltage 0.9831 (bus 32, T01) to 1.064 (bus 25, T22) | largest flow 987.8 MVA on 6-5 (T04)
+   above MATPOWER ratings: 5 points, worst 112.8 % on 16-17 (T19) | outside reactive limits (data file): 0 points | (MATPOWER limits): 30 points
+   least damped 9.869 % at 1.0699 Hz (T09), range to 12.155 % | slowest real part -0.12774 (T06) | safety limits met 30/30 | exciter output at rest 1.131 to 3.874 | short-circuit ratio bus 6 from 5.17, bus 16 from 6.45, both plants counted from 3.89, weighted without loads from 2.54
+   generator factor 0.57 to 0.972, largest generator 971.5 MW | bus 29 reactive supply -93.1 to -16.2 Mvar | plant current up to 0.9537 | largest start residual 4e-12 (PASS, limit 1e-9)
+    {'points_at_current_limit': 0, 'damping_change_min': 0.18599999999999994, 'damping_change_max': 0.30799999999999983, 'other_integral_gains': {'4': {'least_damping_min': 9.624, 'slowest': -0.17584, 'safety': 30}, '400': {'least_damping_min': 9.776, 'slowest': -0.12563, 'safety': 30}}}
+side, voltage control: solve 16/16 | voltage 0.9831 (bus 32, S03) to 1.0602 (bus 25, S28) | largest flow 1065.9 MVA on 6-5 (S04)
+   above MATPOWER ratings: 5 points, worst 116.8 % on 4-5 (S04) | outside reactive limits (data file): 0 points | (MATPOWER limits): 16 points
+   least damped 11.861 % at 1.0594 Hz (S09), range to 13.341 % | slowest real part -0.1439 (S06) | safety limits met 16/16 | exciter output at rest 1.136 to 4.128 | short-circuit ratio bus 6 from 5.03, bus 16 from 4.97, both plants counted from 3.54, weighted without loads from 2.05
+   generator factor 0.7087 to 1.0447, largest generator 1044.1 MW | bus 29 reactive supply -75.2 to 20.7 Mvar | plant current up to 0.9484 | largest start residual 4e-12 (PASS, limit 1e-9)
+    {'points_at_current_limit': 0, 'damping_change_min': 0.527000000000001, 'damping_change_max': 0.8609999999999989, 'other_integral_gains': {'4': {'least_damping_min': 11.453, 'slowest': -0.1963, 'safety': 16}, '400': {'least_damping_min': 11.391, 'slowest': -0.14149, 'safety': 16}}}
+forced current limit: {'solves': True, 'wanted_voltage': 1.2, 'voltage': [1.1345369716553333, 1.1407951134888341], 'current': [1.1000000092036912, 1.1000000064910223], 'control': ['Q', 'Q'], 'residual': 4.411286151177289e-12, 'passed': True}
+test points with a plant below 25 %: 13 | side case points: 16

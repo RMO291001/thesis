@@ -1,0 +1,826 @@
+{
+ "rows": [
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, T09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (a) lag, S09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1160 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1140 s, after - / 1.1140 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, T09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1160 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1660 s, after - / 1.1660 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "only the default changed, (b) true average, S09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1140 s, after - / 1.1140 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "default only"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, T09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (a) lag, S09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 Q loss400",
+   "value": "largest gap 2.8e-08 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 2.838398471816106e-08,
+   "gap_before_trip": 2.838398471816106e-08,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 Q loss6",
+   "value": "largest gap 2.0e-07 (Efd bus 34); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 1.9539817364133683e-07,
+   "gap_before_trip": 1.9539817364133683e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 Q dip16",
+   "value": "largest gap 7.7e-08 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 7.675219504399422e-08,
+   "gap_before_trip": 7.675219504399422e-08,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 Q short16",
+   "value": "largest gap 3.2e-06 (Efd bus 33); trips before - / 1.1160 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 3.1970988625396046e-06,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 Q loss400",
+   "value": "largest gap 1.1e-07 (Efd bus 34); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 1.1266148769450979e-07,
+   "gap_before_trip": 1.1266148769450979e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 Q loss6",
+   "value": "largest gap 8.4e-07 (Efd bus 34); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 8.391657506656713e-07,
+   "gap_before_trip": 8.391657506656713e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 Q dip16",
+   "value": "largest gap 6.5e-08 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 6.468520741265138e-08,
+   "gap_before_trip": 6.468520741265138e-08,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 Q short16",
+   "value": "largest gap 2.1e-01 (Efd bus 33); trips before - / 1.1140 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 0.2124536734564233,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 V loss400",
+   "value": "largest gap 8.9e-08 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 8.859979461206535e-08,
+   "gap_before_trip": 8.859979461206535e-08,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 V loss6",
+   "value": "largest gap 3.3e-07 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 3.337171052830712e-07,
+   "gap_before_trip": 3.337171052830712e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 V dip16",
+   "value": "largest gap 7.4e-07 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 7.4243042386124e-07,
+   "gap_before_trip": 7.4243042386124e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, T09 V short16",
+   "value": "largest gap 5.9e-07 (Efd bus 33); trips before - / 1.1160 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 5.897805959720337e-07,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 V loss400",
+   "value": "largest gap 1.4e-07 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 1.4162413841667387e-07,
+   "gap_before_trip": 1.4162413841667387e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 V loss6",
+   "value": "largest gap 5.4e-07 (Efd bus 33); trips before - / -, after - / -",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 5.371793951880477e-07,
+   "gap_before_trip": 5.371793951880477e-07,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 V dip16",
+   "value": "largest gap 8.5e-01 (pll_int plant 16); trips before - / 1.1660 s, after - / 1.1680 s; until the first trip 0.0e+00",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 0.8547071321632891,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, all eight runs in one batch, S09 V short16",
+   "value": "largest gap 1.3e-06 (Efd bus 34); trips before - / 1.1140 s, after - / 1.1140 s; until the first trip 0.0e+00",
+   "mark": "reported (first way of running, misses 1e-9)",
+   "passed": null,
+   "gap": 1.314919402695125e-06,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 Q short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1160 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 Q loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 Q loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 Q dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 Q short16",
+   "value": "largest gap 2.1e-01 (Efd bus 33); trips before - / 1.1140 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": false,
+   "gap": 0.21245402815490455,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 V dip16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, T09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1160 s, after - / 1.1160 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 V loss400",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 V loss6",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / -, after - / -",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 V dip16",
+   "value": "largest gap 8.5e-01 (pll_int plant 16); trips before - / 1.1660 s, after - / 1.1680 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": false,
+   "gap": 0.8547073189198495,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  },
+  {
+   "check": "W1",
+   "case": "final code, (b) true average, each run alone, S09 V short16",
+   "value": "largest gap 0.0e+00 (angle bus 30); trips before - / 1.1140 s, after - / 1.1140 s; until the first trip 0.0e+00",
+   "mark": "1e-9",
+   "passed": true,
+   "gap": 0.0,
+   "gap_before_trip": 0.0,
+   "stage": "final"
+  }
+ ],
+ "made": "2026-12-30 08:27:24",
+ "code": {
+  "grid_v1/andes_check.py": "44f9435137ba31511098784766ef6768f346f34ec8c4d335fef949848abdfc9c",
+  "grid_v1/andes_data.py": "cf455a5b15a2c373c92f7ec076d46555952d840d381ddb5320692191360de112",
+  "grid_v1/check_simulink.py": "ec869c60ef744a09d88f2b015ed59c0a6a524fc0269c233635abb2e931ea58e8",
+  "grid_v1/export_data.py": "34bef581fdb4b2faa0352998c14d959ac35849a6a0c00dea6efc43cdd740333b",
+  "grid_v1/gridv1.py": "24f383b909c367d622a2bb4b2a2fa6b0837d7ac5723f0c306a8f7027ba5488bc",
+  "grid_v1/paths.py": "8fa984b98797561221deb42a5636d394d73d716610fac722963cfda811844831",
+  "grid_v1/plots.py": "7a99448887b41b94c616724a70e251e120e0df463f745cda96f18dad9baa3775",
+  "grid_v1/report.py": "7fae99fc40965a874952effe1cb4da9f9424b2b06f1e043d4453f7736246ba28",
+  "grid_v1/run_checks.py": "ee006208835c8e08db2cc877da32ebc027e0e4671cf5b0ff585b5fdd2edba1c7",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "3b254e607d4498aa1fb8c9d11bfe89ae9eb7fcd74a1be182b64bfd0bfa8c80d0",
+  "model/wc_checks.m": "ed445f02cbd1d391df6d3f438d064490346c145a909cd2fbca64fc13288f3733",
+  "model/wc_run.m": "9bd689680fd9fbb447abd60c6e6c8f080929daf5f1594d003e9cfbd8bf929a76",
+  "model/wc_update.m": "8979e50db47ccc4d2ed0928eaa9aec25afb6969e88f8a53617c6470ba11238dd",
+  "model/wc_data.json": "88d6ea77b5572ad2f65bf6abb5b0a69cf20e958f73b516d89e8620f6fe431898",
+  "model/thesis_wc.slx": "2804f784a26e3426b42d8563658ff07abd314aa142649b0b8c398a54117330fc"
+ }
+}

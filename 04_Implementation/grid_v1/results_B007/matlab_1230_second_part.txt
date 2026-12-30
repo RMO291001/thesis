@@ -1,0 +1,3 @@
+thesis setup ok, cache C:\Users\ribbi\thesis-matlab-cache
+T09_Q_pulse16: 2261 steps, 56 s, reached 20.00 s; frequency 59.9959 to 60.0000, end 59.9979 Hz 
+S09_V_shallow: 8285 steps, 231 s, reached 60.00 s; frequency 58.9222 to 60.0186, end 59.2532 Hz 

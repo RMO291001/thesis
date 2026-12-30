@@ -1,0 +1,27 @@
+random gains: A11 rule, noise 0.01, seed 0 | penalty weight 10000 | deltas (0.1, 0.03, 0.01, 0.003, 0.001, 0.0003)
+  variant D, swing modes | start K = 0: after stage 1 -4.7912, after stage 2 -4.7912
+  variant D, swing modes | start clipped LQR: after stage 1 -3.3218, after stage 2 -3.3218
+  variant D, swing modes | start random 1: after stage 1 -4.9044, after stage 2 -4.6997
+  variant D, swing modes | start random 2: after stage 1 -4.5887, after stage 2 -4.5887
+  variant D, swing modes | start random 3: after stage 1 -5.8616, after stage 2 -5.8616
+  variant D, swing modes | start random 4: after stage 1 -6.5048, after stage 2 -6.5048
+  variant D, swing modes | start random 5: after stage 1 -4.2767, after stage 2 -4.2767
+  variant D, swing modes | start random 6: after stage 1 -4.2433, after stage 2 -4.2433
+  variant D, swing modes | start random 7: after stage 1 -5.0169, after stage 2 -5.0169
+  variant D, swing modes | start random 8: after stage 1 -5.0385, after stage 2 -5.0385
+  variant D, swing modes | start random 9: after stage 1 -6.0629, after stage 2 -6.0629
+  variant D, swing modes | start random 10: after stage 1 -5.3191, after stage 2 -5.3191
+  variant D, swing modes | start random 11: after stage 1 -4.8899, after stage 2 -4.8899
+  variant D, swing modes | start random 12: after stage 1 -5.0248, after stage 2 -4.8652
+  variant D, swing modes | start random 13: after stage 1 -5.5168, after stage 2 -5.5044
+  variant D, swing modes | start random 14: after stage 1 -5.0475, after stage 2 -5.0473
+  variant D, swing modes | start random 15: after stage 1 -3.9071, after stage 2 -3.9071
+  variant D, swing modes | start random 16: after stage 1 -3.6737, after stage 2 -3.6737
+  variant D, swing modes | start random 17: after stage 1 -4.7181, after stage 2 -4.7181
+  variant D, swing modes | start random 18: after stage 1 -5.2945, after stage 2 -5.0588
+  variant D, swing modes | start random 19: after stage 1 -4.5271, after stage 2 -4.5271
+  variant D, swing modes | start random 20: after stage 1 -4.3398, after stage 2 -4.3121
+  variant D, swing modes | start best of 1000 random (no. 355): after stage 1 -5.0169, after stage 2 -4.7568
+variant D, swing modes: best reward -3.3218 (from start clipped LQR) | K = 0: -10.0000 | clipped LQR: -4.3574 | best of 1000 random: -9.1880 | search finished by the T0.2 condition: True
+    reward evaluations 9947 | 54 s | entries at a limit 26 of 375 | largest real part -3.10e-07 | smallest swing damping ratio 0.2862 (K = 0: 0.1136)
+saved t0_search_D.mat

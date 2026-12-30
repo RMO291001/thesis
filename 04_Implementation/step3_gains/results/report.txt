@@ -1,0 +1,61 @@
+MAIN RESULT, full output range (formula, small disturbances)
+  points kept 30/30, left out []
+  room: average 0.06 %, largest 0.17 % (T09), smallest 0.01 %
+  left by scheduling: average 0.07 %, largest 2.06 % (T09), smallest 0.00 %
+  average cost, PSS alone = 1: PSS alone 1.0000, nominal gain 0.6541, one gain 0.6506, scheduled gain 0.6507, best gain per point 0.6502, full-state LQR (ceiling) 0.5917
+  not safe at: PSS alone: none, nominal gain: ['T03', 'T04', 'T05', 'T06', 'T07', 'T08', 'T09', 'T10', 'T11', 'T12', 'T13', 'T14', 'T15', 'T16', 'T17', 'T18', 'T20', 'T21', 'T22', 'T23', 'T26', 'T27', 'T28', 'T29'], one gain: none, scheduled gain: none, best gain per point: none | scheduled gain safe at cell centres: 8/8
+  order by average cost (an unstable controller ranks last): PSS alone < nominal gain; PSS alone > one gain; PSS alone > scheduled gain; PSS alone > best gain per point; nominal gain > one gain; nominal gain > scheduled gain; nominal gain > best gain per point; one gain = scheduled gain; one gain = best gain per point; scheduled gain = best gain per point
+  order if an unstable controller is averaged over the points where it is stable: PSS alone > nominal gain; PSS alone > one gain; PSS alone > scheduled gain; PSS alone > best gain per point; nominal gain = one gain; nominal gain = scheduled gain; nominal gain = best gain per point; one gain = scheduled gain; one gain = best gain per point; scheduled gain = best gain per point
+  on the 17 points where every controller is stable, average cost against the one gain: nominal gain +0.76 %, one gain +0.00 %, scheduled gain -0.07 %, best gain per point -0.07 %
+
+OUTPUT RANGES (room against range)
+  range     0 %: room average 0.02 %, largest 0.06 % | left by scheduling 0.00 % | cost one gain 0.6537, best per point 0.6535 | kept 30/30 | one gain unsafe at 0, scheduled unsafe at 0
+  range    10 %: room average 0.02 %, largest 0.06 % | left by scheduling 0.00 % | cost one gain 0.6536, best per point 0.6534 | kept 30/30 | one gain unsafe at 0, scheduled unsafe at 0
+  range    25 %: room average 0.03 %, largest 0.06 % | left by scheduling 0.00 % | cost one gain 0.6534, best per point 0.6532 | kept 30/30 | one gain unsafe at 0, scheduled unsafe at 0
+  range    50 %: room average 0.03 %, largest 0.07 % | left by scheduling 0.00 % | cost one gain 0.6528, best per point 0.6525 | kept 30/30 | one gain unsafe at 0, scheduled unsafe at 0
+  range   100 %: room average 0.06 %, largest 0.17 % | left by scheduling 0.07 % | cost one gain 0.6506, best per point 0.6502 | kept 30/30 | one gain unsafe at 0, scheduled unsafe at 0
+
+SIDE CASE (buses 35 and 36 off)
+  points kept 16/16 | gains found again: room average 0.07 %, largest 0.16 % | left by scheduling 1.15 %
+  average cost, PSS alone = 1: best 0.5878, best (main, unchanged) 0.6950, nominal (main, unchanged) 0.6425, one 0.5882, one (main, unchanged) 0.6747, pss 1.0000, scheduled 0.5947, scheduled (main, unchanged) 0.6945
+  not safe: nominal (main, unchanged): ['S09'], scheduled: ['S14'], scheduled (main, unchanged): ['S09']
+
+FOUND GAINS AT THE TEST POINTS WITH VOLTAGE CONTROL (no new search, reported only)
+  average cost over the points where the gain is stable, PSS alone = 1: pss 1.0000
+  unstable at: nominal: 30 points, one: 30 points, scheduled: 30 points, best: 30 points | not safe at: nominal: 30 points, one: 30 points, scheduled: 30 points, best: 30 points
+
+SEARCHES
+  298 searches, 2124335 cost evaluations | gap between the two lowest results: median 0.0000 %, largest 0.0339 % (test (0.5, 29)) | above 0.1 %: 0 | above 1 %: none
+  without a second safe result: none | needed the safety penalty: 5 | unsafe result: none | at a gain limit: none (largest entry 1.973, limit 3) | design points without a solution: none | most restarts 2 | rounds of design points: [{'round': 1, 'improved': 0, 'sets_again': []}]
+
+CHECK WITH EXCITER LIMITS (time runs through thesis_compare; 20 s; 10 starts of seed 7411)
+  free          0.05 Hz: cost, PSS alone = 1: nominal gain 0.6348, one gain 0.6334, scheduled gain 0.6332, best gain per point 0.6328 | room average 0.10 %, largest 0.22 %, smallest -0.00 % | left by scheduling 0.05 %
+        order reversed against the main result: ['PSS alone / nominal gain'] | equal in one, ordered in the other (reported only): ['nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point'] | room crosses 4 % or 6 %: no
+        if an unstable controller is averaged over its stable points: reversed: none | equal in one, ordered in the other: none
+        by start (average over the points), cost against the PSS alone, lowest to highest: nominal gain 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts), one gain 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts), scheduled gain 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts), best gain per point 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts)
+  free           0.2 Hz: cost, PSS alone = 1: nominal gain 0.6348, one gain 0.6334, scheduled gain 0.6332, best gain per point 0.6328 | room average 0.10 %, largest 0.22 %, smallest -0.00 % | left by scheduling 0.05 %
+        order reversed against the main result: ['PSS alone / nominal gain'] | equal in one, ordered in the other (reported only): ['nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point'] | room crosses 4 % or 6 %: no
+        if an unstable controller is averaged over its stable points: reversed: none | equal in one, ordered in the other: none
+        by start (average over the points), cost against the PSS alone, lowest to highest: nominal gain 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts), one gain 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts), scheduled gain 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts), best gain per point 0.53 to 0.78 (better than the PSS alone in 10 of 10 starts)
+  limits acting 0.05 Hz: cost, PSS alone = 1: nominal gain 0.6249, one gain 0.6231, scheduled gain 0.6247, best gain per point 0.6233 | room average -0.03 %, largest 0.72 %, smallest -0.73 % | left by scheduling 0.21 %
+        order reversed against the main result: ['PSS alone / nominal gain'] | equal in one, ordered in the other (reported only): ['nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point'] | room crosses 4 % or 6 %: no
+        if an unstable controller is averaged over its stable points: reversed: none | equal in one, ordered in the other: none
+        by start (average over the points), cost against the PSS alone, lowest to highest: nominal gain 0.47 to 0.72 (better than the PSS alone in 10 of 10 starts), one gain 0.46 to 0.72 (better than the PSS alone in 10 of 10 starts), scheduled gain 0.47 to 0.72 (better than the PSS alone in 10 of 10 starts), best gain per point 0.46 to 0.72 (better than the PSS alone in 10 of 10 starts)
+  limits acting  0.2 Hz: cost, PSS alone = 1: nominal gain 0.9634, one gain 0.9939, scheduled gain 1.0005, best gain per point 0.9960 | room average -0.22 %, largest 3.96 %, smallest -6.26 % | left by scheduling 0.42 %
+        order reversed against the main result: ['PSS alone / nominal gain', 'nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point'] | equal in one, ordered in the other (reported only): ['PSS alone / one gain', 'PSS alone / scheduled gain', 'PSS alone / best gain per point'] | room crosses 4 % or 6 %: no
+        if an unstable controller is averaged over its stable points: reversed: none | equal in one, ordered in the other: ['PSS alone / one gain', 'PSS alone / scheduled gain', 'PSS alone / best gain per point', 'nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point']
+        by start (average over the points), cost against the PSS alone, lowest to highest: nominal gain 0.68 to 1.52 (better than the PSS alone in 8 of 10 starts), one gain 0.70 to 1.52 (better than the PSS alone in 8 of 10 starts), scheduled gain 0.70 to 1.54 (better than the PSS alone in 8 of 10 starts), best gain per point 0.70 to 1.53 (better than the PSS alone in 8 of 10 starts)
+
+NONLINEAR EQUATIONS WITH LIMITS (reported only; first 3 starts)
+  T30 0.05 Hz: starts finished 3/3 | cost, PSS alone = 1, nonlinear: nominal gain 0.5901, one gain 0.5868, scheduled gain 0.5897, best gain per point 0.5898 | linear with limits, same starts: 0.5915, 0.5878, 0.5909, 0.5911 | room -0.51 % (linear -0.55 %) | PSS-alone cost, nonlinear / linear: 0.994
+  T30  0.2 Hz: starts finished 3/3 | cost, PSS alone = 1, nonlinear: nominal gain 0.7842, one gain 0.8327, scheduled gain 0.7890, best gain per point 0.7885 | linear with limits, same starts: 0.7828, 0.8253, 0.7869, 0.7864 | room 5.31 % (linear 4.71 %) | PSS-alone cost, nonlinear / linear: 0.983
+  T12 0.05 Hz: starts finished 3/3 | cost, PSS alone = 1, nonlinear: nominal gain 0.5964, one gain 0.5829, scheduled gain 0.5823, best gain per point 0.5827 | linear with limits, same starts: 0.6007, 0.5849, 0.5842, 0.5847 | room 0.03 % (linear 0.03 %) | PSS-alone cost, nonlinear / linear: 0.993
+  T12  0.2 Hz: starts finished 3/3 | cost, PSS alone = 1, nonlinear: nominal gain 0.7851, one gain 0.8218, scheduled gain 0.8279, best gain per point 0.8271 | linear with limits, same starts: 0.7904, 0.8215, 0.8265, 0.8256 | room -0.64 % (linear -0.50 %) | PSS-alone cost, nonlinear / linear: 0.979
+  T09 0.05 Hz: starts finished 3/3 | cost, PSS alone = 1, nonlinear: nominal gain 0.5909, one gain 0.5760, scheduled gain 0.5769, best gain per point 0.5693 | linear with limits, same starts: 0.5953, 0.5781, 0.5782, 0.5713 | room 1.15 % (linear 1.17 %) | PSS-alone cost, nonlinear / linear: 0.993
+  T09  0.2 Hz: starts finished 3/3 | cost, PSS alone = 1, nonlinear: nominal gain 0.7819, one gain 0.8116, scheduled gain 0.8641, best gain per point 0.8739 | linear with limits, same starts: 0.7916, 0.8168, 0.8636, 0.8718 | room -7.68 % (linear -6.73 %) | PSS-alone cost, nonlinear / linear: 0.980
+
+TABLE ROW THAT APPLIES (an unstable controller ranks last; a pair equal in one result and ordered in the other is not counted): Stop and ask (first row): with exciter limits at 0.05 Hz the order of controllers changes: ['PSS alone / nominal gain']; with exciter limits at 0.2 Hz the order of controllers changes: ['PSS alone / nominal gain', 'nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point']
+
+OTHER READINGS (the plan does not settle them)
+  an unstable controller averaged over the points where it is stable; equal/ordered pairs not counted: No-go
+  the same, and a pair equal in one result and ordered in the other counts as a change: Stop and ask (first row): with exciter limits at 0.2 Hz: reversed none, equal in one and ordered in the other ['PSS alone / one gain', 'PSS alone / scheduled gain', 'PSS alone / best gain per point', 'nominal gain / one gain', 'nominal gain / scheduled gain', 'nominal gain / best gain per point']

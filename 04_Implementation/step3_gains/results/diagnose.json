@@ -1,0 +1,160 @@
+{
+ "voltage_control": {
+  "PSS alone": {
+   "largest_real_part": [
+    -0.14553739884815908,
+    -0.12774030517351675
+   ],
+   "unstable_eigenvalues": [
+    0
+   ],
+   "imaginary_part_max": 0.0
+  },
+  "nominal gain": {
+   "largest_real_part": [
+    0.21247297688498742,
+    0.29589700407811736
+   ],
+   "unstable_eigenvalues": [
+    1,
+    2
+   ],
+   "imaginary_part_max": 0.0
+  },
+  "one gain": {
+   "largest_real_part": [
+    0.14261474970490967,
+    0.21746048547311492
+   ],
+   "unstable_eigenvalues": [
+    1
+   ],
+   "imaginary_part_max": 0.0
+  },
+  "scheduled gain": {
+   "largest_real_part": [
+    0.037662848916307286,
+    0.23206744755501213
+   ],
+   "unstable_eigenvalues": [
+    1
+   ],
+   "imaginary_part_max": 0.0
+  },
+  "best gain per point": {
+   "largest_real_part": [
+    0.15337874875235552,
+    0.23183475236054957
+   ],
+   "unstable_eigenvalues": [
+    1
+   ],
+   "imaginary_part_max": 0.0
+  },
+  "T30 states": [
+   [
+    "angle bus 31",
+    0.362
+   ],
+   [
+    "angle bus 32",
+    0.153
+   ],
+   [
+    "Eqp bus 31",
+    0.054
+   ]
+  ],
+  "T12 states": [
+   [
+    "angle bus 31",
+    0.38
+   ],
+   [
+    "angle bus 32",
+    0.144
+   ],
+   [
+    "Eqp bus 31",
+    0.058
+   ]
+  ],
+  "T09 states": [
+   [
+    "angle bus 31",
+    0.382
+   ],
+   [
+    "angle bus 32",
+    0.132
+   ],
+   [
+    "Edp bus 31",
+    0.072
+   ]
+  ],
+  "integral gain 4": {
+   "pss_alone": [
+    -0.18706993618956902,
+    -0.1758375292902735
+   ],
+   "one_gain": [
+    0.10162774578783426,
+    0.1601667144252057
+   ]
+  },
+  "integral gain 400": {
+   "pss_alone": [
+    -0.14287748308141787,
+    -0.12563044149028796
+   ],
+   "one_gain": [
+    0.1496532328551649,
+    0.22749158659025837
+   ]
+  }
+ },
+ "speed only, voltage control": {
+  "largest_real_part": [
+   -0.23076574825545274,
+   -0.2167996328563054
+  ],
+  "damping_min": 0.20436497687436717,
+  "cost_avg": 0.6816665470490793
+ },
+ "speed only, main case": {
+  "largest_real_part": [
+   -0.22215348155055636,
+   -0.21723586342709522
+  ],
+  "damping_min": 0.21722163551177354,
+  "cost_avg": 0.6794545383337921
+ },
+ "one gain, main case, cost_avg": 0.6506312857590877,
+ "half_step": {
+  "0.05 Hz": {
+   "run_change": [
+    -0.000654276205457105,
+    0.005339413750819366
+   ],
+   "relative_cost_change": {
+    "nominal gain": 0.00016777771983955692,
+    "one gain": 0.00019839728766446463,
+    "scheduled gain": 0.00021937598283483517,
+    "best gain per point": 0.00019678856083982232
+   }
+  },
+  "0.2 Hz": {
+   "run_change": [
+    0.001468894804580012,
+    0.010984322597954899
+   ],
+   "relative_cost_change": {
+    "nominal gain": -0.001526937779213533,
+    "one gain": -0.0016458585076013499,
+    "scheduled gain": -0.0017759898942844021,
+    "best gain per point": -0.001693029702775739
+   }
+  }
+ }
+}

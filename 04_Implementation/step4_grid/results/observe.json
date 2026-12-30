@@ -1,0 +1,200 @@
+{
+ "buses off: ()": {
+  "points": 300,
+  "no_solution": 0,
+  "start_above_0_95_pct": 0.0,
+  "start_above_1_05_pct": 0.0,
+  "highest_start": 0.8695056080072014
+ },
+ "buses off: (35, 36)": {
+  "points": 300,
+  "no_solution": 0,
+  "start_above_0_95_pct": 19.666666666666664,
+  "start_above_1_05_pct": 1.6666666666666667,
+  "highest_start": 1.0839705553963999
+ },
+ "events": [
+  {
+   "run": "T09 Q a",
+   "highest_V16_after_1_15": 1.0537428855895996,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.04,
+    "bus 32": 0.03
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "T09 V a",
+   "highest_V16_after_1_15": 1.046855092048645,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 30": 0.01,
+    "bus 31": 0.05,
+    "bus 32": 0.04
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "S09 Q a",
+   "highest_V16_after_1_15": 1.0373973846435547,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.04,
+    "bus 32": 0.02
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "S09 V a",
+   "highest_V16_after_1_15": 1.0462788343429565,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.04,
+    "bus 32": 0.03
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "T09 Q b",
+   "highest_V16_after_1_15": 1.055896282196045,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.02,
+    "bus 32": 0.01
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "T09 V b",
+   "highest_V16_after_1_15": 1.0450166463851929,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.02,
+    "bus 32": 0.01
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "S09 Q b",
+   "highest_V16_after_1_15": 1.0391422510147095,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.02,
+    "bus 32": 0.01
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "S09 V b",
+   "highest_V16_after_1_15": 1.0446574687957764,
+   "seconds_V16_above_1_1": 0.0,
+   "seconds_at_lower_limit": {
+    "bus 31": 0.02,
+    "bus 32": 0.01
+   },
+   "seconds_at_upper_limit": {}
+  },
+  {
+   "run": "T09 Q c",
+   "highest_V16_after_1_15": 1.2023757696151733,
+   "seconds_V16_above_1_1": 0.05,
+   "seconds_at_lower_limit": {
+    "bus 30": 0.02,
+    "bus 31": 0.04,
+    "bus 32": 0.05,
+    "bus 33": 0.04,
+    "bus 34": 0.03,
+    "bus 35": 0.05,
+    "bus 36": 0.04,
+    "bus 37": 0.04,
+    "bus 38": 0.05
+   },
+   "seconds_at_upper_limit": {
+    "bus 30": 0.15,
+    "bus 31": 0.15,
+    "bus 32": 0.15,
+    "bus 33": 0.15,
+    "bus 34": 0.15,
+    "bus 35": 0.15,
+    "bus 36": 0.15,
+    "bus 37": 0.15,
+    "bus 38": 0.15
+   }
+  },
+  {
+   "run": "T09 V c",
+   "highest_V16_after_1_15": 1.2003707885742188,
+   "seconds_V16_above_1_1": 0.05,
+   "seconds_at_lower_limit": {
+    "bus 30": 0.02,
+    "bus 31": 0.05,
+    "bus 32": 0.05,
+    "bus 33": 0.05,
+    "bus 34": 0.04,
+    "bus 35": 0.05,
+    "bus 36": 0.05,
+    "bus 37": 0.05,
+    "bus 38": 0.05
+   },
+   "seconds_at_upper_limit": {
+    "bus 30": 0.15,
+    "bus 31": 0.15,
+    "bus 32": 0.15,
+    "bus 33": 0.15,
+    "bus 34": 0.17,
+    "bus 35": 0.15,
+    "bus 36": 0.15,
+    "bus 37": 0.15,
+    "bus 38": 0.15
+   }
+  },
+  {
+   "run": "S09 Q c",
+   "highest_V16_after_1_15": 1.1927510499954224,
+   "seconds_V16_above_1_1": 0.05,
+   "seconds_at_lower_limit": {
+    "bus 30": 0.02,
+    "bus 31": 0.05,
+    "bus 32": 0.05,
+    "bus 33": 0.05,
+    "bus 34": 0.03,
+    "bus 37": 0.04,
+    "bus 38": 0.04
+   },
+   "seconds_at_upper_limit": {
+    "bus 30": 0.15,
+    "bus 31": 0.15,
+    "bus 32": 0.15,
+    "bus 33": 0.15,
+    "bus 34": 0.19,
+    "bus 37": 0.15,
+    "bus 38": 0.15
+   }
+  },
+  {
+   "run": "S09 V c",
+   "highest_V16_after_1_15": 1.2188282012939453,
+   "seconds_V16_above_1_1": 0.06,
+   "seconds_at_lower_limit": {
+    "bus 30": 0.03,
+    "bus 31": 0.06,
+    "bus 32": 0.06,
+    "bus 33": 0.05,
+    "bus 34": 0.04,
+    "bus 37": 0.05,
+    "bus 38": 0.05
+   },
+   "seconds_at_upper_limit": {
+    "bus 30": 0.15,
+    "bus 31": 0.15,
+    "bus 32": 0.15,
+    "bus 33": 0.15,
+    "bus 34": 0.22,
+    "bus 37": 0.15,
+    "bus 38": 0.15
+   }
+  }
+ ],
+ "exciter_range_over_gain": 0.05085
+}

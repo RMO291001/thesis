@@ -1,0 +1,614 @@
+{
+ "rows": [
+  {
+   "check": "V2",
+   "case": "T09_Q",
+   "value": "largest movement 4.5e-09 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "T09_Q",
+    "lowest": 59.99999999720193,
+    "highest": 60.0,
+    "one_speed": 4.499181646320056e-09,
+    "angle": 51.21341002599092,
+    "angle_change": 3.7169386498510615e-07,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.999999998423256,
+    "still_moving": 3.7995707044860235e-12,
+    "Pe_rise": -1.937261109863364e-07,
+    "droop": 1198.0,
+    "opening_of_limit": 0.5106627729934105,
+    "opening_low": 0.14249300801538592,
+    "over": {
+     "field": [
+      1.1184270082201466,
+      2.6557822746853246
+     ],
+     "pss": [
+      -1.6795106258221945e-09,
+      9.831118869466173e-10
+     ],
+     "valve_above_limit": -0.2774542077127363,
+     "valve_low": 0.14249300801538592,
+     "current": 0.9330758555295727
+    },
+    "grid_voltage": [
+     [
+      1.0397896682728272,
+      1.0397896689619794
+     ],
+     [
+      1.0553235679203854,
+      1.055323568842462
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.831939458847046,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "T12_Q",
+   "value": "largest movement 7.3e-09 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "T12_Q",
+    "lowest": 59.99999999556905,
+    "highest": 60.0,
+    "one_speed": 7.3172584273801985e-09,
+    "angle": 55.4538861105972,
+    "angle_change": 6.016884684455242e-07,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999999750493,
+    "still_moving": 1.019732786705412e-11,
+    "Pe_rise": -2.9970155690506317e-07,
+    "droop": 1198.0,
+    "opening_of_limit": 0.6676598693957627,
+    "opening_low": 0.18630076080088467,
+    "over": {
+     "field": [
+      1.1354174516421742,
+      3.1408993263361755
+     ],
+     "pss": [
+      -2.709136981342055e-09,
+      1.6837950116108427e-09
+     ],
+     "valve_above_limit": -0.18843685405260258,
+     "valve_low": 0.18630076080088467,
+     "current": 0.5539061676047181
+    },
+    "grid_voltage": [
+     [
+      1.0383814599613304,
+      1.0383814610978022
+     ],
+     [
+      1.051216492977312,
+      1.0512164944708995
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.831939458847046,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "T30_Q",
+   "value": "largest movement 2.9e-08 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "T30_Q",
+    "lowest": 59.99999998323003,
+    "highest": 60.0,
+    "one_speed": 2.877752665032284e-08,
+    "angle": 63.63785181661537,
+    "angle_change": 2.3955768524076273e-06,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999999041681,
+    "still_moving": 7.477325551809575e-11,
+    "Pe_rise": -1.1048249567990887e-06,
+    "droop": 1198.0,
+    "opening_of_limit": 0.8648793607756984,
+    "opening_low": 0.24133198698810113,
+    "over": {
+     "field": [
+      1.1718968805982435,
+      3.8217147218594363
+     ],
+     "pss": [
+      -1.0115073089244285e-08,
+      6.294498655851169e-09
+     ],
+     "valve_above_limit": -0.076613402440179,
+     "valve_low": 0.24133198698810113,
+     "current": 0.0810424446856313
+    },
+    "grid_voltage": [
+     [
+      1.0337801723476965,
+      1.0337801772027784
+     ],
+     [
+      1.0421151630214749,
+      1.0421151694122408
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.831939458847046,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "S09_Q",
+   "value": "largest movement 9.5e-08 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "S09_Q",
+    "lowest": 59.99999994549837,
+    "highest": 60.0,
+    "one_speed": 9.452879006243396e-08,
+    "angle": 52.93552729457334,
+    "angle_change": 8.048469468130918e-06,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999997261623,
+    "still_moving": 5.7693376452591065e-11,
+    "Pe_rise": -3.148870765246059e-06,
+    "droop": 1038.0,
+    "opening_of_limit": 0.6349853967024253,
+    "opening_low": 0.17718342516253707,
+    "over": {
+     "field": [
+      1.1412092397386706,
+      3.09567653299293
+     ],
+     "pss": [
+      -3.868336459305652e-08,
+      3.056776126365226e-08
+     ],
+     "valve_above_limit": -0.20696328006972492,
+     "valve_low": 0.17718342516253707,
+     "current": 0.9490263284846123
+    },
+    "grid_voltage": [
+     [
+      1.0350575903547066,
+      1.0350576160997356
+     ],
+     [
+      1.037376677795976,
+      1.0373767106723892
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.831939458847046,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "S12_Q",
+   "value": "largest movement 6.4e-07 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "S12_Q",
+    "lowest": 59.999999644452515,
+    "highest": 60.0,
+    "one_speed": 6.44287563228856e-07,
+    "angle": 58.99873312472928,
+    "angle_change": 5.504766764371032e-05,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999982074555,
+    "still_moving": 2.3292813181442324e-10,
+    "Pe_rise": -1.9263463735541553e-05,
+    "droop": 1038.0,
+    "opening_of_limit": 0.8315143863033825,
+    "opening_low": 0.2320219768868204,
+    "over": {
+     "field": [
+      1.176629163280003,
+      3.773017712976765
+     ],
+     "pss": [
+      -2.493676731109146e-07,
+      2.0051053242886222e-07
+     ],
+     "valve_above_limit": -0.09553134296598215,
+     "valve_low": 0.2320219768868204,
+     "current": 0.5669104774688883
+    },
+    "grid_voltage": [
+     [
+      1.0306303212291112,
+      1.0306304939732447
+     ],
+     [
+      1.0262961149124468,
+      1.0262963380094563
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.831939458847046,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "T09_V",
+   "value": "largest movement 4.9e-09 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "T09_V",
+    "lowest": 59.99999999689992,
+    "highest": 60.0,
+    "one_speed": 4.867491066830641e-09,
+    "angle": 50.12320475896292,
+    "angle_change": 3.758761496759927e-07,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999999814818,
+    "still_moving": 1.841001805528662e-12,
+    "Pe_rise": -2.0517307325329526e-07,
+    "droop": 1198.0,
+    "opening_of_limit": 0.5107163141851747,
+    "opening_low": 0.14250794790501695,
+    "over": {
+     "field": [
+      1.1310891210492338,
+      2.7179553890107218
+     ],
+     "pss": [
+      -1.7844990171583004e-09,
+      1.0502255229811448e-09
+     ],
+     "valve_above_limit": -0.27742384985700597,
+     "valve_low": 0.14250794790501695,
+     "current": 0.9577338418973669
+    },
+    "grid_voltage": [
+     [
+      1.0355238953320152,
+      1.035523896238609
+     ],
+     [
+      1.0433604164338675,
+      1.043360417264898
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.768600606918335,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "T12_V",
+   "value": "largest movement 8.1e-09 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "T12_V",
+    "lowest": 59.999999994998525,
+    "highest": 60.0,
+    "one_speed": 8.054117611092738e-09,
+    "angle": 55.42422458158147,
+    "angle_change": 6.17933426599079e-07,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.9999999970448,
+    "still_moving": 3.212312682373623e-12,
+    "Pe_rise": -3.211548632586769e-07,
+    "droop": 1198.0,
+    "opening_of_limit": 0.6677012470870877,
+    "opening_low": 0.186312306642903,
+    "over": {
+     "field": [
+      1.1463998624746516,
+      3.184931564270205
+     ],
+     "pss": [
+      -2.8757918750622915e-09,
+      1.8292518410581571e-09
+     ],
+     "valve_above_limit": -0.1884133929016213,
+     "valve_low": 0.186312306642903,
+     "current": 0.5758180131549332
+    },
+    "grid_voltage": [
+     [
+      1.03349118312893,
+      1.0334911844963364
+     ],
+     [
+      1.0414756505886944,
+      1.0414756520930324
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.768600606918335,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "T30_V",
+   "value": "largest movement 3.0e-08 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "T30_V",
+    "lowest": 59.99999998186633,
+    "highest": 60.0,
+    "one_speed": 3.0256865078574877e-08,
+    "angle": 63.6415012638562,
+    "angle_change": 2.379344199422566e-06,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999998920241,
+    "still_moving": 1.4330924991361935e-11,
+    "Pe_rise": -1.1124337495616032e-06,
+    "droop": 1198.0,
+    "opening_of_limit": 0.864882772940321,
+    "opening_low": 0.24133293910293416,
+    "over": {
+     "field": [
+      1.172730588791345,
+      3.8245863965884253
+     ],
+     "pss": [
+      -1.0191551520199907e-08,
+      6.446340935278507e-09
+     ],
+     "valve_above_limit": -0.076611467742838,
+     "valve_low": 0.24133293910293416,
+     "current": 0.08658491945472108
+    },
+    "grid_voltage": [
+     [
+      1.0333918570901328,
+      1.0333918624791776
+     ],
+     [
+      1.0413835134603266,
+      1.0413835204858097
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.768600606918335,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "S09_V",
+   "value": "largest movement 9.7e-08 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "S09_V",
+    "lowest": 59.99999994079837,
+    "highest": 60.0,
+    "one_speed": 9.670894662903676e-08,
+    "angle": 53.041879704202785,
+    "angle_change": 7.396622844895394e-06,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999996825143,
+    "still_moving": 4.952689574380521e-11,
+    "Pe_rise": -3.0362663394623013e-06,
+    "droop": 1038.0,
+    "opening_of_limit": 0.6349612402228518,
+    "opening_low": 0.17717668464879813,
+    "over": {
+     "field": [
+      1.1358059394251514,
+      3.067593986326321
+     ],
+     "pss": [
+      -3.7464872254402214e-08,
+      3.072979975835578e-08
+     ],
+     "valve_above_limit": -0.20697697679364302,
+     "valve_low": 0.17717668464879813,
+     "current": 0.9415343147904721
+    },
+    "grid_voltage": [
+     [
+      1.0355238780889795,
+      1.0355239099947258
+     ],
+     [
+      1.0433603939528273,
+      1.0433604350382912
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.768600606918335,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  },
+  {
+   "check": "V2",
+   "case": "S12_V",
+   "value": "largest movement 5.9e-07 Hz in 20 s",
+   "mark": "0.001 Hz",
+   "passed": true,
+   "summary": {
+    "run": "S12_V",
+    "lowest": 59.99999965101443,
+    "highest": 60.0,
+    "one_speed": 5.931874675897569e-07,
+    "angle": 58.98851814625326,
+    "angle_change": 4.623964514325493e-05,
+    "out_of_step": null,
+    "trip": [
+     null,
+     null
+    ],
+    "settled": 59.99999981398931,
+    "still_moving": 3.482238550792697e-10,
+    "Pe_rise": -1.65240065005956e-05,
+    "droop": 1038.0,
+    "opening_of_limit": 0.8314342615090029,
+    "opening_low": 0.23199961923012064,
+    "over": {
+     "field": [
+      1.1620710401662073,
+      3.7108260470127536
+     ],
+     "pss": [
+      -2.1461773536091083e-07,
+      1.7681640650241066e-07
+     ],
+     "valve_above_limit": -0.09557677372439538,
+     "valve_low": 0.23199961923012064,
+     "current": 0.5546005026847247
+    },
+    "grid_voltage": [
+     [
+      1.0334910757248816,
+      1.0334912673165928
+     ],
+     [
+      1.0414755132035531,
+      1.0414757599217428
+     ]
+    ],
+    "second_way": 0,
+    "shunt": 0.0,
+    "share_left": [
+     1.0,
+     1.0
+    ],
+    "seconds": 13.768600606918335,
+    "batch": 5,
+    "dt": 0.002,
+    "tend": 20
+   }
+  }
+ ],
+ "made": "2026-12-29 23:22:10",
+ "code": {
+  "grid_v1/andes_check.py": "69406aa84f162510d0d18e2c18ece947f1618c5769beddf0aff50f68bfa95d43",
+  "grid_v1/andes_data.py": "11186a1ad4237ea7aa7dbf52cd4334b6874df508d2de97c40ecd69ea20a65ef3",
+  "grid_v1/check_simulink.py": "c757e5fe6dfd80a304b277655e86f34847cbec5cc1cc03d1db6c2c7b7e881ff5",
+  "grid_v1/export_data.py": "f2a37bc901079468924cfa7fb749bfb939415498395b970c797535ae6dc6079d",
+  "grid_v1/gridv1.py": "64abda3436cdb1c733e9415c4dd1a2cd9723f32a8a0b3276743d9b03734cbbba",
+  "grid_v1/plots.py": "1107ab2b5d1de9d4c8cf4105888f1384b8f67886b1537406a975966efa4f17c5",
+  "grid_v1/report.py": "87df7fee274dad11380e795c84e17149b8e09ac47fa04b050343ac374557b441",
+  "grid_v1/run_checks.py": "6672ffbd75b4ba03df1825e699af9201f4d3a8f2e2e9ae6e9b80a25a37c2f914",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "89f65322f39c3a013cd736ec6fef19e5fb1176960be0257668759a0f99939cc6",
+  "model/wc_checks.m": "abec5aed159bdc3bf934c9929e6c47c23a054fdc15d92b23a95cab3f4b3049ce",
+  "model/wc_run.m": "196b93c1391b8ffb41f204cedc246754bbbb14e1b23cd0eb2f5f588f41e92534",
+  "model/wc_data.json": "e8c3a05acc24fdd3e3c4eddb3710a83e048cdff95b9a8bd036ed1eba0d74698c",
+  "model/thesis_wc.slx": "674e83ca2ab17f6404b5def7963faf2fe3dc2255fd7a258ada50e86724ba83fb"
+ }
+}

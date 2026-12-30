@@ -1,0 +1,10 @@
+96   reported 400 MW loss, all generators, 48 points       lowest 59.628 Hz (R67), median 59.644; below 59.5 Hz: 0; out of step: 0; plant trips: 0; largest angle change 10.8 deg (R13), median 10.3  [reported; stop and ask if a loss falls below 59.5 Hz or a generator loses synchronism]
+96   reported 400 MW loss, 35 and 36 off, 48 points        lowest 59.575 Hz (R04), median 59.594; below 59.5 Hz: 0; out of step: 0; plant trips: 0; largest angle change 12.8 deg (R06), median 10.4  [reported; stop and ask if a loss falls below 59.5 Hz or a generator loses synchronism]
+96   reported short circuit, all generators, 48 points     lowest 60.000 Hz (R51), median 60.000; below 59.5 Hz: 0; out of step: 0; plant trips: 0; largest angle change 55.5 deg (R93), median 40.8  [reported; stop and ask if a loss falls below 59.5 Hz or a generator loses synchronism]
+96   reported short circuit, 35 and 36 off, 48 points      lowest 60.000 Hz (R78), median 60.000; below 59.5 Hz: 0; out of step: 0; plant trips: 0; largest angle change 44.8 deg (R02), median 28.8  [reported; stop and ask if a loss falls below 59.5 Hz or a generator loses synchronism]
+96   reported points that cannot start                     0: none  [reported]
+--- points: 1161 s
+
+real	19m27.932s
+user	0m0.000s
+sys	0m0.031s

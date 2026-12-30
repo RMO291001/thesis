@@ -1,0 +1,18 @@
+wc_data.json: 54733 characters, 10 points
+MATLAB: exit code 0, output in matlab_1229_203938.txt
+V6   pass     (a) forced, Python, 8 runs                   above or below the limit: field +0.000000 (at the limit), PSS +0.000000 (at the limit), valve +0.000000 (at the limit), current -0.000000 (at the limit) p.u.  [0.000001 p.u.]
+V6   reported (a) second way of solving the load voltages  used 869 times in the forced runs, 0 times in the trip runs; largest gap between both ways at 80 moments of the dip and the short circuit 6.4e-10 p.u.  [reported]
+V6   pass     (a) events, Python (V2 to V5), 48 runs       above or below the limit: field +0.000000 (at the limit), PSS -4.708017, valve -0.027103, current -0.000376 p.u.  [0.000001 p.u.]
+V6   pass     (a) events, Simulink (V5), 12 runs           above or below the limit: field +0.000000 (at the limit), PSS -4.573453, valve -0.029750, current -0.000401 p.u.  [0.000001 p.u.]
+V6   pass     (b) plant 16, low voltage, Python            reading passes 0.9 p.u. at 1.0050 s (5 ms after the event), stays between 0.740 and 0.872; trip at 7.0080 s, +0.0030 s against the table  [6 s, within 0.02 s]
+V6   pass     (b) plant 16, low voltage, Simulink          reading passes 0.9 p.u. at 1.0150 s (15 ms after the event), stays between 0.746 and 0.872; trip at 7.0108 s, -0.0042 s against the table  [6 s, within 0.02 s]
+V6   pass     (b) plant 16, low voltage, both programs     trip +0.0028 s apart; plant 6: None / None  [0.02 s]
+V6   pass     (b) plant 16, high voltage, Python           reading passes 1.1 p.u. at 1.0010 s (1 ms after the event), stays between 1.125 and 1.194; trip at 2.0040 s, +0.0030 s against the table  [1 s, within 0.02 s]
+V6   pass     (b) plant 16, high voltage, Simulink         reading passes 1.1 p.u. at 1.0110 s (11 ms after the event), stays between 1.125 and 1.187; trip at 2.0068 s, -0.0042 s against the table  [1 s, within 0.02 s]
+V6   pass     (b) plant 16, high voltage, both programs    trip +0.0028 s apart; plant 6: None / None  [0.02 s]
+V6   pass     trip runs from the model and data files as they are now model MD5 4e1115a4; other files: none  [none]
+--- V6: 209 s
+
+real	3m31.700s
+user	0m0.000s
+sys	0m0.030s

@@ -1,0 +1,229 @@
+{
+ "rows": [
+  {
+   "check": "V6",
+   "case": "(a) forced, Python, 8 runs",
+   "value": "above or below the limit: field +0.000000 (at the limit), PSS +0.000000 (at the limit), valve +0.000000 (at the limit), current -0.000000 (at the limit) p.u.",
+   "mark": "0.000001 p.u.",
+   "passed": true,
+   "over": {
+    "field": 0.0,
+    "PSS": 0.0,
+    "valve": 0.0,
+    "current": -1.1102230246251565e-15
+   }
+  },
+  {
+   "check": "V6",
+   "case": "(a) second way of solving the load voltages",
+   "value": "used 869 times in the forced runs, 0 times in the trip runs; largest gap between both ways at 80 moments of the dip and the short circuit 6.4e-10 p.u.",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V6",
+   "case": "(a) events, Python (V2 to V5), 88 runs",
+   "value": "above or below the limit: field +0.000000 (at the limit), PSS -4.691965, valve -0.015409, current -0.000376 p.u.",
+   "mark": "0.000001 p.u.",
+   "passed": true,
+   "over": {
+    "field": 0.0,
+    "PSS": -4.691965018233717,
+    "valve": -0.015409229039448635,
+    "current": -0.0003764862658168777
+   }
+  },
+  {
+   "check": "V6",
+   "case": "(a) events, Simulink (V5), 12 runs",
+   "value": "above or below the limit: field +0.000000 (at the limit), PSS -4.573453, valve -0.029750, current -0.000401 p.u.",
+   "mark": "0.000001 p.u.",
+   "passed": true,
+   "over": {
+    "field": 0.0,
+    "PSS": -4.573452541532927,
+    "valve": -0.02975049486867465,
+    "current": -0.000401208301572753
+   }
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, low voltage, Python",
+   "value": "reading passes 0.9 p.u. at 1.0096 s (10 ms after the event), stays between 0.744 and 0.895; trip at 7.0080 s, -0.0016 s against the table",
+   "mark": "6 s, within 0.02 s",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, low voltage, Simulink",
+   "value": "reading passes 0.9 p.u. at 1.0111 s (11 ms after the event), stays between 0.744 and 0.890; trip at 7.0108 s, -0.0003 s against the table",
+   "mark": "6 s, within 0.02 s",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, low voltage, both programs",
+   "value": "trip +0.0028 s apart; plant 6: None / None",
+   "mark": "0.02 s",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, high voltage, Python",
+   "value": "reading passes 1.1 p.u. at 1.0050 s (5 ms after the event), stays between 1.100 and 1.191; trip at 2.0040 s, -0.0010 s against the table",
+   "mark": "1 s, within 0.02 s",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, high voltage, Simulink",
+   "value": "reading passes 1.1 p.u. at 1.0069 s (7 ms after the event), stays between 1.101 and 1.190; trip at 2.0068 s, -0.0001 s against the table",
+   "mark": "1 s, within 0.02 s",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, high voltage, both programs",
+   "value": "trip +0.0028 s apart; plant 6: None / None",
+   "mark": "0.02 s",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, low voltage, with a true average over one cycle",
+   "value": "below 0.9 p.u. first at 1.008 s",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, high voltage, with a true average over one cycle",
+   "value": "above 1.2 p.u. first at 1.015 s",
+   "mark": "reported",
+   "passed": null
+  },
+  {
+   "check": "V6",
+   "case": "trip runs from the model and data files as they are now",
+   "value": "model MD5 4e1115a4; other files: none",
+   "mark": "none",
+   "passed": true
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 6, reactance of 100 p.u., Python",
+   "value": "trip at 2.225 s; calculated apart from the voltage: 2.226 s (below 0.5 p.u. for 1.2 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0007999999999999119
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 6, reactance of 250 p.u., Python",
+   "value": "trip at 1.362 s; calculated apart from the voltage: 1.365 s (below 0.25 p.u. for 0.32 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0028999999999999027
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 6, reactance of 1000 p.u., Python",
+   "value": "trip at 1.345 s; calculated apart from the voltage: 1.346 s (below 0.25 p.u. for 0.32 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0013000000000000789
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 6, reactance of 5000 p.u., Python",
+   "value": "trip at 1.342 s; calculated apart from the voltage: 1.344 s (below 0.25 p.u. for 0.32 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0017999999999998018
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 6, capacitor of 12 p.u., Python",
+   "value": "trip at 1.011 s; calculated apart from the voltage: 1.011 s (above 1.2 p.u. for 0 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.00029999999999996696
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 6, capacitor of 20 p.u., Python",
+   "value": "trip at 1.004 s; calculated apart from the voltage: 1.004 s (above 1.2 p.u. for 0 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.00019999999999997797
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, reactance of 100 p.u., Python",
+   "value": "trip at 4.012 s; calculated apart from the voltage: 4.013 s (below 0.7 p.u. for 3 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.000700000000000145
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, reactance of 250 p.u., Python",
+   "value": "trip at 1.849 s; calculated apart from the voltage: 1.851 s (below 0.25 p.u. for 0.32 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0016000000000000458
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, reactance of 1000 p.u., Python",
+   "value": "trip at 1.346 s; calculated apart from the voltage: 1.347 s (below 0.25 p.u. for 0.32 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0013999999999998458
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, reactance of 5000 p.u., Python",
+   "value": "trip at 1.342 s; calculated apart from the voltage: 1.344 s (below 0.25 p.u. for 0.32 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0020999999999999908
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, capacitor of 12 p.u., Python",
+   "value": "trip at 1.013 s; calculated apart from the voltage: 1.014 s (above 1.2 p.u. for 0 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -0.0005999999999999339
+  },
+  {
+   "check": "V6",
+   "case": "(b) plant 16, capacitor of 20 p.u., Python",
+   "value": "trip at 1.005 s; calculated apart from the voltage: 1.005 s (above 1.2 p.u. for 0 s)",
+   "mark": "reported",
+   "passed": null,
+   "gap": -9.999999999998899e-05
+  }
+ ],
+ "made": "2026-12-30 00:35:38",
+ "code": {
+  "grid_v1/andes_check.py": "69406aa84f162510d0d18e2c18ece947f1618c5769beddf0aff50f68bfa95d43",
+  "grid_v1/andes_data.py": "11186a1ad4237ea7aa7dbf52cd4334b6874df508d2de97c40ecd69ea20a65ef3",
+  "grid_v1/check_simulink.py": "c757e5fe6dfd80a304b277655e86f34847cbec5cc1cc03d1db6c2c7b7e881ff5",
+  "grid_v1/export_data.py": "f2a37bc901079468924cfa7fb749bfb939415498395b970c797535ae6dc6079d",
+  "grid_v1/gridv1.py": "64abda3436cdb1c733e9415c4dd1a2cd9723f32a8a0b3276743d9b03734cbbba",
+  "grid_v1/plots.py": "1107ab2b5d1de9d4c8cf4105888f1384b8f67886b1537406a975966efa4f17c5",
+  "grid_v1/report.py": "87df7fee274dad11380e795c84e17149b8e09ac47fa04b050343ac374557b441",
+  "grid_v1/run_checks.py": "6672ffbd75b4ba03df1825e699af9201f4d3a8f2e2e9ae6e9b80a25a37c2f914",
+  "step4_grid/measure.py": "a6610d254d0f3b4f1687611a39a78c06d5ce02c71143011e2c4cef207208f822",
+  "step2_points/grid.py": "b3d1251e630c83f52c1a4e3493bb06b8b538490e05dc2a8204287c09c6c10ecb",
+  "step1_rebuild/model39.py": "5d8afd368e08992a9d9b09ebff808243e07a276441f1e14a6f45c01bf2060206",
+  "model/wc_build.m": "a7e2911f13fdf3e657eda7ccb2dddaaaf5207b2e76fd5440643099f862cbac96",
+  "model/wc_case.m": "89f65322f39c3a013cd736ec6fef19e5fb1176960be0257668759a0f99939cc6",
+  "model/wc_checks.m": "abec5aed159bdc3bf934c9929e6c47c23a054fdc15d92b23a95cab3f4b3049ce",
+  "model/wc_run.m": "196b93c1391b8ffb41f204cedc246754bbbb14e1b23cd0eb2f5f588f41e92534",
+  "model/wc_data.json": "e8c3a05acc24fdd3e3c4eddb3710a83e048cdff95b9a8bd036ed1eba0d74698c",
+  "model/thesis_wc.slx": "674e83ca2ab17f6404b5def7963faf2fe3dc2255fd7a258ada50e86724ba83fb"
+ }
+}

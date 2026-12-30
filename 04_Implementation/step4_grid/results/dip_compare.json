@@ -1,0 +1,134 @@
+[
+ {
+  "point": "T09",
+  "ours": "phase-locked loop on",
+  "voltage_first_instant": [
+   0.500000000000001,
+   0.47440151157044924
+  ],
+  "voltage_before_end": [
+   0.5684372337279847,
+   0.5683720179792429
+  ],
+  "highest_speed_hz": [
+   0.3004761279612576,
+   0.29990663402771994
+  ],
+  "highest_average_hz": [
+   0.09317706079168084,
+   0.09369712936811772
+  ],
+  "largest_speed_gap_hz": 0.016846968828076042,
+  "largest_voltage_gap": 0.03885539318414577
+ },
+ {
+  "point": "T09",
+  "ours": "loop off",
+  "voltage_first_instant": [
+   0.4744243147603124,
+   0.47440151157044924
+  ],
+  "voltage_before_end": [
+   0.5684302802530329,
+   0.5683720179792429
+  ],
+  "highest_speed_hz": [
+   0.29866008426006574,
+   0.29990663402771994
+  ],
+  "highest_average_hz": [
+   0.09271890424667832,
+   0.09369712936811772
+  ],
+  "largest_speed_gap_hz": 0.011399511389685923,
+  "largest_voltage_gap": 0.0024056795051971003
+ },
+ {
+  "point": "T09",
+  "ours": "loop off, power divided by the unfiltered voltage as in ANDES",
+  "voltage_first_instant": [
+   0.4744243147603123,
+   0.47440151157044924
+  ],
+  "voltage_before_end": [
+   0.5683998831594163,
+   0.5683720179792429
+  ],
+  "highest_speed_hz": [
+   0.3000235767900806,
+   0.29990663402771994
+  ],
+  "highest_average_hz": [
+   0.0937253458879765,
+   0.09369712936811772
+  ],
+  "largest_speed_gap_hz": 0.0002946428842173776,
+  "largest_voltage_gap": 0.00043078291294484927
+ },
+ {
+  "point": "S09",
+  "ours": "phase-locked loop on",
+  "voltage_first_instant": [
+   0.49999999999998945,
+   0.4587225696550925
+  ],
+  "voltage_before_end": [
+   0.5676116305456478,
+   0.5674382139232677
+  ],
+  "highest_speed_hz": [
+   0.3432509407627447,
+   0.342730398081592
+  ],
+  "highest_average_hz": [
+   0.10372280117765191,
+   0.10415689087880002
+  ],
+  "largest_speed_gap_hz": 0.02482273905626714,
+  "largest_voltage_gap": 0.04988370186304447
+ },
+ {
+  "point": "S09",
+  "ours": "loop off",
+  "voltage_first_instant": [
+   0.4587508123574108,
+   0.4587225696550925
+  ],
+  "voltage_before_end": [
+   0.5675049223201649,
+   0.5674382139232677
+  ],
+  "highest_speed_hz": [
+   0.3416564484069187,
+   0.342730398081592
+  ],
+  "highest_average_hz": [
+   0.10317271829804577,
+   0.10415689087880002
+  ],
+  "largest_speed_gap_hz": 0.014791767206391554,
+  "largest_voltage_gap": 0.005779093331440777
+ },
+ {
+  "point": "S09",
+  "ours": "loop off, power divided by the unfiltered voltage as in ANDES",
+  "voltage_first_instant": [
+   0.45875081235741094,
+   0.4587225696550925
+  ],
+  "voltage_before_end": [
+   0.5674491563208277,
+   0.5674382139232677
+  ],
+  "highest_speed_hz": [
+   0.34284488845115024,
+   0.342730398081592
+  ],
+  "highest_average_hz": [
+   0.10419006054552822,
+   0.10415689087880002
+  ],
+  "largest_speed_gap_hz": 0.00021195418676711597,
+  "largest_voltage_gap": 0.0006120147943966536
+ }
+]

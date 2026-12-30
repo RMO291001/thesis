@@ -1,0 +1,23 @@
+{
+ "point": "T09",
+ "andes": "2.0.0",
+ "tend": 60.0,
+ "step": 0.01,
+ "flow_voltage_gap": 2.448024190027098e-07,
+ "flow_angle_gap_deg": 2.094368669340269e-05,
+ "rest": {
+  "finished": true,
+  "reached": 5.0,
+  "steps": 502,
+  "seconds": 12.682328939437866,
+  "largest_speed_change_hz": 0.0
+ },
+ "event": {
+  "finished": true,
+  "reached": 60.0,
+  "steps": 6004,
+  "seconds": 99.00679659843445,
+  "largest_speed_change_hz": 0.8303682738309393
+ },
+ "Efd_gap_at_start": 1.451935513818725e-06
+}
